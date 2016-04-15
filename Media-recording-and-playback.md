@@ -16,11 +16,15 @@ The WebRTC components, when implemented in a browser can be accessed using the J
 A simple HTML file with two video elements, one for showing the webcam and the other for playback of the recorded video.
 Javascript in an external file. The second element plays the Blob created.
 
-Two buttons, one for starting the recording and another for uploading it. When the upload button is pressed it calls the upload.php script that then stores the file with a randomly generated filename with a webm file-extension.
+Two buttons, one for starting the recording and another for uploading it. When the upload button is pressed it calls the upload.php script.
 
 ####JS#
 
 The JS uses getUserMedia (https://w3c.github.io/mediacapture-main/getusermedia.html) to get the webcam device and provide it for the capture video element. To record video it uses MediaRecorder (http://w3c.github.io/mediacapture-record/MediaRecorder.html)
+
+##PHP#
+
+Serverside code for generating a random filename and saving it in the upload folder. Also provides a list of files for the bottom half of the html-page.
 
 ##HTTPS#
 To transmit video or other data between client and server HTTPS protocol should be used. HTTPS is a protocol for secure data transmission. The main purpose of HTTPS is to protect against man in the middle attacks. If HTTPS is used the program doesn't have to encrypt the data to be protected against such attacks.
