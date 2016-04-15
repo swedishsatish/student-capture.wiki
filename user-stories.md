@@ -12,6 +12,7 @@ User-stories:
 
 	3.3.	As a teacher I want to be able to specify the date and accepted time-frame that the student is allowed to begin their exam
 4.	As a student I want to be able to record video and audio
+
 	4.1.	As a student I want to be able to submit an answer to a question
 
 	4.2.	As a student I want to be able to read information regarding the question
@@ -27,6 +28,7 @@ User-stories:
 8.	As a student I don’t want to be able to pause, rewind or delay they question
 9.	As a student I want to be able to leave a blank answer to a question
 10.	As a student I want to view the accepted starting time for each upcoming exam
+
 	10.1	As a teacher I want to be able to modfiy the date and accepted time-frame that the student is allowed to begin their exam
 11.	As a teacher I want to view all students submissions
 12.	As a user I want to be able to store user-configuration settings such as language settings
