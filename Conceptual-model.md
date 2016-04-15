@@ -36,4 +36,4 @@ Students can view feedback given by the teacher. Feedback can be viewed multiple
 **Give feedback**  
 Teachers will submit a feedback video that can be viewed by the affected student. 
 
-![Conceptual model](http://i.imgur.com/7uELmvY.png?1)
+![Conceptual model](http://i.imgur.com/XE9m8km.png)
