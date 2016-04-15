@@ -1,6 +1,5 @@
 #Video#
 https://www8.cs.umu.se/~dv14iht/record/
-#Kryptering#
 
 ##Record webcam#
 
@@ -26,6 +25,7 @@ The JS uses getUserMedia (https://w3c.github.io/mediacapture-main/getusermedia.h
 
 Serverside code for generating a random filename and saving it in the upload folder. Also provides a list of files for the bottom half of the html-page.
 
+#Kryptering#
 ##HTTPS#
 To transmit video or other data between client and server HTTPS protocol should be used. HTTPS is a protocol for secure data transmission. The main purpose of HTTPS is to protect against man in the middle attacks. If HTTPS is used the program doesn't have to encrypt the data to be protected against such attacks.
 
