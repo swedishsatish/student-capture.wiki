@@ -258,5 +258,74 @@ public class ReactServlet extends HttpServlet {
 		counter++;
 	}
 }
+```
+A HttpServlet is a class that has methods for handling HTTP requests and responses. It has methods for each of the HTTP methods such as GET, POST e.t.c. A HttpServlet is also bound to a URL. This is done with the annotation just before the class code starts. In this case the servlet is bound to /ReactServlet. This means that all requests done to www.somepage.se/react_test/ReactServlet is routed to this class. The "react_test" part is the name of the web-application. The HttpServlet in above just handles GET requests, this is done in the doGet method. This method responds with the value of the counter in a JSON string and then increments the counter. Now to the ReactJS code that sends the request:
+```
+var Counter = React.createClass({
+	//Function that gets data from server and saves it in this.state.data
+	//with the function this.setState
+	loadCounterFromServer : function() {
+	    $.ajax({
+	    	//Url sent in
+	        url: this.props.url,
+	        dataType: 'json',
+	        cache: false,
+	        success: function(data) {
+	          this.setState({data: data});
+	        }.bind(this),
+	        error: function(xhr, status, err) {
+	          console.error(this.props.url, status, err.toString());
+	        }.bind(this)
+	      });
+	},
+	//Initial state function
+	getInitialState: function() {
+	    return {data: 0};
+	},
+	//This function gets called when the component gets rendered the first time.
+	//It gets data from the server with the loadCounter function and then it sets an interval
+	//for that function to be called. UI automatically updated when data changes. 
+	componentDidMount: function() {
+	    this.loadCounterFromServer();
+	    setInterval(this.loadCounterFromServer, 1000);
+	},
+	//Render function for rendering the component.
+	render : function() {
+		//Native html element name starts with lower case.
+		return (
+			<div className="counter">
+			<h1>{this.state.data.data}</h1>
+			</div>	
+		);
+	}
+});
 
+ReactDOM.render(
+  //React classes starts with upper case. The url will be available in the 
+  //React counter class under this.props.url
+  <Counter url="/react_test/ReactServlet"/>,
+  document.getElementById('content')
+);
+```
+The most important parts of this script are the componentDidMount and loadCounterFromServermethods in the Counter ReactJS class. The componentDidMount method gets called the first time the ReactJS class is rendered.In this case it gets information from the server once with loadCounterFromServer and then sets and interval for the same method to be called once a second. 
+The loadCounterFromServer sends a GET request to the server and if it succeeds, uses the response to set the state of the class. States are private variables for a ReactJS class. Props are public that can be accessed from children components. When the state gets updated with new information the class is re-rendered automatically. Last but not least, the html code that gets sent from the server initially:
+```
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>React Tutorial</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.1/react.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.0.1/react-dom.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.23/browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/0.3.5/marked.min.js"></script>
+  </head>
+  <body>
+    <div id="content"></div>
+    <!--  When the client receives this html code the client also sends a get request for the react.js file which is found in the content root  -->
+    <script type="text/babel" src="react.js"></script>	
+  </body>
+</html>
 ```
