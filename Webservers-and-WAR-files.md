@@ -11,9 +11,41 @@ To run a snippet of code someone has written, it needs to be converted into a WA
 ## Create it from Spring
 
 ## Create it manually
+You need a file structure which can be created with `mkdir -p nameOfApp/WEB-INS/{classes,lib}`. In the first directory any static content should be placed such as standard .html files. In the `classes` directory is any .class files and the .jar files are located in the `lib` directory.
+```
+nameOfApp
+├── StaticContet.html
+└── WEB-INF
+    ├── classes
+    │   ├── SomeCompiledClass.class
+    │   ├── SomeCompiledServlet.class
+    │   └── ...
+    ├── lib
+    │   ├── YourJarStuff.jar
+    │   └── ...
+    └── web.xml
+```
+As shown above there should also be a `web.xml` inside the `WEB-INF` directory. It will contain information about the webapp and direct certain urls to specific servlets. In the short example below the file directs the url `some.domain/nameOfApp/firstStuff` will direct any requests to the `SomeCompiledClass` servlet. More information on the elements of the file can be found [here](https://docs.oracle.com/cd/E13222_01/wls/docs81/webapp/web_xml.html)
+```
+<web-app>
+
+<servlet>
+    <servlet-name>example</servlet-name>
+    <servlet-class>SomeCompiledClass</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>example</servlet-name>
+    <url-pattern>/firstStuff</url-pattern>
+</servlet-mapping>
+
+</web-app>
+```
+
+To package this as a .war file open a terminal in the `nameOfApp` directory and type `jar -cvf my_web_app.war *`.
 
 # Run your WAR-file in Tomcat
-If there is a server up and running you only need to add the .war-file to the webapps directory.
+If there is a server up and running you only need to add the .war-file to the `webapps` directory and it should work without any restart of the server.
 
 # Usage of mod_proxy_balancer
 We have not looked into this that much, but with a quick Google search we found a page that described how to set this up. This is something we have not had the time to test, but it seems that it is not the most difficult task, although we don't know. Here is the link to the blog post: <https://blogs.oracle.com/oswald/entry/easy_http_load_balancing_with>
