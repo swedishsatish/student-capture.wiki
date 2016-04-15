@@ -2,6 +2,14 @@
 https://www8.cs.umu.se/~dv14iht/record/
 #Kryptering#
 
+##Record webcam#
+
+WebRTC
+
+##Video playback#
+
+HTML5 video tag. WebM files.
+
 ##HTTPS#
 För att skicka video eller bara allmän information mellan klient och server så kommer förmodligen HTTPS användas. HTTPS är ett protokoll för säker överföring av data. HTTPS skyddar framförallt mot man-in-the-middle attacker och bör användas vid överföringen. Det innebär att programmet i sig inte behöver kryptera datan för att skydda mot dessa attacker.
 
