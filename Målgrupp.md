@@ -1,7 +1,8 @@
-# Student
-En student ska använda systemet för att kunna besvara examen. 
+# User
+The users of this system is going to be teachers and students. Together teachers and students will be able to do exams in a new way, using video. 
 
-# Lärare
-En student vill kunna spara examens som studenter kan svara på.
+## Student
+A student is someone taking a course, who will be able to record him- or herself to answer exams.
 
-Tillsammans kommer man att kunna på ett nytt sätt kunna göra examen på ett nytt och uniks sätt.
+## Teacher
+A teacher will be able to examinate students.
