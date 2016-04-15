@@ -15,6 +15,12 @@ Maven is a tool for automating the building of software. The main purpose of Mav
 * Easy to handle dependencies. An example of this can be that we use Junit 4.12. If this is specified in the Maven project, Maven will download the right Junit version when the project is building.
 * Maven works on the two big IDE’s Intellij and Eclipse. 
 
+# Workflow #
+During the project course, every user contributes code to a development branch. Once a sprint is over, a snapshot is taken of the finalised development branch, copied over to the production branch and then deployed to the production environment. 
+
+Access is centralised, meaning a specialised chapter (?) will be in charge of code deployment from development to production. Put simply, the repository will be structured into two main branches, the development branch and a protected production branch.
+
+
 [This](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) guide shows how to install Maven and create a basic Maven project in the command line. We have created guides for both Eclipse and Intellij.
 
 # IntelliJ, import project from github #
