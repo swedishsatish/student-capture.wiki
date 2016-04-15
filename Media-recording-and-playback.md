@@ -8,6 +8,11 @@ For the media recording functionality we have used WebRTC, an open framework for
 WebRTC provides the fundamental building blocks for high-quality communications on the web. 
 The WebRTC components, when implemented in a browser can be accessed using the JavaScript API. WebRTC is the only free, complete solution that enables high quality communication in the browser.
 
+##Media format#
+The default media container format that is used by WebRTC components is the WebM format. It is a free, open container format that is partially based on the Matroska container format. WebM was designed with efficiency in mind, allowing it to be used on devices with relatively low performance such as older PCs and smartphones.
+
+The VP8/9 codecs are used for video compression, which produces a decent image quality even at relatively low bitrates and video resolutions. They use the new BSD software license, and requires no royalty payments.
+
 ##Video playback and recording#
 
 ####HTML#
