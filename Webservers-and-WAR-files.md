@@ -2,6 +2,20 @@
 We in group 4 has come to the conclusion that the difference between Tomcat and Jetty is not that large, at least in the sense how you start it up and use it. So we would say that any of these two server will suffice, but since some other groups have started to look into Tomcat and this is what was presented at the architecture presentation, we have decided that Tomcat will be the web server we will use and keep spiking on.
 
 # How to start a Tomcat server
+1. Download the latest _Apache Tomcat_ distribution.
+<http://tomcat.apache.org/download-90.cgi>
+2. Extract into any preferred folder.
+3. Enter the folder the Apache Tomcat extracted into. From there, open the bin folder:
+    - _> APACHEHOME/bin_
+    - Run _catalina.sh_ to set parameters or use the simpler _startup:sh_:
+    - Alt 1) _>./catalina.sh run_
+    - Alt 2) _>./startup.sh_
+    - If you get permission denied, change permissions with _chmod_
+4. If successful, the output says: _Tomcat started_
+5. If start was successful, open your browser and enter _localhost:8080_. The Tomcat server welcome page should now be visible.
+6. To shut down the server, make sure you are still in _APACHEHOME/bin_ and run the script _shutdown.sh:_
+    - _>./shutdown.sh_
+    - If you get permission denied, change permissions with _chmod_
 
 # How to start your Spring-project in Eclipse
 
