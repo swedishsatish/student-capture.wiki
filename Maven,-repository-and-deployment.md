@@ -1,9 +1,3 @@
-# DeployHQ #
-DeployHQ is a third-party tool that allows for easier deployments. It configures to upload the files from a repository when a user chooses to deploy. For those unaware, code deployment is the automated practice of moving code from one place to another. Deployment is very important.
-
-# Travis CI #
-Is a third party code inspection software that runs the built in unit tests of the development-branch every time a push is made. If the tests fail, a little switch in the project readme is flipped to indicate this. The purpose of Travis CI is to give incentive not to push broken code onto the repository.
-
 # Github #
 GitHub was already chosen by the project to facilitate the Version Control. The decision has been made to use only one git repository with separate Development and Production branches.
 
@@ -14,10 +8,16 @@ Maven is a tool for automating the building of software. The main purpose of Mav
 * Easy to handle dependencies. An example of this can be that we use Junit 4.12. If this is specified in the Maven project, Maven will download the right Junit version when the project is building.
 * Maven works on the two big IDE’s Intellij and Eclipse. 
 
+# DeployHQ #
+DeployHQ is a third-party tool that allows for easier deployments. It configures to upload the files from a repository when a user chooses to deploy. For those unaware, code deployment is the automated practice of moving code from one place to another. Deployment is very important.
+
+# Travis CI #
+Is a third party code inspection software that runs the built in unit tests of the development-branch every time a push is made. If the tests fail, a little switch in the project readme is flipped to indicate this. The purpose of Travis CI is to give incentive not to push broken code onto the repository.
+
 # Workflow #
 During the project course, every user contributes code to a development branch. Once a sprint is over, a snapshot is taken of the finalised development branch, copied over to the production branch and then deployed to the production environment. 
 
-Access is centralised, meaning a specialised chapter (?) will be in charge of code deployment from development to production. Put simply, the repository will be structured into two main branches, the development branch and a protected production branch.
+Access is centralised, meaning a specialised chapter (?) will be in charge of code deployment from development to production. Put simply, the repository will be structured into two main branches, a development branch and a protected production branch.
 
 
 [This](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) guide shows how to install Maven and create a basic Maven project in the command line. We have created guides for both Eclipse and Intellij.
