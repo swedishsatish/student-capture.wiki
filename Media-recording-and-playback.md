@@ -11,14 +11,14 @@ The WebRTC components, when implemented in a browser can be accesed using the Ja
 
 ##Video playback and recording#
 
-###HTML#
+####HTML#
 
 A simple HTML file with two video elements, one for showing the webcam and the other for playback of the recorded video.
 Javascript in an external file. The second element plays the Blob created.
 
 Two buttons, one for starting the recording and another for uploading it. When the upload button is pressed it calls the upload.php script that then stores the file with a randomly generated filename with a webm file-extension.
 
-###JS#
+####JS#
 
 The JS uses getUserMedia (https://w3c.github.io/mediacapture-main/getusermedia.html) to get the webcam device and provide it for the capture video element. To record video it uses MediaRecorder (http://w3c.github.io/mediacapture-record/MediaRecorder.html)
 
