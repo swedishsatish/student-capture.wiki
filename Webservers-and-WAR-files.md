@@ -19,6 +19,43 @@ We in group 4 has come to the conclusion that the difference between Tomcat and 
 
 # How to start your Spring-project in Eclipse
 
+## Start a simple Hello World local host
+
+1. Start Eclipse Luna (4.4).
+
+2. You may have to update your "Maven Integration for Eclipse (Luna) 1.5.0" plugin before you do any further stages. You do this in _Help -> Eclipse Marketplace_ and search for Maven and in that list the plugin will show and you can update it.
+
+3. Download Spring IDE plugin to eclipse from _Help -> Eclipse Marketplace_. Search for spring and install Spring IDE.
+
+4. Create New Spring project from _File -> New -> Other_. Search for Spring and chose Spring Starter Project. 
+
+5. Set the name: capture, Group: capture.config, Package: capture.config. Select War in the Packaging selector.
+
+6. Press Next, Next, Finish.
+
+7. Create a new class in The capture.config package under the Java Resources folder in _src/main/java_ named HelloWorldController containing:
+```java
+package capture.config;
+
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HelloWorldController {
+    @RequestMapping("/helloworld")
+    public String hello(@RequestParam(value="name", defaultValue="World") String name) {
+        return "Hello" + name;
+    }
+}
+```
+
+8. Open a terminal and go to the root of the project. In this folder there should be a file called _pom.xml_. From this folder run _mvn spring-boot:run_ from the terminal.
+
+9. This may install some files and then starts a webserver.
+
+10. Go to _http://localhost:8080/helloworld_ and there should be a text Hello World.
+
 # Creating a WAR-file
 To run a snippet of code someone has written, it needs to be converted into a WAR-file, below is shown how this is done both from the Spring framework and how to create it "manually".
 
