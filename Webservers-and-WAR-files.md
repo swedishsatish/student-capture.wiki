@@ -59,7 +59,11 @@ public class HelloWorldController {
 # Creating a WAR-file
 To run a snippet of code someone has written, it needs to be converted into a WAR-file, below is shown how this is done both from the Spring framework and how to create it "manually".
 
-## Create it from Spring
+## Create it from Spring project
+
+1. Run the command "mvn package" from the root of the project, the folder with the pom.xml file.
+
+2. This creates a .War file in the src folder.
 
 ## Create it manually
 You need a file structure which can be created with `mkdir -p nameOfApp/WEB-INS/{classes,lib}`. In the first directory any static content should be placed such as standard .html files. In the `classes` directory is any .class files and the .jar files are located in the `lib` directory.
@@ -100,3 +104,38 @@ If there is a server up and running you only need to add the .war-file to the `w
 
 # Usage of mod_proxy_balancer
 We have not looked into this that much, but with a quick Google search we found a page that described how to set this up. This is something we have not had the time to test, but it seems that it is not the most difficult task, although we don't know. Here is the link to the blog post: <https://blogs.oracle.com/oswald/entry/easy_http_load_balancing_with>
+
+# Hot swap code in spring project
+When changes are made the server must be restared. By replacing the plugin tag in the build and plugins tag in the pom.xml file with the following this can be avoided. This only works for small changes.
+```xml
+<plugin>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-maven-plugin</artifactId>
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>springloaded</artifactId>
+            <version>1.2.0.RELEASE</version>
+        </dependency>
+    </dependencies>
+</plugin>  
+```
+
+#Better structure
+
+To be able to create package for controller/model create a class in the config package called Appconfig with the following content:
+```java
+package capture.config;
+
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.web.servlet.config.annotation.EnableWebMvc;
+
+@Configuration
+@EnableWebMvc
+@ComponentScan(basePackages = {"capture.controller"})
+public class AppConfig {
+}
+```
+
+More packages can be added here with comma separated named example @ComponentScan(basePackages = {"capture.controller", "capture.controller"}). All packages doesn't have to be added here, only those that have some classes that are receiving http.
