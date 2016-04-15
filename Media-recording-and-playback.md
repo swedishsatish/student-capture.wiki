@@ -6,7 +6,8 @@ https://www8.cs.umu.se/~dv14iht/record/
 
 ###WebRTC
 For the media recording functionality we have used WebRTC, an open framework for the web. 
-WebRTC provides the fundamental building blocks for high-quality communications on the web. The WebRTC components, when implemented in a browser can be accesed using the JavaScript API. WebRTC is the only free, complete solution that enables high quality communication in the browser.
+WebRTC provides the fundamental building blocks for high-quality communications on the web. 
+The WebRTC components, when implemented in a browser can be accesed using the JavaScript API. WebRTC is the only free, complete solution that enables high quality communication in the browser.
 
 ##Video playback#
 
