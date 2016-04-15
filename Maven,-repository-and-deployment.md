@@ -19,6 +19,7 @@ During the project course, every user contributes code to a development branch. 
 
 Access is centralised, meaning a specialised chapter (?) will be in charge of code deployment from development to production. Put simply, the repository will be structured into two main branches, a development branch and a protected production branch.
 
+# Maven guides #
 
 [This](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) guide shows how to install Maven and create a basic Maven project in the command line. We have created guides for both Eclipse and Intellij.
 
