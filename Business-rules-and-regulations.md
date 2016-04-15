@@ -61,6 +61,7 @@ Paragraph **15.9** and **7.4** give information regarding replacement of mandato
 
 
 # Managing documents as an authority
+Since an university is an authority for the government it must be consider how documentation is managed.
 
 ## General and public documentation
 A general document(Allmän handling) is for an example: a video, audio recording or other kinds of electronic information. A document starts being treated as a general document upon exposure with an authority, such as an university. As soon as a document is considered a general document, any individual can make a request to receive the specific document. This request is made available because of the principle of public documentation (Offentlighetsprincipen). 
