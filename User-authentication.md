@@ -2,7 +2,9 @@
 Instructions and integration-policies regarding are found on private documents shared among members of the related chapter. 
 
 ## About CAS #
+Further information about CAS can be found at https://www.apereo.org/projects/cas.
 
+Information about possible clients can be found on https://www.apereo.org/content/cas-client-integration.
 
 # Open ID #
 Some other alternatives if CAS would not work out is to use open ID. With open ID we can use google, facebook and more to authorize user on our system.
