@@ -27,37 +27,21 @@ The information allowed to process information follows from 10-22 §§ in the sw
 ## Protected identity
 Individuals with a protected identity do have the opportunity to make a request for fake personal information to ensure their safety, since they are at risk of danger. Regarding the management of their personal information extreme caution must be taken when handling such important files. The system has to make sure that no unauthorized person has access to the files. 
 
-# Consent
-Consent [2] involves the following rules: 
-* Individually
-* Voluntary
-* Particularly
-
-### Individually
-The consent has to be individual, which means it has to be related to one person only. The individual has by his/her own will accepted the terms of agreement regarding the managing of their own personal information. 
-
-### Voluntary
-The consent has to be voluntary, which states that the involved individual has a choice regarding their own personal information and its managing. 
-
-### Particularly 
-The consent has to be particular, which states that there can not be a general consent for all involved individuals. One person can not give their consent regarding other individual’s personal information. Each individual has to give their own consent regarding their own personal information.   
-
-
 
 
 # Mandatory educational element, Umeå University
 According to the decision of the Vice-Chancellor of Umeå University regarding examination and educational elements, this kind of assignment would be within the frames of an mandatory educational element: 
-> § 7.1 “To demand a student’s participation on an educational element, the element must be of individually tentative character. For safety reasons demonstrations or equivalent measures together with preparation for clinical education can be estimated to have such importance that mandatory attendance can be requested without trying moments included. Mandatory educational elements must be stated in the syllabus” 
+> **§ 7.1** To demand a student’s participation on an educational element, the element must be of individually tentative character. For safety reasons demonstrations or equivalent measures together with preparation for clinical education can be estimated to have such importance that mandatory attendance can be requested without trying moments included. Mandatory educational elements must be stated in the syllabus. 
 
 If an assignment is mandatory for completion of the course, then a student which originally failed must repeat the assignment until satisfactory results has been gained in order to complete the course, regulations can be read in “Regler för betyg och examination på grund- och avancerad nivå” [5].
 
-> § 13.1 “Provided that a student follows the university's rules for written examinations and does not exceed possible limitations regarding the number of examinations (se Förnyat prov nedan) the student may not be denied to participate in the examination. This holds true even if an obligatory educational module exist that should have been completed before the module or course has been approved. For approval it is required that the student subsequently completes the obligatory educational module or after request is released from it. In case of examination involving third parts (e.g. patients) or it is required for safety reasons, it can be required that relevant educational modules are completed before a student might participate in an examination.”
+> **§ 13.1** Provided that a student follows the university's rules for written examinations and does not exceed possible limitations regarding the number of examinations (se Förnyat prov nedan) the student may not be denied to participate in the examination. This holds true even if an obligatory educational module exist that should have been completed before the module or course has been approved. For approval it is required that the student subsequently completes the obligatory educational module or after request is released from it. In case of examination involving third parts (e.g. patients) or it is required for safety reasons, it can be required that relevant educational modules are completed before a student might participate in an examination.
 
 Paragraph **15.9** and **7.4** give information regarding replacement of mandatory assignments. The new selected assignment has to cover the same elements as the original one but can be of an other module. 
 
-> § 15.9 “In case an examination or obligatory educational module can not be repeated according to the rules which applies for re-examination and replication of practical educational module they must be replaced by another assignment. The extent and content of such an assignment should be reasonably proportional with regard to the missed obligatory educational module.”
+> **§ 15.9** In case an examination or obligatory educational module can not be repeated according to the rules which applies for re-examination and replication of practical educational module they must be replaced by another assignment. The extent and content of such an assignment should be reasonably proportional with regard to the missed obligatory educational module.
 
-> § 7.4 “In those cases an obligatory educational module can not be repeated, it shall be replaced by another equivalent educational module. The extent and content of such modules should be reasonably proportional to the incompleted obligatory educational module.“
+> **§ 7.4** In those cases an obligatory educational module can not be repeated, it shall be replaced by another equivalent educational module. The extent and content of such modules should be reasonably proportional to the incompleted obligatory educational module.
 
 
 # Managing documents as an authority
@@ -76,6 +60,22 @@ There are certain types of rules that apply to all examination based information
 
 ## Public document containing personal information
 If a mandatory assignment would be done by submitting an answer containing personal information about the student, such as a video assignment, the law of personal information gain legal force and must be seen as a classified public documentation. Only if the student would give their consent, the video would be public.
+
+
+# Consent
+Consent [2] involves the following rules: 
+* Individually
+* Voluntary
+* Particularly
+
+### Individually
+The consent has to be individual, which means it has to be related to one person only. The individual has by his/her own will accepted the terms of agreement regarding the managing of their own personal information. 
+
+### Voluntary
+The consent has to be voluntary, which states that the involved individual has a choice regarding their own personal information and its managing. 
+
+### Particularly 
+The consent has to be particular, which states that there can not be a general consent for all involved individuals. One person can not give their consent regarding other individual’s personal information. Each individual has to give their own consent regarding their own personal information.   
 
 
 # References 
