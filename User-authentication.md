@@ -1,4 +1,8 @@
 # CAS #
+Instructions and integration-policies regarding are found on private documents shared among members of the related chapter. 
+
+## About CAS #
+
 
 # Open ID #
 Some other alternatives if CAS would not work out is to use open ID. With open ID we can use google, facebook and more to authorize user on our system.
@@ -28,4 +32,4 @@ Example:
 Now you should be able to go to your website (_www8.cs.umu.se/~csName/.htmlfile_)
 and press the loginbutton.
 
-If u wan’t to add logout and other stuff you need to keep following the guide above.
+If u want to add logout and other stuff you need to keep following the guide above.
