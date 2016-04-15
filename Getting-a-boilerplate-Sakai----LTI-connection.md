@@ -1,6 +1,6 @@
 # Introduction
 
-This guide will show how to create a Sakai instance and to connect it to an external tool.
+This guide will show how to create a [Sakai](https://www.sakaiproject.org/) instance and to connect it to an external tool.
 
 # Prerequisites
 
@@ -22,9 +22,9 @@ This guide will show how to create a Sakai instance and to connect it to an exte
 2. Place the directory in `var/www` (or anywhere other directory served by apache2)
 3. Make sure the tool boilerplate may be used by connecting to `http://localhost` in a browser. If no LTI tool-thing can be found, make sure that Apache2 finds and serves `index.php`. (Check user permissions and apache configuration file)
 
-# Configuring Sakai to allow the otol
+# Configuring [Sakai](https://www.sakaiproject.org/) to allow the otol
 
-1. Log in to Sakai as an administrator (default user: admin, password: admin)
+1. Log in to [Sakai](https://www.sakaiproject.org/) as an administrator (default user: admin, password: admin)
 2. In the Admin workspace, choose "External Tools"
 3. Choose `tools available in this system`.
 4. Choose `Add lti 1.1 tool`
@@ -33,7 +33,7 @@ More info may be found [here](http://longsight.screenstepslive.com/s/sakai_help/
 
 # Adding external tool to a site/course
 
-1. Log in to Sakai as a site/course administrator (or system administrator)
+1. Log in to [Sakai](https://www.sakaiproject.org/) as a site/course administrator (or system administrator)
 2. At the site workspace, choose "site info"
 3. Add external tool
 4. Choose the tool to add
@@ -41,7 +41,7 @@ More info may be found [here](http://longsight.screenstepslive.com/s/sakai_help/
 
 # Using the tool
 
-1. Log in to Sakai as a user allowed to access the tool-enabled site/course.
+1. Log in to [Sakai](https://www.sakaiproject.org/) as a user allowed to access the tool-enabled site/course.
 2. Choose the external tool.
 3. Press "launch the tool"
 4. Victory
