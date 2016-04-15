@@ -16,8 +16,7 @@ Both photo identification and video recordings are considered as personal inform
 
 
 # Consent
-
-## Consent[2] involves the following rules: 
+Consent [2] involves the following rules: 
 * Individually
 * Voluntary
 * Particularly
@@ -50,11 +49,11 @@ Individuals with a protected identity do have the opportunity to make a request 
 According to the decision of the Vice-Chancellor of Umeå University regarding examination and educational elements, this kind of assignment would be within the frames of an mandatory educational element: 
 > § 7.1 “To demand a student’s participation on an educational element, the element must be of individually tentative character. For safety reasons demonstrations or equivalent measures together with preparation for clinical education can be estimated to have such importance that mandatory attendance can be requested without trying moments included. Mandatory educational elements must be stated in the syllabus” 
 
-If an assignment is mandatory for completion of the course, then a student which originally failed must repeat the assignment until satisfactory results has been gained in order to complete the course, regulations can be read in “Regler för betyg och examination på grund- och avancerad nivå”.
+If an assignment is mandatory for completion of the course, then a student which originally failed must repeat the assignment until satisfactory results has been gained in order to complete the course, regulations can be read in “Regler för betyg och examination på grund- och avancerad nivå” [5].
 
 > § 13.1 “Provided that a student follows the university's rules for written examinations and does not exceed possible limitations regarding the number of examinations (se Förnyat prov nedan) the student may not be denied to participate in the examination. This holds true even if an obligatory educational module exist that should have been completed before the module or course has been approved. For approval it is required that the student subsequently completes the obligatory educational module or after request is released from it. In case of examination involving third parts (e.g. patients) or it is required for safety reasons, it can be required that relevant educational modules are completed before a student might participate in an examination.”
 
-Paragraph 15.9 and 7.4 give information regarding replacement of mandatory assignments. The new selected assignment has to cover the same elements as the original one but can be of an other module. 
+Paragraph **15.9** and **7.4** give information regarding replacement of mandatory assignments. The new selected assignment has to cover the same elements as the original one but can be of an other module. 
 
 > § 15.9 “In case an examination or obligatory educational module can not be repeated according to the rules which applies for re-examination and replication of practical educational module they must be replaced by another assignment. The extent and content of such an assignment should be reasonably proportional with regard to the missed obligatory educational module.”
 
@@ -80,9 +79,15 @@ If a mandatory assignment would be done by submitting an answer containing perso
 
 # References 
 [1] : <http://www.datainspektionen.se/lagar-och-regler/personuppgiftslagen/skolor/checklista-for-hantering-av-personuppgifter/> "Datainspektionen"
+
 [2] : <http://www.datainspektionen.se/lagar-och-regler/personuppgiftslagen/samtycke/> "Datainspektionen"
+
 [3] : <http://www.datainspektionen.se/lagar-och-regler/personuppgiftslagen/hur-lange-far-personuppgifter-bevaras/#hurlange> "Datainspektionen"
+
 [4] : <https://lagen.nu/1998:204> "Personuppgiftslag (1998:204) (PUL) | Lagen.nu
+
 [5] : <http://www.umu.se/digitalAssets/152/152644_fs-1.1.2-553-14-regler-fr-betyg-och-examination-p-grund--och-avancerad-niv.pdf> "Regler för betyg och examination på grund- och avancerad nivå" "Rektorbeslut, Umeå Universitet".
+
 [6] : <http://www.regeringen.se/sa-styrs-sverige/det-demokratiska-systemet-i-sverige/offentlighetsprincipen/> "Offentlighetsprincipen - Regeringen"
+
 [7] : <http://www.uka.se/download/18.3f830234146aebb94892b3/1404197812491/0836R+R%C3%A4ttss%C3%A4ker+examination.+Andra+omarbetade+upplagan.pdf> "Rättsäker examination. Andra omarbetade upplagan", "Högskoleverket".
