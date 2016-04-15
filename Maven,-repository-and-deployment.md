@@ -8,7 +8,6 @@ Is a third party code inspection software that runs the built in unit tests of t
 GitHub was already chosen by the project to facilitate the Version Control. The decision has been made to use only one git repository with separate Development and Production branches.
 
 # Maven #
-Maven:
 Maven is a tool for automating the building of software. The main purpose of Maven is to build Java projects but maven plugins exists for other languages such as C/C++, PHP, Ruby and Scala. We only made the spike on Maven using Java. Here are some reasons why we suggest Maven should be used in the project.
 
 * Regressionstests runs every time the system is compiled. 
