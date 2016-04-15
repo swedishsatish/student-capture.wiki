@@ -104,6 +104,7 @@ Not much to say about this example, it's very basic. The MaterializeCSS code is 
   </div>
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.24/browser.min.js"></script>
+    <!-- REACT CODE HERE -->
     <script type="text/babel">
       var ExampleApplication = React.createClass({
         render: function() {
