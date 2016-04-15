@@ -24,7 +24,7 @@ Assignments created by teachers and used to test the students. A created assignm
 **Direct assignment**  
 A short video containing information on how to resolve the assignment. 
 
-**Returned assignment**  
+**Graded assignment**  
 Assignment that have been returned with feedback by the teacher. Returned assignment contains a feedback video and grade.
 
 **Feedback**  
