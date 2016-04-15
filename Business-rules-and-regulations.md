@@ -1,7 +1,8 @@
-# Management of personal information in schools 
+# Management of personal information in schools [1]
 
 ## Internet login
 Since the university’s system is available via the web and contains important personal information about users, a security requirement is needed. This means that the system has to be sure that the right person is accessing the system and its files, and has only access to data they are not entitled to. A strong authentication is required and the personal information has to be protected by encryption, minimum security requirement can be compared to SSL/TLS.
+
 
 ## Accessing information
 It is a requirement, that personal information can only be processed by users needing this specific information for their own personal work. An example would be teachers who need a video recording of a student to be able to correct or grade the video submission. Therefore the system has to handle read and writing restrictions.    
@@ -16,7 +17,7 @@ Both photo identification and video recordings are considered as personal inform
 
 # Consent
 
-## Consent involves the following rules: 
+## Consent[2] involves the following rules: 
 * Individually
 * Voluntary
 * Particularly
@@ -75,3 +76,13 @@ There are certain types of rules that apply to all examination based information
 
 ## Public document containing personal information
 If a mandatory assignment would be done by submitting an answer containing personal information about the student, such as a video assignment, the law of personal information gain legal force and must be seen as a classified public documentation. Only if the student would give their consent, the video would be public.
+
+
+# References 
+[1] : <http://www.datainspektionen.se/lagar-och-regler/personuppgiftslagen/skolor/checklista-for-hantering-av-personuppgifter/> "Datainspektionen"
+[2] : <http://www.datainspektionen.se/lagar-och-regler/personuppgiftslagen/samtycke/> "Datainspektionen"
+[3] : <http://www.datainspektionen.se/lagar-och-regler/personuppgiftslagen/hur-lange-far-personuppgifter-bevaras/#hurlange> "Datainspektionen"
+[4] : <https://lagen.nu/1998:204> "Personuppgiftslag (1998:204) (PUL) | Lagen.nu
+[5] : <http://www.umu.se/digitalAssets/152/152644_fs-1.1.2-553-14-regler-fr-betyg-och-examination-p-grund--och-avancerad-niv.pdf> "Regler för betyg och examination på grund- och avancerad nivå" "Rektorbeslut, Umeå Universitet".
+[6] : <http://www.regeringen.se/sa-styrs-sverige/det-demokratiska-systemet-i-sverige/offentlighetsprincipen/> "Offentlighetsprincipen - Regeringen"
+[7] : <http://www.uka.se/download/18.3f830234146aebb94892b3/1404197812491/0836R+R%C3%A4ttss%C3%A4ker+examination.+Andra+omarbetade+upplagan.pdf> "Rättsäker examination. Andra omarbetade upplagan", "Högskoleverket".
