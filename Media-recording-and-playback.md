@@ -9,9 +9,18 @@ For the media recording functionality we have used WebRTC, an open framework for
 WebRTC provides the fundamental building blocks for high-quality communications on the web. 
 The WebRTC components, when implemented in a browser can be accesed using the JavaScript API. WebRTC is the only free, complete solution that enables high quality communication in the browser.
 
-##Video playback#
+##Video playback and recording#
 
-HTML5 video tag. WebM files.
+###HTML#
+
+A simple HTML file with two video elements, one for showing the webcam and the other for playback of the recorded video.
+Javascript in an external file. The second element plays the Blob created.
+
+Two buttons, one for starting the recording and another for uploading it. When the upload button is pressed it calls the upload.php script that then stores the file with a randomly generated filename with a webm file-extension.
+
+###JS#
+
+The JS uses getUserMedia (https://w3c.github.io/mediacapture-main/getusermedia.html) to get the webcam device and provide it for the capture video element. To record video it uses MediaRecorder (http://w3c.github.io/mediacapture-record/MediaRecorder.html)
 
 ##HTTPS#
 To transmit video or other data between client and server HTTPS protocol should be used. HTTPS is a protocol for secure data transmission. The main purpose of HTTPS is to protect against man in the middle attacks. If HTTPS is used the program doesn't have to encrypt the data to be protected against such attacks.
