@@ -2,7 +2,6 @@ User-stories:
 1.	As a teacher I want to be able to log in and out of the system  
 
 	1.1.	As a student I want to be able to log in and out of the system
-
 2.	As a student I want to be able to navigate to the course on the particular Learning Management System
 3.	As a teacher I want to be able to create a question (exam)
 	3.1.	As a teacher I want to be able to upload a video
