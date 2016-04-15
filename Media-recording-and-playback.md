@@ -22,7 +22,7 @@ Two buttons, one for starting the recording and another for uploading it. When t
 
 The JS uses getUserMedia (https://w3c.github.io/mediacapture-main/getusermedia.html) to get the webcam device and provide it for the capture video element. To record video it uses MediaRecorder (http://w3c.github.io/mediacapture-record/MediaRecorder.html)
 
-##PHP#
+####PHP#
 
 Serverside code for generating a random filename and saving it in the upload folder. Also provides a list of files for the bottom half of the html-page.
 
