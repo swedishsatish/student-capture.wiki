@@ -49,7 +49,6 @@ public class HelloWorldController {
     }
 }
 ```
-
 8. Open a terminal and go to the root of the project. In this folder there should be a file called _pom.xml_. From this folder run _mvn spring-boot:run_ from the terminal.
 
 9. This may install some files and then starts a webserver.
