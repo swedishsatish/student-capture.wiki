@@ -15,6 +15,17 @@ If a system that is handling personal information contains a completion form, th
 All kinds of information that directly or indirectly can be linked to a physical person that is alive does count as personal information. 
 Both photo identification and video recordings are considered as personal information, and therefore has to be treated very carefully. All photos and video recordings of a person do require the consent of the involved person. One solution for solving the photo identification problem might be to let the users to upload a photo themselves. This involves their consent.
 
+## Time of storage of the personal information
+The fundamental criteria of storing personal information, according to the swedish personal data act, is that the information should not be kept for a duration longer than necessary with respect to the purpose of storing said information.
+If there are other provisions on the protection of personal information in another law or regulation, for example registry law then that rule applies.
+Later occurred factors can lead to the stored information being stored longer than expected.
+
+## When personal information is removed
+Storing personal information is only allowed if the purpose behind the collection of personal information is stated and specified before the collection begins or during the collection. These purposes define when the personal information has to be removed, meaning that collected information must be removed when it has fulfilled its purpose. The information also needs to be removed if it for any reason can no longer be considered accurate and relevant, that is, it has become irrelevant in relation to the purpose.
+The information allowed to process information follows from 10-22 §§ in the swedish personal data act, should any of these regulations not be permitted or no longer exist the information is no longer allowed to be stored and must be removed.
+
+## Protected identity
+Individuals with a protected identity do have the opportunity to make a request for fake personal information to ensure their safety, since they are at risk of danger. Regarding the management of their personal information extreme caution must be taken when handling such important files. The system has to make sure that no unauthorized person has access to the files. 
 
 # Consent
 Consent [2] involves the following rules: 
@@ -33,18 +44,6 @@ The consent has to be particular, which states that there can not be a general c
 
 
 
-# Storage of personal information
-## Time of storage of the personal information
-The fundamental criteria of storing personal information, according to the swedish personal data act, is that the information should not be kept for a duration longer than necessary with respect to the purpose of storing said information.
-If there are other provisions on the protection of personal information in another law or regulation, for example registry law then that rule applies.
-Later occurred factors can lead to the stored information being stored longer than expected.
-
-## When personal information is removed
-Storing personal information is only allowed if the purpose behind the collection of personal information is stated and specified before the collection begins or during the collection. These purposes define when the personal information has to be removed, meaning that collected information must be removed when it has fulfilled its purpose. The information also needs to be removed if it for any reason can no longer be considered accurate and relevant, that is, it has become irrelevant in relation to the purpose.
-The information allowed to process information follows from 10-22 §§ in the swedish personal data act, should any of these regulations not be permitted or no longer exist the information is no longer allowed to be stored and must be removed.
-
-## Protected identity
-Individuals with a protected identity do have the opportunity to make a request for fake personal information to ensure their safety, since they are at risk of danger. Regarding the management of their personal information extreme caution must be taken when handling such important files. The system has to make sure that no unauthorized person has access to the files. 
 
 # Mandatory educational element, Umeå University
 According to the decision of the Vice-Chancellor of Umeå University regarding examination and educational elements, this kind of assignment would be within the frames of an mandatory educational element: 
