@@ -1,4 +1,5 @@
-# Management of personal information in schools [1]
+# Personal information in schools systems 
+This section will take storage and management regarding personal information by regulation and law [1].
 
 ## Internet login
 Since the university’s system is available via the web and contains important personal information about users, a security requirement is needed. This means that the system has to be sure that the right person is accessing the system and its files, and has only access to data they are not entitled to. A strong authentication is required and the personal information has to be protected by encryption, minimum security requirement can be compared to SSL/TLS.
