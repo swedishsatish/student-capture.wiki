@@ -13,6 +13,7 @@ To run a snippet of code someone has written, it needs to be converted into a WA
 ## Create it manually
 
 # Run your WAR-file in Tomcat
+If there is a server up and running you only need to add the .war-file to the webapps directory.
 
 # Usage of mod_proxy_balancer
 We have not looked into this that much, but with a quick Google search we found a page that described how to set this up. This is something we have not had the time to test, but it seems that it is not the most difficult task, although we don't know. Here is the link to the blog post: <https://blogs.oracle.com/oswald/entry/easy_http_load_balancing_with>
