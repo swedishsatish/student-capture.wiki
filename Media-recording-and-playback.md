@@ -11,7 +11,11 @@ The WebRTC components, when implemented in a browser can be accessed using the J
 ##Media format#
 The default media container format that is used by WebRTC components is the WebM format. It is a free, open container format that is partially based on the Matroska container format. WebM was designed with efficiency in mind, allowing it to be used on devices with relatively low performance such as older PCs and smartphones.
 
-The VP8/9 codecs are used for video compression, which produces a decent image quality even at relatively low bitrates and video resolutions. They use the new BSD software license, and requires no royalty payments.
+The VP8/9 codecs are used for video compression, which produces a decent image quality even at relatively low bitrates and video resolutions. They are both owned by Google but uses the new BSD software license, thus requiring no royalty payments or licensing fees.
+
+For audio compression, the container uses the Opus codec. It is also a free, open format that supports various sampling rates and bitrates. It was also designed for efficiency and simplicity, which makes encoding or decoding a lot easier on older devices with less performance at hand. Just like VP8/9, it uses the new BSD software license and requires no licensing fees of any kind. 
+
+Support for the WebM format is relatively global, since all common web browsers have native support for it. Exceptions are Internet Explorer and smartphone devices using iOS, although the latter may or may not support it unofficially through third-party software.
 
 ##Video playback and recording#
 
