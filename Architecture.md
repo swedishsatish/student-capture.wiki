@@ -1,4 +1,4 @@
-#Web layer
+1. #Web layer
 
 The different components in the web layer is described below. 
 
@@ -9,7 +9,7 @@ The picture below describes the different views and the components that can exis
 ##Mobile devices
 Mobile devices will only (if at all) be supported through the web interface and not through dedicated apps.
 
-#Service Layer
+2. #Service Layer
 
 The service layer is composed of a webserver along with a number of application servers. The webservers provide a unified front to the user and hides the underlying design of the system.
 
