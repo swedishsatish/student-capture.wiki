@@ -1,1 +1,1 @@
-https://github.com/student-capture/student-capture/wiki/_new?wiki%5BVideo%5D=_Sidebar#
+#Video#
