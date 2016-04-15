@@ -15,7 +15,7 @@ The VP8/9 codecs are used for video compression, which produces a decent image q
 
 For audio compression, the container uses the Opus codec. It is also a free, open format that supports various sampling rates and bitrates. It was also designed for efficiency and simplicity, which makes encoding or decoding a lot easier on older devices with less performance at hand. Just like VP8/9, it uses the new BSD software license and requires no licensing fees of any kind. 
 
-Support for the WebM format is relatively global, since all common web browsers have native support for it. For now, the only exceptions are Internet Explorer and smartphone devices using iOS, although the latter may or may not support it unofficially through third-party software.
+Support for the WebM format is relatively global, since all common web browsers have native support for it. For now, the only possible exceptions are Internet Explorer and smartphone devices using iOS, where it is supported unofficially through third-party plugins.
 
 ##Video playback and recording#
 
