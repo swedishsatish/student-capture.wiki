@@ -55,6 +55,7 @@ The **Metalogger** is used to back up the meta data from the **Master** in order
 
 1. TODO
 
+
 #### Client
 The **Client** is used to retreive and store the files in the file system.
 
@@ -63,3 +64,109 @@ The **Client** is used to retreive and store the files in the file system.
 3. On the **Master** server edit the file `/etc/mfs/mfsexports.cfg` and add an entry for the new **Client** on the format `192.168.1.2/24 / rw,alldirs,maproot=0` where `192.168.1.2/24` is the **Client** IP.  
 4. Restart the **Master** server by first issuing `/usr/sbin/mfsmaster stop` and then `/usr/sbin/mfsmaster start`.  
 5. Start the **Client** by issuing `/usr/bin/mfsmount /mnt/mfs -H mfsmaster`.
+
+Security:
+General security for file system and server:  
+https://www.digitalocean.com/community/tutorials/7-security-measures-to-protect-your-servers  
+https://www.digitalocean.com/community/tutorials/an-introduction-to-securing-your-linux-vps  
+http://www.cyberciti.biz/tips/linux-security.html  
+http://www.tecmint.com/linux-server-hardening-security-tips/  
+
+Filesystem encryption: dm-crypt/luks for linux  
+Tutorial:https://help.ubuntu.com/community/EncryptedFilesystemHowto  
+Disk:   
+this is Overkill, not all the files must be encrypted, for example teacher videos?    
+There may be some impact on the performance if the whole drive is encrypted but more   
+Secure. The other big negative thing about encrypting the drive is that it is hard to restore   
+the data if somethings goes wrong, but there is not a problem because we have to use   
+backups on the data.  
+      
+https://wiki.archlinux.org/index.php/Dm-crypt/Drive_preparation  
+First of all secure erasure of the hard disk drive and overwrite the drive with random data,   
+then when the encrypted files is inserted to the drive it is almost impossible for   
+a hacker to distinguish what data that is the file.  
+
+File:   
+[7 ways to encrypt a file in linux](http://www.tecmint.com/linux-password-protect-files-with-encryption/)  
+Affects performance, maybe same way as disc encryption.  
+There are several ways to encrypt a file in linux, One example is GnuPG.  
+To make it more secure it is safer to have a file with the encryption key stored and   
+encrypted on the drive, then when the system want to access a file it have to decrypt the   
+encrypted key with a master key to decrypt the file. This makes it harder for   
+hackers to just have a password generator and try all combinations.   
+
+  
+GnuPG Example:  
+
+Install GnuPG:   
+    $ sudo apt-get install gnupg  
+    # yum install gnupg  
+  
+Encrypt file:  
+    $ gpg -c ~/yourFile.txt  
+It will prompt for a password that you have to repeat to encrypt the file.  
+Then a copy of the file is created but encrypted and in gpg format.  
+  
+Decrypt file  
+    $ gpg ~/yourFile.txt.gpg  
+It will prompt for the password to decrypt it.   
+If the password is correct then the file will be decrypted.  
+
+![Security Overview](https://raw.githubusercontent.com/student-capture/student-capture/master/img/Screenshot%20from%202016-04-13%2013%3A03%3A56.png)  
+
+----------------------------------------------------------------------------------------------------------------------  
+More security  
+----------------------------------------------------------------------------------------------------------------------  
+SSH keys:  
+More secure, so that only the server can access the files from the file-system.  
+
+SFTP instead of FTP:  
+More secure, using the same base as security protocol as ssh.  
+
+Firewall:  
+Only accept HTTP or SQL, don’t accept data from other ports.  
+Example for unix/linux system: UFW firewall  
+HTTP (port 80)  
+MySQL (port 3306)  
+  
+Update often:  
+Always be updated when new updates for firewall and other programs, may fix security holes and protect from new threats.  
+
+Download/install:  
+Always be sure when downloading new software, take from official site, is it necessary to download? And what ports is it using, may be holes in the program.  
+
+Ports:  
+Close all ports that isn't used, more secure if the system isn't listening on other ports.  
+Check what ports the programs are using to minimize them (open ports).  
+
+Root login:  
+Disable root login after configuring sudo access. Popular target for hackers and malware.  
+
+malware:  
+Search often for malware in the system to be sure if something exists that should not.  
+
+Boot:  
+Disable programs that start when system boots, to make it more secure from holes in programs, and of course faster system.
+
+X Windows:  
+Disable to make it little more secure from other users.  
+
+Integrity checking:  
+Very good way to detect local (and also network) attacks on your system is to run an integrity checker like Tripwire, Aide or Osiris.  
+
+Turn off ipv6:  
+If the ipv6 protocol isn't used then disable it, the less things open the more secure it is.  
+
+Secure open ssh: http://www.cyberciti.biz/tips/linux-unix-bsd-openssh-server-best-practices.html  
+
+File permissions!!  
+
+Backup:   
+3 times a week depending on how often the files is stored and so on.  
+
+USB:  
+Restrict usb access so that copying files onto usb is not allowed.  
+
+Network security:  
+Ignore ICMP or Broadcast Request.  
+
