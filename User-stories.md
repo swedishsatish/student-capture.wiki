@@ -20,10 +20,9 @@
 	4.3.	As a student I want to be able to watch a video regarding the question
 5.	As a teacher I want to see logged information about submissions
 
-	5.1.	As a teacher I want to be able to grade each student submission
+	5.1.	As a teacher I want to be able to give a student submission feedback and/or a grade
 6.	As a user I want to be able to access the system through my web-browser
-
-	6.1.	As a teacher I want to be able to give a student submission feedback and/or a grade
+	
 7.	As a student I want to be able to view the feedback and grading from the teacher 
 8.	As a student I don’t want to be able to pause, rewind or delay they question
 9.	As a student I want to be able to leave a blank answer to a question
