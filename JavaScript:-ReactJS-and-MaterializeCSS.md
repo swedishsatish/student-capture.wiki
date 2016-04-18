@@ -247,3 +247,10 @@ The loadCounterFromServer sends a GET request to the server and if it succeeds, 
   </body>
 </html>
 ```
+
+# Other resources
+Here are some other resources if you want to know more about ReactJS, MaterializeCSS or if you want to refresh your JavaScript and HTML knowledge.
+
+ReactJS: https://facebook.github.io/react/docs/getting-started.html
+MaterializeCSS: http://materializecss.com/getting-started.html
+JavaScript/HTML: http://www.w3schools.com/
