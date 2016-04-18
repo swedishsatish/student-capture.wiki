@@ -1,65 +1,100 @@
 # Introduction
 
 ## Interaction from a Student-view
-
-![Login](http://i66.tinypic.com/sfjl7s.png)
+### Attempting task
 
 Login window
+![Login](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2025.png)
 
-![newFeedbackAvailable](http://i64.tinypic.com/2uffvq1.png)
+Home screen
+![Home](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%201.png)
 
-New feedback available for a task.
+Course overview
+![cOverview](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%202.png)
 
-![ViewFeedback](http://i67.tinypic.com/20hkhp5.png)
+Assignment overview
+![aOverview](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%203.png)
 
-View feedback.
+Task introduction
+![tIntro](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%205.png)
 
-![TaskNotComp](http://i66.tinypic.com/ouqqa8.png)
+Task portal (before attempt)
+![tPortal1](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%207.png)
 
-Task not completed.
+Student video recording
+![newVideo](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2014.png)
 
-![ViewOtherStuSub](http://i66.tinypic.com/1zclk42.png)
+Task portal (after attempt)
+![tPortal2](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2016.png)
 
-View other students submissions.
+Task portal (graded task)
+![tPortal3](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2019.png)
 
-![SubmitSub](http://i63.tinypic.com/5fpx8n.png)
+### Checking feedback
+Task main screen (first look after grading)
+![tMain2](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2020.png)
 
-Submit your submission.
+Task portal (old task, grade already checked)
+![tPortal2](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2024.png)
 
-![SettingMenu](http://i64.tinypic.com/2zyev4p.png)
-
-Setting menu
-
-![TaskAlreadyComp](http://i63.tinypic.com/348plx0.png)
-
-Task already completed and graded.
-
-![TestHardware](http://i63.tinypic.com/2lw0io3.png)
-
-Test hardware
-
-![TaskCompButNotGraded](http://i64.tinypic.com/2woamhy.png)
-
-Task completed but not graded.
+Grade window
+![gradeView](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2028.png)
 
 ## Interaction from a Teacher-view
+### Creating new assignment and task
 
-![1](http://i63.tinypic.com/eg5pp5.png)
+Login window
+![Login](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2039.png)
 
-![2](http://i68.tinypic.com/17wfbc.png)
+Home screen
+![teacherHome](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2026.png)
 
-![3](http://i65.tinypic.com/2942mbr.png)
+Contextual menu 1
+![cMenu1](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2027.png)
 
-![4](http://i64.tinypic.com/20rqqtz.png)
+New assignment
+![newAssignment](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2032.png)
 
-![5](http://i64.tinypic.com/9h5on8.png)
+New task
+![newTask](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2033.png)
 
-![6](http://i68.tinypic.com/2w7l7vb.png)
+Task video recording
+![teacherVideoRec](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2037.png)
 
-![7](http://i63.tinypic.com/140epmw.png)
+Task rules
+![taskRules](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2035.png)
 
-![8](http://i67.tinypic.com/72uaus.png)
+Published task with contextual menu
+![cMenu2](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2041.png)
 
-![9](http://i63.tinypic.com/29lfbyx.png)
+### Grading submissions
 
-![10](http://i66.tinypic.com/28qrs6c.png)
+Contextual menu
+![cMenu3](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2044.png)
+
+Grading overview
+![gradesOverview](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2045.png)
+
+Grading window
+![gradeView](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2047.png)
+
+Confirmation window
+![confirmation](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2048.png)
+
+Finished grading
+![gradesComplete](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2049.png)
+
+Contextual menu after grading
+![cMenu4](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2051.png)
+
+## Shared functionality
+### Testing hardware
+
+Menu 1
+![Menu1](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2015.png)
+
+Menu 2
+![Menu2](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2017.png)
+
+Testing window
+![hardwareTest](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2018.png)
