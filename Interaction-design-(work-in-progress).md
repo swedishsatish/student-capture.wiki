@@ -40,6 +40,13 @@ Task portal (old task, grade already checked)
 Grade window
 ![gradeView](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2028.png)
 
+### Videos of student interaction
+[Attempting task and viewing other submissions](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/s_taskAttemptAndViewingSubmissions.mov?raw=true)
+
+[Viewing new feedback](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/s_viewingNewFeedback.mov?raw=true)
+
+[Viewing old feedback](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/s_viewingOldFeedback.mov?raw=true)
+
 ## Interaction from a Teacher-view
 ### Creating new assignment and task
 
@@ -87,6 +94,11 @@ Finished grading
 Contextual menu after grading
 ![cMenu4](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/teacher/Web%201280%20%E2%80%93%2051.png)
 
+### Videos of teacher interaction
+[Creating and publishing new assignment and task](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/t_createAndPublishTask.mov?raw=true)
+
+[Grading task](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/t_gradingTask.mov?raw=true)
+
 ## Shared functionality
 ### Testing hardware
 
@@ -98,3 +110,6 @@ Menu 2
 
 Testing window
 ![hardwareTest](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2018.png)
+
+### Videos of shared interaction
+[Testing hardware](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/s_testingHardware.mov?raw=true)
