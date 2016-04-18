@@ -8,7 +8,7 @@ To show how to use these two frameworks we have created four examples.
 4. The fourth example is a simple ReactJS page that talks to a Tomcat web server. In this example the server code is also included. 
 
 # Example 1: Simple ReactJS
-```
+```html
 <!DOCTYPE html>
 <html>
   <head>
