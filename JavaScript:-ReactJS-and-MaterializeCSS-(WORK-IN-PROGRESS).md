@@ -56,7 +56,7 @@ To show how to use these two frameworks we have created four examples.
 The above code creates the first example, to try it out just copy it into a .html file and open the same file with your browser. ReactJS makes is based on components that a user can create themselves. They have a couple of functions, such as the render function in the above example. In the render function you put the html code that decides how the component look. There is also the handClick function in the above example, which is self explanatory and there exists other functions that can be implemented, query the ReactJS documentations for more information about those. Lastly it's also possible to create your own functions and add them to a ReactJS component. ReactJS takes care of the rendering. First a react class is created and bound to the variable  LikeButton. ReactJS adds the button to the html document in the function ReactDOM.render. The first argument to this function is what to render and the second is which element in the html document to render to. 
 
 # Example 2: Simple MaterializeCSS
-```
+```html
 <!DOCTYPE html>
   <html>
     <head>
@@ -78,7 +78,7 @@ The above code creates the first example, to try it out just copy it into a .htm
 ```
 Not much to say about this example, it's very basic. The MaterializeCSS code is the class field value in the h1 tag. This points to a CSS class that decides the look of the header. 
 # Example 3: ReactJS and MaterializeCSS
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -135,7 +135,7 @@ This is a big code snippet, most of it is just from a MaterializeCSS template, b
 
 # Example 4: ReactJS, Tomcat and Java EE
 This example show how a ReactJS webpage can communicate with a Tomcat web server with the help of Java EE HttpServlets. First the Java code:
-```
+```java
 package servlet;
 
 import java.io.IOException;
@@ -176,7 +176,7 @@ public class ReactServlet extends HttpServlet {
 }
 ```
 A HttpServlet is a class that has methods for handling HTTP requests and responses. It has methods for each of the HTTP methods such as GET, POST e.t.c. A HttpServlet is also bound to a URL. This is done with the annotation just before the class code starts. In this case the servlet is bound to /ReactServlet. This means that all requests done to www.somepage.se/react_test/ReactServlet is routed to this class. The "react_test" part is the name of the web-application. The HttpServlet in above just handles GET requests, this is done in the doGet method. This method responds with the value of the counter in a JSON string and then increments the counter. Now to the ReactJS code that sends the request:
-```
+```javascript
 var Counter = React.createClass({
 	//Function that gets data from server and saves it in this.state.data
 	//with the function this.setState
@@ -225,7 +225,7 @@ ReactDOM.render(
 ```
 The most important parts of this script are the componentDidMount and loadCounterFromServermethods in the Counter ReactJS class. The componentDidMount method gets called the first time the ReactJS class is rendered.In this case it gets information from the server once with loadCounterFromServer and then sets and interval for the same method to be called once a second. 
 The loadCounterFromServer sends a GET request to the server and if it succeeds, uses the response to set the state of the class. States are private variables for a ReactJS class. Props are public that can be accessed from children components. When the state gets updated with new information the class is re-rendered automatically. Last but not least, the html code that gets sent from the server initially:
-```
+```html
 <!-- index.html -->
 <!DOCTYPE html>
 <html>
