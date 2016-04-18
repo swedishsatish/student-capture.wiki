@@ -11,7 +11,7 @@
 	3.2.	As a teacher I want to be able to record a video
 
 	3.3.	As a teacher I want to be able to specify the date and accepted time-frame that the student is allowed to begin their exam
-4.	As a student I want to be able to record video and audio
+4.	As a user I want to be able to record video and audio
 
 	4.1.	As a student I want to be able to submit an answer to a question
 
