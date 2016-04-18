@@ -113,3 +113,7 @@ Testing window
 
 ### Videos of shared interaction
 [Testing hardware](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/s_testingHardware.mov?raw=true)
+
+## Charts
+### Flow chart
+![flowchart](https://raw.githubusercontent.com/student-capture/student-capture/Development/PVT-GUI-images/flowchartGUI.png)
