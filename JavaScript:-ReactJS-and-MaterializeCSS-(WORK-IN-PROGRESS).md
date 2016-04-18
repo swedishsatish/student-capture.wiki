@@ -5,7 +5,9 @@ To show how to use these two frameworks we have created four examples.
 1. The first example is a simple webpage that toggles between two different strings when you press it. 
 2. The second example is a simple static MaterializeCSS page.
 3. The third example is a combination of ReactJS and MaterializeCSS.
-4. The fourth example is a simple ReactJS page that talks to a Tomcat web server. In this example the server code is also included. 
+4. The fourth example is a simple ReactJS page that talks to a Tomcat web server. In this example the server code is also included.
+
+If you want to try any of the three first examples, just copy the code to a .html file and then open that file with a browser.  
 
 # Example 1: Simple ReactJS
 ```html
@@ -53,7 +55,7 @@ To show how to use these two frameworks we have created four examples.
   </body>
 </html>
 ```
-The above code creates the first example, to try it out just copy it into a .html file and open the same file with your browser. ReactJS makes is based on components that a user can create themselves. They have a couple of functions, such as the render function in the above example. In the render function you put the html code that decides how the component look. There is also the handClick function in the above example, which is self explanatory and there exists other functions that can be implemented, query the ReactJS documentations for more information about those. Lastly it's also possible to create your own functions and add them to a ReactJS component. ReactJS takes care of the rendering. First a react class is created and bound to the variable  LikeButton. ReactJS adds the button to the html document in the function ReactDOM.render. The first argument to this function is what to render and the second is which element in the html document to render to. 
+ReactJS is based on components that are created with the React.createClass function, see above. Components have functions such as handleClick and render in the above example. The handleClick functions gets called when a component is clicked and the render function gets called when the component is rendered which means that is should contain the html code that decides how the component looks. Components can have child component and it's thus possible to create a tree of components. The component gets rendered with the ReactDOM.render function, with the component as the first parameter and the html element that the component should be bound to as the second parameter.
 
 # Example 2: Simple MaterializeCSS
 ```html
@@ -131,7 +133,7 @@ Not much to say about this example, it's very basic. The MaterializeCSS code is 
   </body>
 </html>
 ```
-This is a big code snippet, most of it is just from a MaterializeCSS template, but with a added ReactJS script. The ReactJS script is under the comment "REACT CODE HERE". It keeps track of how long the site has been opened and displays it on the webpage. We wanted to add it here just to show how ReactJS and MaterializeCSS would work together. 
+Most of the above example is just from a MaterializeCSS template, but with a added ReactJS script. The ReactJS script is under the comment "REACT CODE HERE". It keeps track of how long the site has been opened and displays it on the webpage. We wanted to add it here just to show how ReactJS and MaterializeCSS would work together. 
 
 # Example 4: ReactJS, Tomcat and Java EE
 This example show how a ReactJS webpage can communicate with a Tomcat web server with the help of Java EE HttpServlets. First the Java code:
