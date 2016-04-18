@@ -65,7 +65,7 @@ The **Client** is used to retreive and store the files in the file system.
 4. Restart the **Master** server by first issuing `/usr/sbin/mfsmaster stop` and then `/usr/sbin/mfsmaster start`.  
 5. Start the **Client** by issuing `/usr/bin/mfsmount /mnt/mfs -H mfsmaster`.
 
-### Security:  
+### Security  
 General security for file system and server:  
 https://www.digitalocean.com/community/tutorials/7-security-measures-to-protect-your-servers  
 https://www.digitalocean.com/community/tutorials/an-introduction-to-securing-your-linux-vps  
