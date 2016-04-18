@@ -53,7 +53,7 @@ To show how to use these two frameworks we have created four examples.
   </body>
 </html>
 ```
-The above code creates the first example, to try it out just copy it into a .html file and open the same file with your browser. ReactJS takes care of the rendering. First a react class is created and bound to the variable  LikeButton. ReactJS adds the button to the html document in the function ReactDOM.render. The first argument to this function is what to render and the second is which element in the html document to render to. 
+The above code creates the first example, to try it out just copy it into a .html file and open the same file with your browser. ReactJS makes is based on components that a user can create themselves. They have a couple of functions, such as the render function in the above example. In the render function you put the html code that decides how the component look. There is also the handClick function in the above example, which is self explanatory and there exists other functions that can be implemented, query the ReactJS documentations for more information about those. Lastly it's also possible to create your own functions and add them to a ReactJS component. ReactJS takes care of the rendering. First a react class is created and bound to the variable  LikeButton. ReactJS adds the button to the html document in the function ReactDOM.render. The first argument to this function is what to render and the second is which element in the html document to render to. 
 
 # Example 2: Simple MaterializeCSS
 ```
