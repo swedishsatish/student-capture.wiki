@@ -21,8 +21,9 @@ To test if our database works well we have developed a program in Java that:
 * Adds a video-file path to the database.
 * Searches for a specific student or video using their ID number.
 
-The program was tested with a remote access to the database on the computer yxa. The code for this program can be found here http://www8.cs.umu.se/~ens15asa/pvt/
-To use this program you will need to install the correct drivers. They can be found here https://jdbc.postgresql.org/download.html
+The program was tested with a remote access to the database on the computer yxa. The code for this program can be found here http://www8.cs.umu.se/~ens15asa/pvt/ .
+To use this program you will need to install the correct drivers. They can be found here https://jdbc.postgresql.org/download.html .
+The library downloaded from here will need to be added as an external library to whatever project you are working on. Make sure to download the right file, as it depends on the version of the JDK you are using.
 
 The address to the database is: int-nat.cs.umu.se:25432/postgres_db
 Where the user is postgres_user
