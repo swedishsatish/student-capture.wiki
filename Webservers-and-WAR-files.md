@@ -18,7 +18,8 @@ We in group 4 has come to the conclusion that the difference between Tomcat and 
     - If you get permission denied, change permissions with _chmod_
 
 # How to start your Spring-project in Eclipse
-
+## Spring
+First of all a introduction to spring can be found here: https://docs.spring.io/spring/docs/current/spring-framework-reference/html/overview.html
 ## Start a simple Hello World local host
 
 1. Start Eclipse Luna (4.4).
