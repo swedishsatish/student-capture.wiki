@@ -47,3 +47,4 @@
 22.	As a teacher I want to be able to save an exam for re-use
 23.	As a student I want to get notified of upcoming exams through email
 24.	As a teacher I want to terminate a course
+25.	As a teacher I want to show an external video in an exam
