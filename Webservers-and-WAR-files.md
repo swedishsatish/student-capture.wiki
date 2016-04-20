@@ -123,19 +123,15 @@ When changes are made the server must be restared. By replacing the plugin tag i
 
 #Better structure
 
-To be able to create package for controller/model create a class in the config package called Appconfig with the following content:
+To be able to create package for controller add 
 ```java
-package capture.config;
-
-import org.springframework.context.annotation.ComponentScan;
-import org.springframework.context.annotation.Configuration;
-import org.springframework.web.servlet.config.annotation.EnableWebMvc;
-
-@Configuration
-@EnableWebMvc
 @ComponentScan(basePackages = {"capture.controller"})
-public class AppConfig {
-}
+```
+below 
+```java
+@SpringBootApplication
 ```
 
-More packages can be added here with comma separated named example @ComponentScan(basePackages = {"capture.controller", "capture.controller"}). All packages doesn't have to be added here, only those that have some classes that are receiving http.
+in the CaptureApplication class.
+
+More packages can be added here with comma separated list example @ComponentScan(basePackages = {"capture.controller", "capture.controller"}). All packages doesn't have to be added here, only those that have some classes that are receiving http we think.
