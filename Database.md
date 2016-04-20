@@ -29,6 +29,7 @@ The address to the database is: int-nat.cs.umu.se:25432/postgres_db
 Where the user is postgres_user
 The password for the user can be read on the post-it note which is on the backside of yxa's screen
 
+### Connect
 To connect to the database, write the following on the command line:
 
 psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
