@@ -30,4 +30,5 @@ Where the user is postgres_user
 The password for the user can be read on the post-it note which is on the backside of yxa's screen
 
 To connect to the database, write the following on the command line:
+
 psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
