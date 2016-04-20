@@ -1,7 +1,7 @@
 Group 8 had as a responsibility to create a simple database which will be used to store information about the videos to be stored and other components of the software.
 
 ### SQL-dialect
-We have researched which language is best to be used to create the database in this situation. The results of our research was that the best-fitting language for this is **POSTgreSQL** for two reasons: 
+We have researched which database type is best to be used to create the database in this situation. The results of our research was that the best-fitting type for this is **POSTgreSQL** for two reasons: 
 * Due to the fact that most students in Umeå University have learned to program using this language. 
 * MySQL is owned by Oracle and has some requirements in order to be used. On the other hand, POSTgreSQL is open-source, which means that it is most likely to stay similar in the future.
 
@@ -28,3 +28,6 @@ The library downloaded from here will need to be added as an external library to
 The address to the database is: int-nat.cs.umu.se:25432/postgres_db
 Where the user is postgres_user
 The password for the user can be read on the post-it note which is on the backside of yxa's screen
+
+To connect to the database, write the following on the command line:
+psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
