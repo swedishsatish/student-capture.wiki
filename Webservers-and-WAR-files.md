@@ -123,7 +123,7 @@ When changes are made the server must be restared. By replacing the plugin tag i
 
 #Better structure
 
-To be able to create package for controller add 
+To be able to create more packages for example a controller package add 
 ```java
 @ComponentScan(basePackages = {"capture.controller"})
 ```
@@ -133,5 +133,3 @@ below
 ```
 
 in the CaptureApplication class.
-
-More packages can be added here with comma separated list example @ComponentScan(basePackages = {"capture.controller", "capture.controller"}). All packages doesn't have to be added here, only those that have some classes that are receiving http we think.
