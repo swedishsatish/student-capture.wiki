@@ -6,9 +6,9 @@ MooseFS uses a master server that stores metadata for every file in the system. 
 
 Chunk servers are connected to the master server. These servers will store data files and synchronize with each other.
 
-![](https://raw.githubusercontent.com/student-capture/student-capture/master/img/mooseRead.png)
+![](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/mooseRead.png)
 
-![](https://raw.githubusercontent.com/student-capture/student-capture/master/img/mooseWrite.png)
+![](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/mooseWrite.png)
 
 ### Why MooseFS?
 MooseFS uses multiple chunk servers to split files into “chunks”. The chunks are distributed over multiple servers which allows for even distribution of files as well as optimal bandwidth. This prevents single servers to be overloaded if a certain popular file is on it, instead the file will be divided into chunks on multiple servers. 
@@ -114,7 +114,7 @@ Then a copy of the file is created but encrypted and in gpg format.
 It will prompt for the password to decrypt it.   
 If the password is correct then the file will be decrypted.  
 
-![Security Overview](https://raw.githubusercontent.com/student-capture/student-capture/master/img/Screenshot%20from%202016-04-13%2013%3A03%3A56.png)  
+![Security Overview](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/Screenshot%20from%202016-04-13%2013%3A03%3A56.png)  
 
 ### More Security  
 #### SSH keys  
