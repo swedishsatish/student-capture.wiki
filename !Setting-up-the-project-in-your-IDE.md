@@ -1,6 +1,16 @@
 # Notis om java version
 I projektet kör vi Java 1.8. Eftersom denna inte finns (som standard) på alla labbdatorer kan man behöva göra lite extrasaker. Börja med att köra $java -version i terminalen och verifiera om det är 1.7 eller 1.8 som standard.
 
+Kör du saker i terminalen räcker det med att köra
+
+`export JAVA_HOME=/pkg/jdk/java8/`
+
+för att sedan
+
+`mvn spring-boot:run`
+
+ska bygga/köra projektet.
+
 # Eclipse
 1. File -> Import -> Maven -> Check out Maven Projects from SCM
 2. Klistra in https://github.com/student-capture/student-capture.git och finish
