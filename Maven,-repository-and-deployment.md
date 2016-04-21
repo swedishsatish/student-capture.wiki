@@ -26,9 +26,9 @@ Access is centralised, meaning a specialised guild will be in charge of code dep
 [This](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) guide shows how to install Maven and create a basic Maven project in the command line. We have created guides for both Eclipse and Intellij.
 
 # IntelliJ, import project from github #
-1. New Project -> Project from Version Control -> GitHub
+1. New Project -> Project from Version Control -> Git
 2. Wait for project to be downloaded.
-3. File -> Project Structure and specify SDK/JDK (1.7?)
+3. File -> Project Structure and specify SDK/JDK (1.8)
 4. Rightclick on the project -> Add Framework Support
 5. Choose Maven
 6. Done
