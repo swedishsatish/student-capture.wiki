@@ -6,7 +6,7 @@ The different components in the web layer is described below.
 
 The picture below describes the different views and the components that can exist within these. The information flow through the different layers is also shown in the figure below. This flow corresponds to the dotted lines and the white boxes are examples of possible web pages.
 
-![](https://raw.githubusercontent.com/student-capture/student-capture/master/img/flöde.png)
+![](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/flöde.png)
 
 ## 1.2 Mobile devices
 Mobile devices will only (if at all) be supported through the web interface and not through dedicated apps.
@@ -15,7 +15,7 @@ Mobile devices will only (if at all) be supported through the web interface and 
 
 The service layer is composed of a webserver along with a number of application servers. The webservers provide a unified front to the user and hides the underlying design of the system.
 
-![](https://raw.githubusercontent.com/student-capture/student-capture/master/img/logisk vy.png)
+![](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/logisk vy.png)
 
 ## 2.1 Webserver
 The webserver will handle requests for the static content of the web page. Requests that require a application based service will be distributed to the application servers. The webserver will also provide load balancing among the application servers.
@@ -66,7 +66,7 @@ The file server can be basic in functionality but has high requirements regardin
 # 4 Decisions regarding programming languages and frameworks
 During the design process of the architecture multiple spikes has been made by the different squads to motivate which frameworks and tools are to be used.
 
-![](https://raw.githubusercontent.com/student-capture/student-capture/master/img/fysisk vy.png)
+![](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/fysisk vy.png)
 
 ## 4.1 User interface
 The framework for construction the browser’s graphical user interface is preliminarily React and Materialize (for HTML, CSS and JavaScript).
