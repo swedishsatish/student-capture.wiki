@@ -1,4 +1,5 @@
-content coming soon™
+# Notis om java version
+I projektet kör vi Java 1.8. Eftersom denna inte finns (som standard) på alla labbdatorer kan man behöva göra lite extrasaker. Börja med att köra $java -version i terminalen och verifiera om det är 1.7 eller 1.8 som standard.
 
 # Eclipse
 1. File -> Import -> Maven -> Check out Maven Projects from SCM
