@@ -1,16 +1,3 @@
-# Notis om java version
-I projektet kör vi Java 1.8. Eftersom denna inte finns (som standard) på alla labbdatorer kan man behöva göra lite extrasaker. Börja med att köra $java -version i terminalen och verifiera om det är 1.7 eller 1.8 som standard.
-
-Sitter du på en java7 burk och vill bygga/köra via terminalen räcker det med att i bash köra 
-
-`export JAVA_HOME=/pkg/jdk/java8/`
-
-för att sedan med
-
-`mvn spring-boot:run`
-
-bygga/köra projektet.
-
 # Eclipse
 1. File -> Import -> Maven -> Check out Maven Projects from SCM
 2. Klistra in https://github.com/student-capture/student-capture.git och finish
@@ -49,3 +36,17 @@ Såja, nu run-config:
 3. Gröna pluset: välj Run Maven Goal
 4. i Command line, skriv spring-boot:run
 5. Ok, apply, färdig. Run för att köra projektet.
+
+# Notis om java version
+
+I projektet kör vi Java 1.8. Eftersom denna inte finns (som standard) på alla labbdatorer kan man behöva göra lite extrasaker. Börja med att köra $java -version i terminalen och verifiera om det är 1.7 eller 1.8 som standard.
+
+Sitter du på en java7 burk och vill bygga/köra via terminalen räcker det med att i bash köra 
+
+`export JAVA_HOME=/pkg/jdk/java8/`
+
+för att sedan med
+
+`mvn spring-boot:run`
+
+bygga/köra projektet.
