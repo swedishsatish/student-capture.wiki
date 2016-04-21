@@ -16,6 +16,7 @@ Om du sitter på en burk där Java8 är standard (dvs inte labbdatorerna) är du
 10. Ok
 
 Såja, nu för att köra:
+
 1. Kör-knappen
 2. Maven build
 3. I goals-fältet, skriv spring-boot:run
