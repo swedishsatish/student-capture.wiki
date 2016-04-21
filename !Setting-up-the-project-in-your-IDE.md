@@ -1,15 +1,15 @@
 # Notis om java version
 I projektet kör vi Java 1.8. Eftersom denna inte finns (som standard) på alla labbdatorer kan man behöva göra lite extrasaker. Börja med att köra $java -version i terminalen och verifiera om det är 1.7 eller 1.8 som standard.
 
-Kör du saker i terminalen räcker det med att köra
+Sitter du på en java7 burk och vill bygga/köra via terminalen räcker det med att i bash köra 
 
 `export JAVA_HOME=/pkg/jdk/java8/`
 
-för att sedan
+för att sedan med
 
 `mvn spring-boot:run`
 
-ska bygga/köra projektet.
+bygga/köra projektet.
 
 # Eclipse
 1. File -> Import -> Maven -> Check out Maven Projects from SCM
