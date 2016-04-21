@@ -21,4 +21,20 @@ Såja, nu för att köra:
 2. Maven build
 3. I goals-fältet, skriv spring-boot:run
 4. Apply
-5. Färdig, den där run-configgen går nu att använda
+5. Färdig, den där run-configgen går nu att använda och du kan börja hacka
+
+# IntelliJ
+
+1. File -> New Project from Version Control
+2. Högerklicka på projektet i project explorern och välj Add Framework Support
+3. Markera Maven och ok:a (den borde börja tanka spring nu)
+4. File -> Project Structure, Project-fliken
+5. New SDK, bläddra till /pkg/jdk/jdk1.8.0_25, ok och apply
+
+Såja, nu run-config:
+
+1. Run -> Edit configurations
+2. Scrolla ner, markera Make och ta bort med röda minustecknet. 
+3. Gröna pluset: välj Run Maven Goal
+4. i Command line, skriv spring-boot:run
+5. Ok, apply, färdig. Run för att köra projektet.
