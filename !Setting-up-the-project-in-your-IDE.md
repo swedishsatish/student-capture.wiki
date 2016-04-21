@@ -3,6 +3,7 @@ content coming soon™
 # Eclipse
 1. File -> Import -> Maven -> Check out Maven Projects from SCM
 2. Klistra in https://github.com/student-capture/student-capture.git och finish
+
 Om du sitter på en burk där Java8 är standard (dvs inte labbdatorerna) är du färdig nu, annars gör följande steg:
 
 3. Högerklicka projektet, properties, java build path, libraries-fliken
