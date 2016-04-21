@@ -4,7 +4,7 @@ content coming soon™
 1. File -> Import -> Maven -> Check out Maven Projects from SCM
 2. Klistra in https://github.com/student-capture/student-capture.git och finish
 
-Om du sitter på en burk där Java8 är standard (dvs inte labbdatorerna) är du färdig nu, annars gör följande steg:
+Om du sitter på en burk där Java8 är standard (dvs inte de flesta labbdatorerna) är du färdig nu, annars gör följande steg:
 
 3. Högerklicka projektet, properties, java build path, libraries-fliken
 4. Markera JRE Systems Library [JavaSE-1.8] (Unbound)
