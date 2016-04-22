@@ -1,7 +1,7 @@
 # Github #
 GitHub was already chosen by the project to facilitate the Version Control. The decision has been made to use only one git repository with separate Development and Production branches.
 
-Taking into account the fact that not everyone is experienced with Git, we have decided to institute a permission hierarchy into the repository. More specifically, the Production branch will be "protected", meaning that only a certain member of the Git/deploy guild will be able to merge the Development with Production. 
+Taking into account the fact that not everyone is experienced with Git, we have decided to institute a permission hierarchy into the repository. More specifically, the Production branch will be "protected", meaning that only a certain member of the Git/deploy/QA chapter will be able to merge the Development with Production. 
 
 # Maven #
 Maven is a tool for automating the building of software. The main purpose of Maven is to build Java projects but maven plugins exists for other languages such as C/C++, PHP, Ruby and Scala. We only made the spike on Maven using Java. Here are some reasons why we suggest Maven should be used in the project.
