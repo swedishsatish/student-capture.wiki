@@ -13,7 +13,7 @@ Welcome to the student-capture wiki!
 * [[Webservers and WAR files]]
 
 ## LTI
-* [[Getting a boilerplate Sakai LTI    connection]]
+* [[Getting a boilerplate Sakai    LTI connection]]
 * [[HowToLTI]]
 
 ## Authentication/Authorization
