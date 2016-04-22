@@ -35,7 +35,6 @@ Access is centralised, meaning a specialised guild will be in charge of code dep
 
 
 # Eclipse, import project from github #
-(step 2-4 is not needed if you are using eclipse kepler or later version as they got git installed by default)
 
 1. File -> Import -> Maven -> Check out Maven Projects from SCM
 2. Find more SCM-connectors in the m2e Marketplace 
