@@ -9,6 +9,71 @@ Course -> Edit Tools -> check: External Tools + (Plugin Tools) -> tool1
 ## LTI and LMS configuration
 
 
+# First integration 
+```
+Context Information:
+
+isInstructor() = true
+getConsumerKey() = 12345
+getUserLKey() = admin
+getUserKey() = 12345:admin
+getUserID() = 
+getUserEmail() = 
+getUserShortName() = Sakai
+getUserName() = Sakai Administrator
+getUserImage() = 
+getResourceKey() = 12345:content:7
+getResourceID() = 
+getResourceTitle() = jw1
+getCourseName() = Coolest site on Sakai
+getCourseKey() = 12345:1337
+getCourseID() = 
+getOutcomeSourceDID() = 016005e9691f8556fc0b687551c881304f0f1497d381db1cb83c2b447fc5bb7d:::admin:::content:7
+getOutcomeService() = http://localhost:8080/imsblis/service/
+Base String:
+POST&http%3A%2F%2Flocalhost%2Ftool.php&context_id%3D1337%26context_label%3DCoolest%2520site%2520on%2520Sakai%26context_title%3DCoolest%2520site%2520on%2520Sakai%26context_type%3DCourseSection%26ext_basiclti_submit%3DPress%2520to%2520continue%2520to%2520external%2520tool.%26ext_ims_lis_basic_outcome_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Fimsblis%252Fservice%252F%26ext_lms%3Dsakai-10.6%26ext_sakai_launch_presentation_css_url_list%3Dhttp%253A%252F%252Flocalhost%253A8080%252Flibrary%252Fskin%252Ftool_base.css%252Chttp%253A%252F%252Flocalhost%253A8080%252Flibrary%252Fskin%252Fneo-default%252Ftool.css%26ext_sakai_role%3Dmaintain%26ext_sakai_server%3Dhttp%253A%252F%252Flocalhost%253A8080%26ext_sakai_serverid%3Dgrytvante%26launch_presentation_css_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Flibrary%252Fskin%252Ftool_base.css%26launch_presentation_locale%3Den_US%26launch_presentation_return_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Fimsblis%252Fservice%252Freturn-url%252Fsite%252F1337%26lis_outcome_service_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Fimsblis%252Fservice%252F%26lis_person_name_family%3DAdministrator%26lis_person_name_full%3DSakai%2520Administrator%26lis_person_name_given%3DSakai%26lis_person_sourcedid%3Dadmin%26lis_result_sourcedid%3D016005e9691f8556fc0b687551c881304f0f1497d381db1cb83c2b447fc5bb7d%253A%253A%253Aadmin%253A%253A%253Acontent%253A7%26lti_message_type%3Dbasic-lti-launch-request%26lti_version%3DLTI-1p0%26oauth_callback%3Dabout%253Ablank%26oauth_consumer_key%3D12345%26oauth_nonce%3D360722755561386%26oauth_signature_method%3DHMAC-SHA1%26oauth_timestamp%3D1461333383%26oauth_version%3D1.0%26resource_link_id%3Dcontent%253A7%26resource_link_title%3Djw1%26roles%3DInstructor%252CAdministrator%252Curn%253Alti%253Ainstrole%253Aims%252Flis%252FAdministrator%252Curn%253Alti%253Asysrole%253Aims%252Flis%252FAdministrator%26tool_consumer_info_product_family_code%3Dsakai%26tool_consumer_info_version%3D10.6%26user_id%3Dadmin
+
+Compare This Base String
+
+Raw POST Parameters:
+
+context_id=1337 (ASCII)
+context_label=Coolest site on Sakai (ASCII)
+context_title=Coolest site on Sakai (ASCII)
+context_type=CourseSection (ASCII)
+ext_basiclti_submit=Press to continue to external tool. (ASCII)
+ext_ims_lis_basic_outcome_url=http://localhost:8080/imsblis/service/ (ASCII)
+ext_lms=sakai-10.6 (ASCII)
+ext_sakai_launch_presentation_css_url_list=http://localhost:8080/library/skin/tool_base.css,http://localhost:8080/library/skin/neo-default/tool.css (ASCII)
+ext_sakai_role=maintain (ASCII)
+ext_sakai_server=http://localhost:8080 (ASCII)
+ext_sakai_serverid=grytvante (ASCII)
+launch_presentation_css_url=http://localhost:8080/library/skin/tool_base.css (ASCII)
+launch_presentation_locale=en_US (ASCII)
+launch_presentation_return_url=http://localhost:8080/imsblis/service/return-url/site/1337 (ASCII)
+lis_outcome_service_url=http://localhost:8080/imsblis/service/ (ASCII)
+lis_person_name_family=Administrator (ASCII)
+lis_person_name_full=Sakai Administrator (ASCII)
+lis_person_name_given=Sakai (ASCII)
+lis_person_sourcedid=admin (ASCII)
+lis_result_sourcedid=016005e9691f8556fc0b687551c881304f0f1497d381db1cb83c2b447fc5bb7d:::admin:::content:7 (ASCII)
+lti_message_type=basic-lti-launch-request (ASCII)
+lti_version=LTI-1p0 (ASCII)
+oauth_callback=about:blank (ASCII)
+oauth_consumer_key=12345 (ASCII)
+oauth_nonce=360722755561386 (ASCII)
+oauth_signature=E3B/Ocq0j7BC4MXPmd/n5I4Cgsw= (ASCII)
+oauth_signature_method=HMAC-SHA1 (ASCII)
+oauth_timestamp=1461333383 (ASCII)
+oauth_version=1.0 (ASCII)
+resource_link_id=content:7 (ASCII)
+resource_link_title=jw1 (ASCII)
+roles=Instructor,Administrator,urn:lti:instrole:ims/lis/Administrator,urn:lti:sysrole:ims/lis/Administrator (ASCII)
+tool_consumer_info_product_family_code=sakai (ASCII)
+tool_consumer_info_version=10.6 (ASCII)
+user_id=admin (ASCII)
+```
+
 # Grade Submit 
 ### WE SENT 
 _sourcedId_ in  is the user that will be graded.
