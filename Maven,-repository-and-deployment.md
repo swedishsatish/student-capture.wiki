@@ -5,7 +5,7 @@ Taking into account the fact that not everyone is experienced with Git, we have 
 
 Since we are using a single repository with several branches, it has been agreed upon that development will be done in branches with stuff divided into packages. These packages will in the hierarchy be listed under src/main/java/studentcapture/. According to spring workings, the files in the config package decide which main class is run and the idea is that when maven runs this project, it builds and links everything to create a single output. 
 
-This system IS confusing if you are unfamiliar with Maven and Spring, so ask if something is unclear. In intelliJ, creating new packages is as simple as right clicking on the Java folder and creating one. 
+This system IS confusing if you are unfamiliar with Maven and Spring, so ask if something is unclear. In intelliJ, creating new packages is as simple as right clicking on the Java folder and creating one. In Eclipse the process is a bit more complex; create a new package manually in the src/main/java folder and name it studentcapture.CLASSNAME. 
 
 # Maven #
 Maven is a tool for automating the building of software. The main purpose of Maven is to build Java projects but maven plugins exists for other languages such as C/C++, PHP, Ruby and Scala. We only made the spike on Maven using Java. Here are some reasons why we suggest Maven should be used in the project.
