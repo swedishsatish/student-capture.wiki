@@ -30,6 +30,7 @@ All computers have the following packages installed:
 
 ### Services
 
+* External SSH-Login server [not installed yet]
 * LTI (apache)
 
 ## Pastaslev
@@ -47,8 +48,11 @@ All computers have the following packages installed:
 ### Specs
 
 * OS: Debian 8
+* X GB disk space reserved for MooseFS [not installed yet]
 
 ### Services
+
+* MooseFS [not installed yet]
 
 ## Paltslev
 
