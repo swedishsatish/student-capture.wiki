@@ -1,5 +1,9 @@
 Welcome to the student-capture wiki!
 
+## General info
+
+* [[Project room]] - information about the resources in the project room. (*Computers etc.*)
+
 ## Design
 * [[Architecture]]
 * [[Business rules and regulations]]
