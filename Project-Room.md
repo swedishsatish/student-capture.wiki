@@ -28,6 +28,8 @@ At MC343 we have a project room. In this page, all relevant information about th
 
 ### Services
 
+* Presentations via Projector
+
 ## Diskborste
 
 ### Specs
