@@ -2,6 +2,16 @@ At MC343 we have a project room. In this page, all relevant information about th
 
 # Computers
 
+All computers have the following packages installed:
+
+* git
+* java-8-oracle
+* emacs24
+* apache2
+* zsh
+* slack
+* chromium
+
 ## Grytvante
 
 ### Specs
