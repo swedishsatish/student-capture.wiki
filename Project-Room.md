@@ -20,15 +20,7 @@ At MC343 we have a project room. In this page, all relevant information about th
 
 ### Services
 
-* apache (LTI)
-
-## Osthyvel
-
-### Specs
-
-* OS: Debian 8
-
-### Services
+* LTI (apache)
 
 ## Pastaslev
 
