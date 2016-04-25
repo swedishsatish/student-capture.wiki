@@ -12,6 +12,16 @@ At MC343 we have a project room. In this page, all relevant information about th
 
 * Sakai 10.6
 
+## Stekspade
+
+### Specs
+
+* OS: Debian 8
+
+### Services
+
+* apache (LTI)
+
 ## Osthyvel
 
 ### Specs
