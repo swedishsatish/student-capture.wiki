@@ -33,3 +33,16 @@ The password for the user can be read on the post-it note which is on the backsi
 To connect to the database, write the following on the command line:
 
 psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
+
+### Methods
+These are the methods we discussed to be worked this sprint(2).
+
+video getAssignmentVideo(courseID, assignmentID)
+Boolean setGrade(courseID, assignmentID, studentID, grade, teacherID)
+video getStudentVideo(courseID, assignmentID, studentID)
+login(userID, password)
+Boolean createAssignment(courseID, title, startDate, endDate, minTime, maxTime, published, video)
+Boolean addSubmission(courseID, assignmentID, studentID, video)
+List getAssignmentInfo(courseID, assignmentID)
+video/text getFeedback(courseID, assignmentID, studentID)
+Boolean setFeedback(courseID, assignmentID, studentID, video/text)
