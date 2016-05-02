@@ -1,5 +1,5 @@
 #Video#
-The webpages for recording video both from student's perspective (studentVideo.html) and teacher's perspective (teacherVideo.html) on the development branch. Both pages also use their own javascript (studentMain.js and teacherMain.js.
+The webpages for recording video both from student's perspective (studentVideo.html) and teacher's perspective (teacherVideo.html) are on the development branch. Both pages also use their own javascript (studentMain.js and teacherMain.js.
 
 ##Record webcam#
 
