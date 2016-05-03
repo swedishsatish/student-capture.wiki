@@ -1,4 +1,4 @@
-# Get feedback from the system
+# Handle feedback in the system
 
 The feedback controller provides an interface towards the browser based client for retrieving or storing information about grades and feedback files from a teacher. 
 
