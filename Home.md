@@ -37,6 +37,10 @@ Welcome to the student-capture wiki!
 * [[Database]]
 * [[File system (MooseFS)]]
 
+## Service layer
+* [[Feedback In/Out]]
+
+
 ===============
 
 # What is it?
