@@ -19,6 +19,7 @@ Welcome to the student-capture wiki!
 * [[Maven, repository and deployment]]
 * [[Webservers and WAR files]]
 * [[Getting started with Apache Tomcat 8.0.x]]
+* [[How to use CSRF in your JSON requests]]
 
 ## LTI
 * [[Getting a boilerplate Sakai LTI connection]]
