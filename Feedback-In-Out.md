@@ -31,4 +31,4 @@ setGrade takes the following values as input: assignmentID, teacherID, studentID
 
 setFeedback takes the following values as input: assignmentID, studentID, feedbackVideo, feedbackText, courseID, courseCode and returns true if the feedback was successfully saved to the database.
 
-Teacher can give feedback either as video, text or both.
+The teacher can give feedback either as video, text or both.
