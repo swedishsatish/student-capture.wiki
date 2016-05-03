@@ -6,6 +6,15 @@ The feedback controller provides an interface towards the browser based client f
 
 Given a specific course, exam and a student identification code, the feedback and grade for a student can be retrieved from the data layer. At this current point of time the controller is in a prototype state and takes arbitrary input parameters. The controller completely lacks any form of validation regarding user, course or exam.
 
+The controller is able to retrieve a grade and meta data regarding the grading if it is present in the database. Currently a video file containing the teachers verbal feedback can be sent to the client if it is stored locally on the server.
+
+Further points of development are:
+* Retrieve video files from the moose fs.
+* Retrieve the user ID from the system (dont allow the user to manually input a user id)
+* Retrieve the course code from the system (dont allow the user to manually input a course code)
+* Retrieve the exam ID from the system (dont allow the user to manually input a exam ID)
+
+
 A men den här är för att hämta och lägga in feedback
 den kommunicerar med de här andra komponenterna
 
