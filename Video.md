@@ -27,7 +27,7 @@ Certain parameters has to be passed as a URL value as for now. At this time, onl
 
 Method name: getAssignmentVideo()
 
-Return value: ResponseEntity<InputStreamResource> 
+Return value: ResponseEntity InputStreamResource
 
 Spring method that receives the HTTP GET request.
     - assignmentID 	-> the ID of the assignment.  
