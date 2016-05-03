@@ -49,4 +49,4 @@ These are the methods we discussed to be worked on this sprint(2).
 
 ### Database tables
 
-![](https://computing-science.slack.com/messages/pvt-5dv151-database/files/)
+![Database tables](https://computing-science.slack.com/messages/pvt-5dv151-database/files/)
