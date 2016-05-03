@@ -23,13 +23,12 @@ VideoInController then tests whether the user is valid and sends the submission 
 # VideoOutController
 
 The video out controller manages the callable functions for streaming a video from the server --> user web browser.
-Certain parameters has to be passed as a URL value as for now. At this time, only assignment video streaming are implemented but the full feature shall not be too far away (read this or next week). The parameters that shall be passed in the URL are the following /{courseCode}/{courseId}/{assignmentId} and will then be parsed as path variables by the 
+Certain parameters has to be passed as a URL value as for now. At this time, only assignment video streaming are implemented but the full feature shall not be too far away (read this or next week). The parameters that shall be passed in the URL are the following /{courseCode}/{courseId}/{assignmentId} and will then be parsed as path variables by the method.
 
+Spring method that receives the HTTP GET request.
 Method name: getAssignmentVideo()
 
 Return value: ResponseEntity InputStreamResource
-
-Spring method that receives the HTTP GET request.
     
     - assignmentID 	-> the ID of the assignment.  
     - courseID 		-> the ID of the course.  
