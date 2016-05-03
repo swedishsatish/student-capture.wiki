@@ -34,13 +34,14 @@ Welcome to the student-capture wiki!
 * [[JavaScript: ReactJS and MaterializeCSS]]
 * [[Media recording and playback]]
 
+## Service layer
+* [[Feedback In/Out]]
+* [[Video]]
+* [[Video Request]]
+
 ## Data layer
 * [[Database]]
 * [[File system (MooseFS)]]
-
-## Service layer
-* [[Feedback In/Out]]
-
 
 ===============
 
