@@ -8,6 +8,8 @@ Given a specific course, exam and a student identification code, the feedback an
 
 The controller is able to retrieve a grade and meta data regarding the grading if it is present in the database. Currently a video file containing the teachers verbal feedback can be sent to the client if it is stored locally on the server.
 
+browser -> feedbackController -> datalayerCommunicator
+
 Further points of development are:
 * Retrieve video files from the moose fs.
 * Retrieve the user ID from the system (dont allow the user to manually input a user id)
@@ -16,7 +18,5 @@ Further points of development are:
 * Clean input data coming in to the controller, input data is considered unsafe since its possible to manually send any package to the service. 
 
 
-A men den här är för att hämta och lägga in feedback
-den kommunicerar med de här andra komponenterna
 
 ## Storing feedback in the data layer
