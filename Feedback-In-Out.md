@@ -21,4 +21,13 @@ Further points of development are:
 
 ## Teacher stores feedback in the data layer
 
-After the teacher has reviewed the student's submission he can choose to give feedback and/or set a grade. The two implemented methods 
+After the teacher has reviewed the student's submission he can choose to give feedback and/or set a grade.
+
+INSERT HOW THE GUI INTERACTS WITH DATALAYER
+
+To store feedback there are two methods available in the datalayercommunicator, they are setGrade and setFeedback.
+
+setGrade takes the following values as input: assignmentID, teacherID, studentID, grade and returns true if the grade was successfully saved to the database.
+
+setFeedback takes the following values as input: assignmentID, studentID, feedbackVideo, feedbackText, courseID, courseCode and returns true if the feedback was successfully saved to the database.
+
