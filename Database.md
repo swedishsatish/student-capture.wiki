@@ -46,3 +46,7 @@ These are the methods we discussed to be worked on this sprint(2).
 * List getAssignmentInfo(courseID, assignmentID)
 * video/text getFeedback(courseID, assignmentID, studentID)
 * Boolean setFeedback(courseID, assignmentID, studentID, video/text)
+
+### Database tables
+
+![](https://computing-science.slack.com/messages/pvt-5dv151-database/files/)
