@@ -1,4 +1,4 @@
-Group 8 had as a responsibility to create a simple database which will be used to store information about the videos to be stored and other components of the software.
+![](https://files.slack.com/files-pri/T0B045W8P-F13NXRS5N/pvtdb.png)Group 8 had as a responsibility to create a simple database which will be used to store information about the videos to be stored and other components of the software.
 
 ### SQL-dialect
 We have researched which database type is best to be used to create the database in this situation. The results of our research was that the best-fitting type for this is **POSTgreSQL** for two reasons: 
