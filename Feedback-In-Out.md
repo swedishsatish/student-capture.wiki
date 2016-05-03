@@ -29,6 +29,6 @@ To store feedback there are two methods available in the datalayercommunicator, 
 
 setGrade takes the following values as input: assignmentID, teacherID, studentID, grade and returns true if the grade was successfully saved to the database.
 
-setFeedback takes the following values as input: assignmentID, studentID, feedbackVideo, feedbackText, courseID, courseCode and returns true if the feedback was successfully saved to the database.
+setFeedback takes the following values as input: assignmentID, studentID, feedbackVideo, feedbackText and returns true if the feedback was successfully saved to the database.
 
 The teacher can give feedback either as video, text or both.
