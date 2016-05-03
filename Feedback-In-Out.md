@@ -21,3 +21,4 @@ Further points of development are:
 
 ## Teacher stores feedback in the data layer
 
+After the teacher has reviewed the student's submission he can choose to give feedback and/or set a grade. The two implemented methods 
