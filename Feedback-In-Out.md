@@ -13,6 +13,7 @@ Further points of development are:
 * Retrieve the user ID from the system (dont allow the user to manually input a user id)
 * Retrieve the course code from the system (dont allow the user to manually input a course code)
 * Retrieve the exam ID from the system (dont allow the user to manually input a exam ID)
+* Clean input data coming in to the controller, input data is considered unsafe since its possible to manually send any package to the service. 
 
 
 A men den här är för att hämta och lägga in feedback
