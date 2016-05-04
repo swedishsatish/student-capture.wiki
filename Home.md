@@ -22,14 +22,14 @@ Welcome to the student-capture wiki!
 * [[How to use CSRF in your JSON requests]]
 
 ## LTI
-* [[Getting a boilerplate Sakai LTI connection]]
-* [[HowToLTI]]
+* [[LTI and LMS]]
 
 ## Authentication/Authorization
 * [[User authentication]]
 * [[User permissions, groups and roles]]
 
 ## Front-end
+* [[Front end Technical Documentation]]
 * [[Interaction design]]
 * [[JavaScript: ReactJS and MaterializeCSS]]
 * [[Media recording and playback]]
