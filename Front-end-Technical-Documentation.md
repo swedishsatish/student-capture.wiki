@@ -22,6 +22,7 @@ Om du inte hittar din user story så lägg in den på formatet:
 
 # Leave Feedback
 ## User Guide
+When a teacher is leaving feedback for a student they can select grade, if student have passed and comments about the submission. After pressing submit button a confirmation button will appear where the teacher need to confirm feedback.
 ## Developer Guide
 
 # View Feedback
