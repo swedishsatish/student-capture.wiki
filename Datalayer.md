@@ -18,7 +18,42 @@ psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
 **USERS**
 
 Contains all relevant information on person.
+    public Map<String, Object> getGrade(FeedbackModel model)
+Fetches grading information about a submission, including grade, grader and date of grading.
 
+    public String createAssignment(AssignmentModel assignmentModel)
+This function is responsible for storing an assignment in the database.
+
+    public boolean setGrade(String assID, String teacherID, String studentID, String grade)
+Saves a new grade for a submission, along with the ID of the grading teacher.
+
+    public boolean setFeedback(String assID, String studentID, MultipartFile feedbackVideo, MultipartFile feedbackText)
+Saves feedback for a student’s submission, either as video, text or both.
+
+    public ResponseEntity<InputStreamResource> getAssignmentVideo(String courseCode, String courseId, String assignmentId)
+Fetches a question in the form of a video.
+
+    public ArrayList<String> getAssignmentInfo(int assID)
+Returns information about an assignment, including course ID, assignment title, opening datetime, closing datetime, minimum video time, maximum video time, and description.
+
+    public boolean login(String username, String pswd)
+Checks if a given user, with username and password, exists in the database.
+
+    public boolean registerUser(String userName, String fName, String lName, String pNr, String pwd)
+Registers user, with name, username and password, in the database.  
+
+    public List<SubmissionWrapper> getAllSubmissions(String assignmentID)
+Returns a list of all submissions made in response to a given assignment.
+
+    public List<SubmissionWrapper> getAllUngradedSubmissions(String assignmentID)
+Returns list of all ungraded submissions made in response to a given  assignment.
+
+    public List<SubmissionWrapper> getAllSubmissionsWithStudents(String assignmentID)
+
+Returns list of all students that are part of the course and their eventual submission (also including students that have not yet made a  submission). 
+
+    public String addSubmission(String courseCode, String courseID, String assignmentID, String userID, MultipartFile video)
+Adds a new submission video to an assignment.
 **COURSE**
 
 Contains all relevant information about a course instance.
@@ -44,3 +79,42 @@ Some common problems that we might stumble upon were researched. One of them was
 
 ![Database tables](http://i.imgur.com/LpKSjau.png)
 
+## API
+These are the currently available API functions using the database and/or filesystem.
+
+    public Map<String, Object> getGrade(FeedbackModel model)
+Fetches grading information about a submission, including grade, grader and date of grading.
+
+    public String createAssignment(AssignmentModel assignmentModel)
+This function is responsible for storing an assignment in the database.
+
+    public boolean setGrade(String assID, String teacherID, String studentID, String grade)
+Saves a new grade for a submission, along with the ID of the grading teacher.
+
+    public boolean setFeedback(String assID, String studentID, MultipartFile feedbackVideo, MultipartFile feedbackText)
+Saves feedback for a student’s submission, either as video, text or both.
+
+    public ResponseEntity<InputStreamResource> getAssignmentVideo(String courseCode, String courseId, String assignmentId)
+Fetches a question in the form of a video.
+
+    public ArrayList<String> getAssignmentInfo(int assID)
+Returns information about an assignment, including course ID, assignment title, opening datetime, closing datetime, minimum video time, maximum video time, and description.
+
+    public boolean login(String username, String pswd)
+Checks if a given user, with username and password, exists in the database.
+
+    public boolean registerUser(String userName, String fName, String lName, String pNr, String pwd)
+Registers user, with name, username and password, in the database.  
+
+    public List<SubmissionWrapper> getAllSubmissions(String assignmentID)
+Returns a list of all submissions made in response to a given assignment.
+
+    public List<SubmissionWrapper> getAllUngradedSubmissions(String assignmentID)
+Returns list of all ungraded submissions made in response to a given  assignment.
+
+    public List<SubmissionWrapper> getAllSubmissionsWithStudents(String assignmentID)
+
+Returns list of all students that are part of the course and their eventual submission (also including students that have not yet made a  submission). 
+
+    public String addSubmission(String courseCode, String courseID, String assignmentID, String userID, MultipartFile video)
+Adds a new submission video to an assignment.
