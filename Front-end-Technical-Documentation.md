@@ -6,7 +6,9 @@ Om du inte hittar din user story så lägg in den på formatet:
 
 # Login
 ## User Guide
-Site:http://www8.cs.umu.se/~dv13ean/student-capture/Frontend_src/login
+First go to https://int-nat.cs.umu.se:20001/ and accept unsecure cerificate. Then you can try out the real site here:
+
+Site:https://www8.cs.umu.se/~c13lbm/demo.html
 
 The first thing you see is the login page with username and password input.
 Right now there is only one hard coded account to use:
