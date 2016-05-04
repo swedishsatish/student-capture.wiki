@@ -69,7 +69,7 @@ starts, after which the student can [submit an answer](#submit-an-answer).
 When a teacher is leaving feedback for a student they can select grade, if student have passed and comments about the submission. After pressing submit button a confirmation button will appear where the teacher need to confirm feedback.
 
 ## Developer Guide
-To see the file that handles the feedback given to a student from a teacher see ´´submissionGUI.js´´
+To see the file that handles the feedback given to a student from a teacher see `submissionGUI.js`
 `submissionGUI.js` creates the different components that are used when a teacher wants to leave certain feedback to a student. All components are rendered in prioritizing order.
 
  See RenderHandle on the bottom of ´´submissionGUI.js´´. 
