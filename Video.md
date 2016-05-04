@@ -18,7 +18,7 @@ VideoInController uses the Spring framework to receive a request from the client
      - videoType 	-> the video type: assignment, submition or feedback.  
      - video		-> the actual video file.  
   
-VideoInController then tests whether the user is valid and sends the submission video as a HTTP POST request. This request is received by DatalayerCommunicator which handles the rest. As soon as the operation is done, DatalayerCommunicator sends a response which indicated that everything went well. This response is in turn returned to the client by VideoInController.
+VideoInController then tests whether the user is valid and sends the submission video as a HTTP POST request. This request is received by DatalayerCommunicator which handles the insertion in database and storage of the file. As soon as the operation is done, DatalayerCommunicator sends a response which indicated that everything went well. This response is in turn returned to the client by VideoInController.
 
 # VideoOutController
 
