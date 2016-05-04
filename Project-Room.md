@@ -7,11 +7,6 @@ At MC343 we have a project room. In this page, all relevant information about th
   * Set up cron-job to replicate `/home`s
   * Create a script for creating a new user
   * Create a script for creating ssh-keys and adding them to `authorized_keys` (for ssh roaming across computers)
-* Fix external login on `stekspade`
-  * Set up restrictive login
-    * Only ssh keys
-    * No root
-    * install `fail2ban`
   * Talk to support to enable external traffic on `stekspade.cs.umu.se:22`
 * Install MooseFS on `diskborste`
   * Fix a dedicated partition
@@ -24,6 +19,17 @@ At MC343 we have a project room. In this page, all relevant information about th
 
 # Computers
 
+This is a short list of all computers:
+
+* Grytvante
+* Stekspade
+* Pastaslev
+* Diskborste
+* Paltslev
+* Yxa
+* Elvisp 
+* Osthyvel (external ssh: `ssh -p 21022 user@int-nat.cs.umu.se`)
+
 All computers have the following packages installed:
 
 * git
@@ -33,6 +39,15 @@ All computers have the following packages installed:
 * zsh
 * slack
 * chromium
+## Osthyvel
+
+### Specs
+
+* OS: Debian 8
+
+### Services
+
+* SSH Login server (`ssh -p 21022 user@int-nat.cs.umu.se`)
 
 ## Grytvante
 
