@@ -6,17 +6,17 @@ Student-Capture is a project developed by students at Umeå University studying 
 
 If you're reading this you are either a developer, client or user and below we have links which is relevant for you depending on your role.
 
-##### Client
+#### Client
 This is mainly for the client Satish Patel. The links will contain information about main features of the system, Business rules and and links to our user stories. 
 
 
-##### End users
+#### End users
 Information about what you as a user can do with the system.
 
 
 
 
-##### Co-workers
+#### Co-workers
 All revelant information about technical choices and how the system is built.
 
 ## General info
