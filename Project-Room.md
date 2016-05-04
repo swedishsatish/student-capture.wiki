@@ -39,6 +39,7 @@ All computers have the following packages installed:
 * zsh
 * slack
 * chromium
+
 ## Osthyvel
 
 ### Specs
