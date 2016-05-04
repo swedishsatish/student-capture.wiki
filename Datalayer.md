@@ -121,7 +121,7 @@ Returns list of all students that are part of the course and their eventual subm
 Adds a new submission video to an assignment.
 
 ## Filesystem
---5DV151 (Course code)
+   --5DV151 (Course code)
    |
    |--VT16 (Course ID char)
    | |
