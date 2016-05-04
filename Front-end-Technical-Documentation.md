@@ -8,7 +8,7 @@ Om du inte hittar din user story så lägg in den på formatet:
 ## User Guide
 First go to https://int-nat.cs.umu.se:20001/ and accept unsecure cerificate. Then you can try out the real site here:
 
-Site:https://www8.cs.umu.se/~c13lbm/demo.html
+Site:https://www8.cs.umu.se/~c13lbm/
 
 The first thing you see is the login page with username and password input.
 Right now there is only one hard coded account to use:
