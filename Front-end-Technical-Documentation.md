@@ -6,9 +6,6 @@ Om du inte hittar din user story så lägg in den på formatet:
 
 # Login
 ## User Guide
-
-user guide:
-
 Site:http://www8.cs.umu.se/~dv13ean/student-capture/Frontend_src/login
 
 The first thing you see is the login page with username and password input.
@@ -23,8 +20,6 @@ The registration page is only checking if the input is correctly typed in, if it
 Note: the registration does not work yet, you can not make a new account.  
 
 ## Developer Guide
-Devoloper guide:
-
 login.html:
 In the html file there is defined which css, JavaScript files that are used and basic html as header with title and body with a container form where the login form and register form will be rendered. The rest is in the JavaScript file.
 
