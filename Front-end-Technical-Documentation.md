@@ -32,6 +32,8 @@ In the box UserID put 2, AssID put 1000, CourseID put 2. Then submit and you wil
 
 # Leave Blank
 ## User Guide
+When leaving a blank answer a simple button was implemented and when clicked a pop up confirmation appears. 
+
 ## Developer Guide
 
 # View All Student Submissions
@@ -44,4 +46,6 @@ In the box UserID put 2, AssID put 1000, CourseID put 2. Then submit and you wil
 
 # Check How Long Until An Assignment Starts
 ## User Guide
+
+The time and date will appear on screen. Displaying when the examination will start, with a possible countdown. The countdown will go until the assignment start and continue until the assignment ends.
 ## Developer Guide
