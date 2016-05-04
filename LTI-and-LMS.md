@@ -73,7 +73,7 @@ More info may be found [here](http://longsight.screenstepslive.com/s/sakai_help/
 # LTICommunicator (spring, student-capture).
 On going.
 
-
+## setGrade
 
 
 # Appendix A - First integration 
