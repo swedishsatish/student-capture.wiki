@@ -19,13 +19,13 @@ Welcome to the student-capture wiki!
 * [[Maven, repository and deployment]]
 * [[Webservers and WAR files]]
 * [[Getting started with Apache Tomcat 8.0.x]]
-* [[How to use CSRF in your JSON requests]]
 
 ## LTI
 * [[LTI and LMS]]
 
 ## Authentication/Authorization
 * [[The login system]]
+* [[How to use CSRF in your JSON requests]]
 * [[User authentication]]
 * [[User permissions, groups and roles]]
 
