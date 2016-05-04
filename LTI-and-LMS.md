@@ -1,6 +1,9 @@
-# Setup LTI in sakai
-How to set up the tool as external
-## Sakai
+# Introduction
+
+# LTI
+## Setup LTI in LMS
+How to setup the tool as an external tool in an LMS
+### Sakai
 Course -> External tools -> Tools Avaliable in System -> "Add LTI 1.1. Tool".
 Course -> Edit Tools -> check: External Tools + (Plugin Tools) -> tool1
 
@@ -9,7 +12,7 @@ Course -> Edit Tools -> check: External Tools + (Plugin Tools) -> tool1
 ## LTI and LMS configuration
 
 
-# First integration 
+## First integration 
 ```
 Context Information:
 
@@ -32,8 +35,6 @@ getOutcomeSourceDID() = 016005e9691f8556fc0b687551c881304f0f1497d381db1cb83c2b44
 getOutcomeService() = http://localhost:8080/imsblis/service/
 Base String:
 POST&http%3A%2F%2Flocalhost%2Ftool.php&context_id%3D1337%26context_label%3DCoolest%2520site%2520on%2520Sakai%26context_title%3DCoolest%2520site%2520on%2520Sakai%26context_type%3DCourseSection%26ext_basiclti_submit%3DPress%2520to%2520continue%2520to%2520external%2520tool.%26ext_ims_lis_basic_outcome_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Fimsblis%252Fservice%252F%26ext_lms%3Dsakai-10.6%26ext_sakai_launch_presentation_css_url_list%3Dhttp%253A%252F%252Flocalhost%253A8080%252Flibrary%252Fskin%252Ftool_base.css%252Chttp%253A%252F%252Flocalhost%253A8080%252Flibrary%252Fskin%252Fneo-default%252Ftool.css%26ext_sakai_role%3Dmaintain%26ext_sakai_server%3Dhttp%253A%252F%252Flocalhost%253A8080%26ext_sakai_serverid%3Dgrytvante%26launch_presentation_css_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Flibrary%252Fskin%252Ftool_base.css%26launch_presentation_locale%3Den_US%26launch_presentation_return_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Fimsblis%252Fservice%252Freturn-url%252Fsite%252F1337%26lis_outcome_service_url%3Dhttp%253A%252F%252Flocalhost%253A8080%252Fimsblis%252Fservice%252F%26lis_person_name_family%3DAdministrator%26lis_person_name_full%3DSakai%2520Administrator%26lis_person_name_given%3DSakai%26lis_person_sourcedid%3Dadmin%26lis_result_sourcedid%3D016005e9691f8556fc0b687551c881304f0f1497d381db1cb83c2b447fc5bb7d%253A%253A%253Aadmin%253A%253A%253Acontent%253A7%26lti_message_type%3Dbasic-lti-launch-request%26lti_version%3DLTI-1p0%26oauth_callback%3Dabout%253Ablank%26oauth_consumer_key%3D12345%26oauth_nonce%3D360722755561386%26oauth_signature_method%3DHMAC-SHA1%26oauth_timestamp%3D1461333383%26oauth_version%3D1.0%26resource_link_id%3Dcontent%253A7%26resource_link_title%3Djw1%26roles%3DInstructor%252CAdministrator%252Curn%253Alti%253Ainstrole%253Aims%252Flis%252FAdministrator%252Curn%253Alti%253Asysrole%253Aims%252Flis%252FAdministrator%26tool_consumer_info_product_family_code%3Dsakai%26tool_consumer_info_version%3D10.6%26user_id%3Dadmin
-
-Compare This Base String
 
 Raw POST Parameters:
 
@@ -74,7 +75,7 @@ tool_consumer_info_version=10.6 (ASCII)
 user_id=admin (ASCII)
 ```
 
-# Grade Submit 
+## Grade Submit 
 ### WE SENT 
 _sourcedId_ in  is the user that will be graded.
 
@@ -118,7 +119,7 @@ POST&http%3A%2F%2Flocalhost%3A8080%2Fimsblis%2Fservice%2F&oauth_body_hash%3DkJy7
 
 
 ```
-## Post Returns
+### Post Returns
 ```
 
 ------------ POST RETURNS ------------
@@ -159,16 +160,6 @@ Array
 )
 
 ```
-
-
-
-
-
-
-
-
-
-
 
 
 
