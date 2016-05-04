@@ -43,6 +43,12 @@ The method will return an InputStreamResource with the type "video/webm" and the
 
 The class Request manager handles all outside requests before any user can upload or download a video. It will check if the user is a valid user  by requesting LTI(not implemented yet). The request manager responds to a request by returning an url that the user can continue the communication and send/receive videos. Each url is used with a hash code, which is used to verify that a request has been handled when VideoInController is called.
 
+Parameters used to the request manager is 
+
+    - assignmentID 	-> the ID of the assignment.  
+    - courseID 		-> the ID of the course.  
+    - userId 	        -> the ID of the user.  
+
 #HashCodeGenerator
 
 The HashCodeGenetor class is used to check whether the user has called requestManager before getting the URL to VideoInController. The complexity of the algorithm is to be extended.
