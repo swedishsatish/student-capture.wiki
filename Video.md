@@ -47,7 +47,7 @@ Parameters used to the request manager is
 
     - assignmentID 	-> the ID of the assignment.  
     - courseID 		-> the ID of the course.  
-    - userId 	     -> the ID of the user.  
+    - userId 	    -> the ID of the user.  
 
 #HashCodeGenerator
 
