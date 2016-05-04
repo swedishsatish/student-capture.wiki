@@ -55,6 +55,12 @@ The menu is defined in the file `Frontend_src/src/desktopNavigation.js` and work
 
 # View Assignment
 ## User Guide
+When a student navigates to an assignment (Video Playback) and clicks the
+'Start Assignment' button, the assignment video starts playing without
+ability to pause or rewind (can be circumvented right now for development
+purposes by right-click -> Show Controls). When the video finishes, a countdown
+starts, after which the student can [submit an answer](#Submit-an-Answer).
+
 ## Developer Guide
 
 # Leave Feedback
@@ -93,11 +99,11 @@ It is simply a button that when clicked sends an http post-request with ajax to 
 ## User Guide
 ## Developer Guide
 
-# Submit An Answer
+# Submit an Answer
 ## User Guide
 ## Developer Guide
 
-# Check How Long Until An Assignment Starts
+# Check How Long Until an Assignment Starts
 ## User Guide
 
 The time and date will appear on screen. Displaying when the examination will start, with a possible countdown. The countdown will go until the assignment start and continue until the assignment ends.
