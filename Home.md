@@ -9,15 +9,18 @@ If you're reading this you are either a developer, client or user and below we h
 #### Client
 This is mainly for the client Satish Patel. The links will contain information about main features of the system, Business rules and and links to our user stories. 
 
+[[Client]]
 
 #### End users
 Information about what you as a user can do with the system.
 
-
+[[End users]]
 
 
 #### Co-workers
 All revelant information about technical choices and how the system is built.
+
+[[Co-workers]]
 
 ## General info
 
