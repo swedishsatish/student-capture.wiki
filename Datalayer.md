@@ -237,12 +237,12 @@ If we want to get all the values from only a single row, we can instead use _que
 ```java
 int userID = 42;
 String sqlQuery = “SELECT FName, LName, PNo  FROM Table WHERE userID = ?”;
-Map<String, Object> response = jdbcTemplate.queryForMap(sqlQuery, userID);
+Map<String, Object> response = jdbcTemplate.queryForMap(sqlQuery, new Object[] {userID});
 ```
 Here we have a map that we can get all the values from our created map.
 
 ### Security
-To get all the queries to a prepared statement, we need to send in the _new Object[] {}_ with our parameters, except for the _queryForMap_ method. Also note that these are only simple examples and you can do alot with all of these queries, if you use them in different ways, but I will not show this here.
+To get all the queries to a prepared statement, we need to send in the _new Object[] {}_ with our parameters. Also note that these are only simple examples and you can do alot with all of these queries, if you use them in different ways, but I will not show this here.
 
 ## Testing
 
