@@ -10,13 +10,13 @@ There are three different types of video to be uploaded:
 We have temporarily only implemented the submition video. The assignment and feedback video will be implemented in the near future.  
   
 VideoInController uses the Spring framework to receive a request from the client about uploading the video. The parameters needed are:  
-     - id 		-> used to check whether the user is valid or not.
-     - userID 		-> the ID of the user that is uploading the video.
-     - assignmentID 	-> the ID of the assignment.
-     - courseID 	-> the ID of the course.
-     - courseCode 	-> the code of the course.
-     - videoType 	-> the video type: assignment, submition or feedback.
-     - video		-> the actual video file.
+     - id 		-> used to check whether the user is valid or not.  
+     - userID 		-> the ID of the user that is uploading the video.  
+     - assignmentID 	-> the ID of the assignment.  
+     - courseID 	-> the ID of the course.  
+     - courseCode 	-> the code of the course.  
+     - videoType 	-> the video type: assignment, submition or feedback.  
+     - video		-> the actual video file.  
   
 VideoInController then tests whether the user is valid and sends the submission video as a HTTP POST request. This request is received by DatalayerCommunicator which handles the rest. As soon as the operation is done, DatalayerCommunicator sends a response which indicated that everything went well. This response is in turn returned to the client by VideoInController.
 
