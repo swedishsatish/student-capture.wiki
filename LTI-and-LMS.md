@@ -3,7 +3,7 @@
 Universities around the world uses LMS (Learning Management System). The LMS is used to document and administration of e-learning. All LMS uses some kind of component to register students success in an assignment. Due to a system can not always have all the kind of tools necessary that is requested for different kind of assignments there is an officially tool, LTI. 
 
 ## What is an LTI?
-LTI ( Learning Tools Interoperability https://www.imsglobal.org/activity/learning-tools-interoperability) is an tool to communicate between an LMS and a e-learning system. The principal concept of LTI is to establish a standard way of integrating rich learning applications (often remotely hosted and provided through third-party services) with platforms like learning management systems, portals, learning object repositories, or other educational environments. In LTI these learning applications are called Tools (delivered by Tool Providers) and the LMS, or platforms, are called Tool Consumers.
+LTI ( [Learning Tools Interoperability](https://www.imsglobal.org/activity/learning-tools-interoperability)) is an tool to communicate between an LMS and a e-learning system. The principal concept of LTI is to establish a standard way of integrating rich learning applications (often remotely hosted and provided through third-party services) with platforms like learning management systems, portals, learning object repositories, or other educational environments. In LTI these learning applications are called Tools (delivered by Tool Providers) and the LMS, or platforms, are called Tool Consumers.
 
 The basic use case behind the development of the LTI specification is to allow the seamless connection of web-based, externally hosted applications and content, or Tools (from simple communication applications like chat, to domain-specific learning environments for complex subjects like math or science) to platforms that present them to users. In other words, if you have an interactive assessment application or virtual chemistry lab, it can be securely connected to an educational platform in a standard way without having to develop and maintain custom integrations for each platform.
 
@@ -22,7 +22,7 @@ Course -> Edit Tools -> check: External Tools + (Plugin Tools) -> tool1
 3. Make sure the tool boilerplate may be used by connecting to `http://localhost` in a browser. If no LTI tool-thing can be found, make sure that Apache2 finds and serves `index.php`. (Check user permissions and apache configuration file)
 
 ### Setting up open source LTI (spring)
-basiclti-util
+Using [basiclti-util](https://github.com/IMSGlobal/basiclti-util-java) in a maven project will need the dependencies asked in the documentation.
 
 
 # Setting up Sakai (LMS) 
@@ -70,7 +70,8 @@ More info may be found [here](http://longsight.screenstepslive.com/s/sakai_help/
 
 
 
-
+# LTICommunicator (spring, student-capture).
+On going.
 
 
 
