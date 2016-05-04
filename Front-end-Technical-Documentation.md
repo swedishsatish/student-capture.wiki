@@ -62,7 +62,12 @@ The menu is defined in the file `Frontend_src/src/desktopNavigation.js` and work
 When a teacher is leaving feedback for a student they can select grade, if student have passed and comments about the submission. After pressing submit button a confirmation button will appear where the teacher need to confirm feedback.
 ## Developer Guide
 To see the file that handles the feedback given to a student from a teacher see submissionGUI.js.
-submissionGUI.js creates the different components that are used when a teacher wants to leave certain feedback to a student. The components that are used are: a text field, used by the teacher to leave a comment regarding the students assignment. A check box used by the teacher to determine if a student has passed the specific assignment or not. A drop down menu that contains the different grades that can be given to student, such as U(failure), O(missing criteria), K(comment), G(Pass). The teacher also has the possibility to record a feedback video to the student. All of the information that is mentioned above are later sent to the spring component FeedbackController that handles the data that has been sent to it. This is done when a teacher clicks the submit button.(This feature is not yet implemented).
+submissionGUI.js creates the different components that are used when a teacher wants to leave certain feedback to a student. 
+
+The components that are used are: a text field, used by the teacher to leave a comment regarding the students assignment. A check box used by the teacher to determine if a student has passed the specific assignment or not. A drop down menu that contains the different grades that can be given to student, such as U(failure), O(missing criteria), K(comment), G(Pass).
+
+The teacher also has the possibility to record a feedback video to the student. All of the information that is mentioned above are later sent to the spring component FeedbackController that handles the data that has been sent to it. 
+This is done when a teacher clicks the submit button.(This feature is not yet implemented).
 After a teacher clicks the submit button a confirmation window appears that lets the teacher confirm the feedback that is about to be sent away.
 
 # View Feedback
