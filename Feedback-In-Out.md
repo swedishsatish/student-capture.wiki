@@ -22,9 +22,15 @@ Further points of development are:
 ## Teacher stores feedback in the data layer
 
 After the teacher has reviewed the student's submission he can choose to give feedback and/or set a grade.
-
+### GUI - Client (browser)
 INSERT HOW THE GUI INTERACTS WITH DATALAYER
 
+
+### FeedbackController (Spring)
+The client (browser) will communicate with the FeedbackController (Spring) using react and HTTP POST. The Feedback Controller will then communicate with the datalayercommuicator and other relevant parts of the system, such as LTIcommunicator. The FeedbackController will after saving the data return an message to confirm to the client if the set feedback is saved or if an error occurred using JSON .
+
+
+### Database (Spring)
 To store feedback there are two methods available in the datalayercommunicator, they are setGrade and setFeedback.
 
 setGrade takes the following values as input: assignmentID, teacherID, studentID, grade and returns true if the grade was successfully saved to the database.
