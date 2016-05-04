@@ -81,6 +81,7 @@ Some common problems that we might stumble upon were researched. One of them was
 
 ## API
 These are the currently available API functions using the database and/or filesystem.
+These functions can be found in [DatalayerCommunicator](https://github.com/student-capture/student-capture/blob/Development/src/main/java/studentcapture/datalayer/DatalayerCommunicator.java)
 
     public Map<String, Object> getGrade(FeedbackModel model)
 Fetches grading information about a submission, including grade, grader and date of grading.
