@@ -166,12 +166,15 @@ FileSystemInterface is the java class used for fetching and storing information 
 
 **Path:** /student-capture/src/main/java/studentcapture/datalayer/filesystem/FilesystemInterface.java.
 
-Method gets the video for an assignment (video created by teacher)           
-`public FileInputStream getAssignmentVideo(String courseCode,String courseId,String assignmentId)`
+Method gets the video for an assignment (video created by teacher)
 
-`public FileInputStream getStudentVideo(String courseCode, String courseID,String assignmentID, String userID)`
+    public FileInputStream getAssignmentVideo(String courseCode,String courseId,String assignmentId)
 
-`public FileInputStream getAssignmentDescription(String courseCode, String courseId, String assignmentId)`
+
+
+    public FileInputStream getStudentVideo(String courseCode, String courseID,String assignmentID, String userID)
+
+    public FileInputStream getAssignmentDescription(String courseCode, String courseId, String assignmentId)
 
 Method stores feedback teachers (in text) for a students submission           
 `public boolean storeFeedbackText(String courseCode, String courseId,String assignmentId, String userId)`
