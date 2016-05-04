@@ -34,7 +34,7 @@ validateAllFields: function():
     valid before submitting the form. such as checking that both the passwords is 
     the same and on the correct format.
 
-In both classes there are a render function, here it is defined what is to be shown in the form in the html page. The thing to notice is the pattern on the password field, it defines what must be in that field to make it valid, in this case one big, one small, a numeric character and at least six characters in the field. 
+In both classes there are a render function, here it is defined what is to be shown in the form in the html page. The syntax for this is the same as in html. The thing to notice is the pattern on the password field, it defines what must be in that field to make it valid, in this case one big, one small, a numeric character and at least six characters in the field. 
 
 Last of all there is the function that decides what is shown in the form.
 # Hardware Test
