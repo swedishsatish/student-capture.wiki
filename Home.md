@@ -36,6 +36,7 @@ Welcome to the student-capture wiki!
 * [[Media recording and playback]]
 
 ## Service layer
+* [[Spring Technical Documentation]]
 * [[Feedback In/Out]]
 * [[Video]]
 * [[Video Request]]
