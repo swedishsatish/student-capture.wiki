@@ -2,10 +2,10 @@
 
 VideoInController is used to receive a video and information about the video from the client from the client, check whether the user uploading the video is a valid user in the system and send the video and the information to DatalayerCommunicator. DatalayerCommunicator is the class that is responsible for directly uploading the videa to the file system and storing the information about the video to the database.  
   
-There are three different types of video to be uploaded:  
-1)	An assignment video, which is a video uploaded by a teacher to be answered by the students.  
-2)	A submission video, which is an individual student’s answer to the assignment.  
-3)	A feedback video, which is a video with feedback from the teacher to a specific student.  
+`There are three different types of video to be uploaded:  `
+`1)	An assignment video, which is a video uploaded by a teacher to be answered by the students.  `
+`2)	A submission video, which is an individual student’s answer to the assignment.  `
+`3)	A feedback video, which is a video with feedback from the teacher to a specific student.  `
   
 We have temporarily only implemented the submition video. The assignment and feedback video will be implemented in the near future.  
   
