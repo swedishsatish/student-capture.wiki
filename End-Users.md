@@ -1,8 +1,7 @@
 # Welcome!
 
+Right now there isn't a lot of user interface for different kinds of users. Therefore a single user manual has been made and can be found here 
 
-#### Teacher view
+[[User manual]]
 
-#### Student view
-
-#### System admin
+This will be updated in the future.
