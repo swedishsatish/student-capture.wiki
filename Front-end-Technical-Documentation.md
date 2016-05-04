@@ -59,7 +59,7 @@ When a student navigates to an assignment (Video Playback) and clicks the
 'Start Assignment' button, the assignment video starts playing without
 ability to pause or rewind (can be circumvented right now for development
 purposes by right-click -> Show Controls). When the video finishes, a countdown
-starts, after which the student can [submit an answer](#Submit-an-Answer).
+starts, after which the student can [submit an answer](#submit-an-answer).
 
 ## Developer Guide
 
