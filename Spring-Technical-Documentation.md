@@ -1,6 +1,7 @@
-Om du inte hittar din user story så lägg in den på formatet:
+Lägg till din user story på formatet:
 
     # User story
+    ## Eventuell underrubrik
     Din text.
 
 # Get video.
