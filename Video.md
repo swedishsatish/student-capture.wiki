@@ -39,13 +39,10 @@ Further details about the method can be found in the class with the java doc com
 
 The method will return an InputStreamResource with the type "video/webm" and the browser will automatically start the playback from the stream if HTML 5 is available, which it should be to the audience/users of this software. 
 
-
-
 #RequestManager
 
-The class RequestManager handles all outside requests before any user can upload or download a video. It checks if the user is valid and then gives a HashCode added on the URL, which is used to verify that a request has been handled when VideoInController is called.
+The class Request manager handles all outside requests before any user can upload or download a video. It will check if the user is a valid user  by requesting LTI(not implemented yet). The request manager responds to a request by returning an url that the user can continue the communication and send/receive videos. Each url is used with a hash code, which is used to verify that a request has been handled when VideoInController is called.
 
 #HashCodeGenerator
 
-The HashCodeGenetor class is used to check whether the user has called requestManager before getting the URL to VideoInController.
-
+The HashCodeGenetor class is used to check whether the user has called requestManager before getting the URL to VideoInController. The complexity of the algorithm is to be extended.
