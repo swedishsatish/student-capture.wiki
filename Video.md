@@ -2,21 +2,21 @@
 
 VideoInController is used to receive a video and information about the video from the client from the client, check whether the user uploading the video is a valid user in the system and send the video and the information to DatalayerCommunicator. DatalayerCommunicator is the class that is responsible for directly uploading the videa to the file system and storing the information about the video to the database.  
   
-`There are three different types of video to be uploaded:  `
-`1)	An assignment video, which is a video uploaded by a teacher to be answered by the students.  `
-`2)	A submission video, which is an individual student’s answer to the assignment.  `
-`3)	A feedback video, which is a video with feedback from the teacher to a specific student.  `
+There are three different types of video to be uploaded:  
+1)	An assignment video, which is a video uploaded by a teacher to be answered by the students.  
+2)	A submission video, which is an individual student’s answer to the assignment.  
+3)	A feedback video, which is a video with feedback from the teacher to a specific student.  
   
 We have temporarily only implemented the submition video. The assignment and feedback video will be implemented in the near future.  
   
 VideoInController uses the Spring framework to receive a request from the client about uploading the video. The parameters needed are:  
-    - id 		-> used to check whether the user is valid or not.  
-    - userID 		-> the ID of the user that is uploading the video.  
-    - assignmentID 	-> the ID of the assignment.  
-    - courseID 		-> the ID of the course.  
-    - courseCode 	-> the code of the course.  
-    - videoType 	-> the video type: assignment, submition or feedback.  
-    - video		-> the actual video file.  
+`    - id 		-> used to check whether the user is valid or not.  `
+    `- userID 		-> the ID of the user that is uploading the video.  `
+    `- assignmentID 	-> the ID of the assignment.  `
+    `- courseID 		-> the ID of the course.  `
+    `- courseCode 	-> the code of the course.  `
+    `- videoType 	-> the video type: assignment, submition or feedback.  `
+    `- video		-> the actual video file.  `
   
 VideoInController then tests whether the user is valid and sends the submission video as a HTTP POST request. This request is received by DatalayerCommunicator which handles the rest. As soon as the operation is done, DatalayerCommunicator sends a response which indicated that everything went well. This response is in turn returned to the client by VideoInController.
 
