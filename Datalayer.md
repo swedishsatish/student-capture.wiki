@@ -161,13 +161,13 @@ answer from student and if any feedback from the teacher.
 
 Please note that we need to add some modification, in order to follow this structure names literally. But the basics are implemented. 
 
-## Database and _”stuff”_
+## Database and Spring
 
 ### DataAccessObject @Repository
 
 Obviously the Spring project has a couple of diffrent classes accessing the database. These are repository classes and is annotated @Repository. This makes the classes able to throw correct errors. 
 The Repository classes are later @Autowired into the _DatalayerCommunicator_ which is a seperate controller for specifically handeling in/out for both the filesystem and the database.
-If new DAO classes are created, make sure you annotate them correcly and autowire them in the controller.
+If new DataAccessObject(DAO) classes are created, make sure you annotate them correcly and autowire them in the controller.
 
 ### DataSource
 
