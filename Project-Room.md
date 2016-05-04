@@ -22,12 +22,12 @@ At MC343 we have a project room. In this page, all relevant information about th
 This is a short list of all computers:
 
 * Grytvante
-* Stekspade
+* ~~Stekspade~~ (offline? broken down?) (needs root keys)
 * Pastaslev
 * Diskborste
 * Paltslev
 * Yxa
-* Elvisp 
+* ~~Elvisp~~ (offline? broken down?) (needs root keys)
 * Osthyvel (external ssh: `ssh -p 21022 user@int-nat.cs.umu.se`)
 
 All computers have the following packages installed:
