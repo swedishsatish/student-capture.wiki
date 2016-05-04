@@ -61,6 +61,8 @@ The menu is defined in the file `Frontend_src/src/desktopNavigation.js` and work
 ## User Guide
 When a teacher is leaving feedback for a student they can select grade, if student have passed and comments about the submission. After pressing submit button a confirmation button will appear where the teacher need to confirm feedback.
 ## Developer Guide
+When a teacher is leaving feedback for a student they can select grade, if student have passed and comments about the submission. After pressing submit button a confirmation button will appear where the teacher need to confirm feedback.
+## Developer Guide
 To see the file that handles the feedback given to a student from a teacher see submissionGUI.js.
 submissionGUI.js creates the different components that are used when a teacher wants to leave certain feedback to a student. 
 
@@ -69,6 +71,10 @@ The components that are used are: a text field, used by the teacher to leave a c
 The teacher also has the possibility to record a feedback video to the student. All of the information that is mentioned above are later sent to the spring component FeedbackController that handles the data that has been sent to it. 
 This is done when a teacher clicks the submit button.(This feature is not yet implemented).
 After a teacher clicks the submit button a confirmation window appears that lets the teacher confirm the feedback that is about to be sent away.
+
+Things left to implement: 
+Sent data to the spring component FeedbackController. 
+Change the pop up window that appears when a teacher clicks the submit button.
 
 # View Feedback
 As a student I want to be able to view feedback and grading from the teacher.
@@ -99,4 +105,3 @@ The time and date will appear on screen. Displaying when the examination will st
 ## Developer Guide
 The front-end part of the implementation is made simple with different React components (React being the framework used for the front-end in this project). 
 This part, which is the start and end time for the exam, sends an http get-request with ajax to query for the relevant information such as what time the assignment start. It then displays the current time and how much time there is left (with the help of class Date()) on the screen.
-
