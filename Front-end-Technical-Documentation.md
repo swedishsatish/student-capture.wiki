@@ -70,7 +70,7 @@ When a teacher is leaving feedback for a student they can select grade, if stude
 
 ## Developer Guide
 To see the file that handles the feedback given to a student from a teacher see ´´submissionGUI.js´´
-´´submissionGUI.js´´ creates the different components that are used when a teacher wants to leave certain feedback to a student. All components are rendered in prioritizing order.
+`submissionGUI.js` creates the different components that are used when a teacher wants to leave certain feedback to a student. All components are rendered in prioritizing order.
 
  See RenderHandle on the bottom of ´´submissionGUI.js´´. 
 First it renders Recorder, then commentBox, and so it continues. 
