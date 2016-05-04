@@ -61,10 +61,13 @@ Currently users are stored in memory on the server.
 ## HTML
 * login.html - The login page
 * loggedin.html - A temporare page for showing that a user is logged in, the user can logout on this page.
+
 ## CSS
 * loginStyleBlue.css - Blue style for the login page (CURRENTLY BEING USED)
 * loginStyleDark.css - Dark style for the login page
+
 ## Javascript
 * loginScript.js - Javascript for the login page.
+
 ## Java
 * LoginSecurityConfig.java - Spring Security configurations
