@@ -25,6 +25,7 @@ Welcome to the student-capture wiki!
 * [[LTI and LMS]]
 
 ## Authentication/Authorization
+* [[The login system]]
 * [[User authentication]]
 * [[User permissions, groups and roles]]
 
