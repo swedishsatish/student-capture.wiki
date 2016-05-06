@@ -11,12 +11,6 @@ The basic use case behind the development of the LTI specification is to allow t
 ## Setup LTI in LMS
 How to setup the tool as an external tool in an LMS
 ### Sakai
-With your web browser, connect to "grytvante:8080"
-
-On the top of the page, log in with both user and password: "admin"
-
-Choose the tab for the course to add the tool:
- 
 Course -> External tools -> Tools Avaliable in System -> "Add LTI 1.1. Tool"                                        
 Course -> Edit Tools -> check: External Tools + (Plugin Tools) -> tool1
 
@@ -52,10 +46,11 @@ This guide will show how to create a [Sakai](https://www.sakaiproject.org/) inst
 
 ## Configuring [Sakai](https://www.sakaiproject.org/) to allow the tool
 
-1. Log in to [Sakai](https://www.sakaiproject.org/) as an administrator (default user: admin, password: admin)
-2. In the Admin workspace, choose "External Tools"
-3. Choose `tools available in this system`.
-4. Choose `Add lti 1.1 tool`
+1. Enter "grytvante:8080" in your browser
+2. Log in to [Sakai](https://www.sakaiproject.org/) as an administrator (default user: admin, password: admin)
+3. In the Admin workspace, choose "External Tools"
+4. Choose `tools available in this system`.
+5. Choose `Add lti 1.1 tool`
 
 More info may be found [here](http://longsight.screenstepslive.com/s/sakai_help/m/29674/l/287477-how-do-i-make-an-lti-1-1-tool-available-to-site-owners)
 
