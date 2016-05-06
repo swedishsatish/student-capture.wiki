@@ -18,6 +18,7 @@ On the top of the page, log in with both user and password: "admin"
 Choose the tab for the course
  
 Course -> External tools -> Tools Avaliable in System -> "Add LTI 1.1. Tool".
+
 Course -> Edit Tools -> check: External Tools + (Plugin Tools) -> tool1
 
 ## LTI setup 
