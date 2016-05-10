@@ -292,17 +292,17 @@ observe how each issue is catalogued (here all the tasks are in
 the backlog, notice how an icon has appeared below the title
 of the issue):
 
-![Zenhub issues](img/zenhub-issues.png)
+[[https://github.com/student-capture/student-capture/blob/Development/img/zenhub-issues.png]]
 
 The other _important_ Zenhub feature is "**boards**",
 
-![Zenhub boards tab](img/zenhub-boards-tab.png)
+[[https://github.com/student-capture/student-capture/blob/Development/img/zenhub-boards-tab.png]]
 
 It is in the
 [boards tab](https://github.com/student-capture/student-capture#boards)
 that we organize our work,
 
-![Boards](img/zenhub-boards.png)
+[[https://github.com/student-capture/student-capture/blob/Development/img/zenhub-boards.png]]
 
 The above image was captured at the start of the very first sprint on
 the project, so all _real_ issues are stored in the backlog in their
