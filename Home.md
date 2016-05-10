@@ -281,7 +281,7 @@ Without [Zenhub](https://www.zenhub.io/) we can only view our issues
 in an unsorted manner and we can only organize them through the use of
 coloured labels which causes a cognitive overhead for all.
 
-[[https://github.com/student-capture/student-capture/blob/master/img/github-plain-issues.png]]
+[[https://github.com/student-capture/student-capture/blob/Development/img/github-plain-issues.png]]
 
 The above figure shows how the issues (created at the start of the
 project) are without any priority and there is no immediate feedback
