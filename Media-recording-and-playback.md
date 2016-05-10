@@ -1,5 +1,5 @@
 #Video#
-https://www8.cs.umu.se/~dv14iht/record/
+The webpages for recording video both from student's perspective ([studentVideo.html](https://github.com/student-capture/student-capture/blob/Development/Frontend_src/studentVideo.html)) and teacher's perspective [studentVideo.html](https://github.com/student-capture/student-capture/blob/Development/Frontend_src/studentVideo.html) are on the development branch. Both pages also use their own Javascript [studentMain.js](https://github.com/student-capture/student-capture/blob/Development/Frontend_src/src/studentMain.js) and [teacherMain.js](https://github.com/student-capture/student-capture/blob/Development/Frontend_src/src/teacherMain.js).
 
 ##Record webcam#
 

@@ -1,4 +1,4 @@
-Group 8 had as a responsibility to create a simple database which will be used to store information about the videos to be stored and other components of the software.
+![](https://files.slack.com/files-pri/T0B045W8P-F13NXRS5N/pvtdb.png)Group 8 had as a responsibility to create a simple database which will be used to store information about the videos to be stored and other components of the software.
 
 ### SQL-dialect
 We have researched which database type is best to be used to create the database in this situation. The results of our research was that the best-fitting type for this is **POSTgreSQL** for two reasons: 
@@ -33,3 +33,20 @@ The password for the user can be read on the post-it note which is on the backsi
 To connect to the database, write the following on the command line:
 
 psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
+
+### Methods
+These are the methods we discussed to be worked on this sprint(2).
+
+* video getAssignmentVideo(courseID, assignmentID)
+* Boolean setGrade(assignmentID, studentID, grade, teacherID)
+* video getStudentVideo(courseID, assignmentID, studentID)
+* login(userID, password)
+* Boolean createAssignment(courseID, title, startDate, endDate, minTime, maxTime, published, video)
+* Boolean addSubmission(courseID, assignmentID, studentID, video)
+* List getAssignmentInfo(courseID, assignmentID)
+* video/text getFeedback(courseID, assignmentID, studentID)
+* Boolean setFeedback(assignmentID, studentID, feedbackVideo, feedbackText)
+
+### Database tables
+
+![Database tables](https://cloud.githubusercontent.com/assets/7621728/14983556/6e66dc12-113e-11e6-97de-a3e9a2ff15d6.png)
