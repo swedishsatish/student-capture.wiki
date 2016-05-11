@@ -9,16 +9,33 @@ There are three different types of video to be uploaded:
   
 We have temporarily only implemented the submition video. The assignment and feedback video will be implemented in the near future.  
   
+UPDATE: The different types of video are implemented now in the program.
+  
 VideoInController uses the Spring framework to receive a request from the client about uploading the video. The parameters needed are:  
      - id 		-> used to check whether the user is valid or not.  
      - userID 		-> the ID of the user that is uploading the video.  
-     - assignmentID 	-> the ID of the assignment.  
-     - courseID 	-> the ID of the course.  
-     - courseCode 	-> the code of the course.  
      - videoType 	-> the video type: assignment, submition or feedback.  
      - video		-> the actual video file.  
   
-VideoInController then tests whether the user is valid and sends the submission video as a HTTP POST request. This request is received by DatalayerCommunicator which handles the insertion in database and storage of the file. As soon as the operation is done, DatalayerCommunicator sends a response which indicated that everything went well. This response is in turn returned to the client by VideoInController.
+The parameters needed for assignment (besides the ones mentioned above) are:  
+     - title            -> the title of the video.  
+     - startDate        -> the start date of the assignment.  
+     - endDate          -> the end date of the assignment.  
+     - minTime          -> the minimum length of the future submission videos.  
+     - maxTime          -> the maximum length of the future submission videos.  
+     - published        -> whether the assignment is published or not.  
+  
+The parameters needed for the submission (besides the ones mentioned above) are:  
+     - courseID         -> the ID of the course.  
+     - assignmentID     -> the ID of the assignment.  
+     - studentID        -> the ID of the student.  
+  
+The parameters needed for the submission (besides the ones mentioned above) are:  
+     - feedbackText     -> the text that the teacher sends as feedback.  
+     - assignmentID     -> the ID of the assignment.  
+     - studentID        -> the ID of the student.  
+  
+VideoInController then tests whether the user is valid and sends the video as a HTTP POST request. This request is received by DatalayerCommunicator which handles the insertion in database and storage of the file. As soon as the operation is done, DatalayerCommunicator sends a response which indicates that everything went well. This response is in turn returned to the client by VideoInController.
 
 # VideoOutController
 
