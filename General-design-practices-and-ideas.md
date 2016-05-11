@@ -1,5 +1,7 @@
 ## Hovertext
-The client(Satish Patel) wants explanatory text for the buttons and links on the website, so that the users of the site have an understanding of what the elements do before clicking on them. 
+The client(Satish Patel) wants [explanatory text for the buttons and links](https://github.com/student-capture/student-capture/issues/51) on the website, so that the users of the site have an understanding of what the elements do before clicking on them.
+Reference: 
+
 
 To solve this we will be adding "hovertext" to the elements, which is text that shows when the mouse pointer is hovering over the element. 
 ### How to add hovertext
