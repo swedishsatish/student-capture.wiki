@@ -54,6 +54,7 @@ All revelant information about technical choices and how the system is built.
 * [[Interaction design]]
 * [[JavaScript: ReactJS and MaterializeCSS]]
 * [[Media recording and playback]]
+* [[General design practices and ideas]]
 
 ## Service layer
 * [[Spring Technical Documentation]]
