@@ -33,8 +33,8 @@ The client (browser) will communicate with the FeedbackController (Spring) using
 ### datalayercommunicator (Spring)
 To store feedback there are two methods available in the datalayercommunicator, they are setGrade and setFeedback.
 
-setGrade takes two objects as input: Submission and Grade which contains the following values: assignmentID, teacherID, studentID, grade and returns true if the grade was successfully saved to the database.
+setGrade takes two objects as input: Submission and Grade which contains the following values: assignmentID, teacherID, studentID, grade, studentPublishConsent, publishStudentSubmission and returns true if the grade was successfully saved to the database.
 
-setFeedback takes two objects as input: Submission and Grade which contains the following values: assignmentID, studentID, feedbackVideo, feedbackText and returns true if the feedback was successfully saved to the database.
+setFeedback takes two objects as input: Submission and Grade which contains the following values: assignmentID, studentID, grade, studentPublishConsent, publishStudentSubmission and returns true if the feedback was successfully saved to the database.
 
 The teacher can give feedback either as video, text or both.
