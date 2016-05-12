@@ -26,12 +26,12 @@ All revelant information about technical choices and how the system is built.
 
 * [[Project room]] - information about the resources in the project room. (*Computers etc.*)
 * [[Tricks with Git]]
+* [[Feature descriptions]]
 
 ## Design
 * [[Architecture]]
 * [[Business rules and regulations]]
 * [[Conceptual model]]
-* [[Target demographic]]
 * [[User stories]]
 
 ## Project setup
@@ -39,6 +39,7 @@ All revelant information about technical choices and how the system is built.
 * [[Maven, repository and deployment]]
 * [[Webservers and WAR files]]
 * [[Getting started with Apache Tomcat 8.0.x]]
+* [[Getting started with Tomcat in IntelliJ Ultimate 2016.1]]
 
 ## LTI
 * [[LTI and LMS]]
