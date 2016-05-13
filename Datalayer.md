@@ -308,5 +308,5 @@ Remember that the different table entries have different dependencies for exampl
 * Assignment
 * Submission
 
-The _tearDown()_ should use a "DELETE FROM <table name>" in the reversed order.
+The _tearDown()_ should use a "DELETE FROM \<table name\>" in the reversed order.
 
