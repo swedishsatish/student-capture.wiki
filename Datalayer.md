@@ -242,11 +242,11 @@ Map<String, Object> response = jdbcTemplate.queryForMap(sqlQuery, new Object[] {
 Here we have a map that we can get all the values from our created map.
 
 ### Security
-To get all the queries to a prepared statement, we need to send in the _new Object[] {}_ with our parameters. Also note that these are only simple examples and you can do alot with all of these queries, if you use them in different ways, but I will not show this here.
+To get all the queries to a prepared statement, we need to send in the _new Object[] {}_ with our parameters. Also note that these are only simple examples and you can do a lot with all of these queries, if you use them in different ways, but I will not show this here.
 
 ## Testing
 
-When it comes to testing the DAO objects (ex Submission) you dont want to do calls to the real database, use a mock!
+When it comes to testing the DAO objects (ex Submission) you don't want to do calls to the real database, use a mock!
 
 ### JdbcTemplateMock
 
@@ -278,4 +278,35 @@ To test correct, the SQLSTATEMENT should be the same statement you use in the me
 When queryForMap uses that exact statement, it returns the _MOCKEDRESPONSE_.
 
 When the mock is setup correct you can simply call a method to be tested in the DAO class and assert the response.
+
+### Testing with a virtual h2 database 
+
+To test the database with a local virtual database
+
+```java
+    @Bean
+	@Primary
+	public JdbcTemplate jdbcTemplateMock() {
+		return new JdbcTemplate(H2DataSource.dataSource());
+	}
+```  
+This snippet is placed in the studentapplication context to override the default datasource.
+
+####The H2Datasource 
+To be able to utilize a virtual database we use H2 as a custom datasource for the tests.
+The Datasource comes from a configuration class declared in the test folder. It initializes the database and runs a created script in the database/test/create-tables.sql to form equal tables as in the postgres database.
+
+The H2 and Postgres databases each have specials commands that only works on that specific database so make sure you write your queries in general SQL.
+ 
+####Inserting test data
+With the jdbcTemplate mock with the h2 datasource set you can simply make queries and insert data as you would to any database. Preferably you want to create a _setUp()_ for inserting values and a _tearDown()_ for cleaning up.
+
+Remember that the different table entries have different dependencies for example, you cannot insert a submission without a user. The order to insert test values to the database currently follows:
+* User
+* Course
+* Participant
+* Assignment
+* Submission
+
+The _tearDown()_ should use a "DELETE FROM <table name>" in the reversed order.
 
