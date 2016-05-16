@@ -11,5 +11,5 @@
 [[General information|Client]]
 
 **End Users**  
-[[General information|End-users]]
+[[General information|End-users]]  
 [[Manual|User-Manual]]
