@@ -57,7 +57,7 @@ All revelant information about technical choices and how the system is built.
 ## Front-end
 * [[Front end Technical Documentation]]
 * [[Interaction design]]
-* [[JavaScript: ReactJS and MaterializeCSS]]
+* [[Front end: ReactJS and Skeleton]]
 * [[Media recording and playback]]
 * [[General design practices and ideas]]
 
