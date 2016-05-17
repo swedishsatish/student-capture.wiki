@@ -1,5 +1,13 @@
+**NOTE:** This does not fully replace the old architecture,
+but only alters and appends some information.
+They will be merged at a later date.
+
 ## REST
-### What is it and why is it awesome!
+### What is it and why is it awesome?
+
+Some links (just google for more):<br />
+[What is REST](http://www.restapitutorial.com/lessons/whatisrest.html)<br />
+[REST on Wikipedia](https://sv.wikipedia.org/wiki/Representational_State_Transfer)
 
 **Focus on using the HTTP requests as intended:**
 * GET -> Gets something
@@ -7,24 +15,24 @@
 * POST -> Appends a new object
 * DELETE -> Removes an object
 
-Instead of using two separate request mappings for getGrade and setGrade functionality, the request mapping will just be /grades. A GET-request to /grades will return all grades and a POST-request to /grades will append a new grade.
+Instead of using two separate request mappings for getGrade and setGrade functionality, the request mapping would just be /grades. A GET-request to /grades would return all grades and a POST-request to /grades would append a new grade.
 
 ### Example scenario using REST
 Given a scenario where a teacher wants to grade a submission, the URL would be:
 
-1. GET-request to: studentcapture.se/courses/{ID}/assignments/{ID}/submissions/{ID}
+1. GET-request to: `/assignments/{ID}/submissions/{ID}`
 
 The submission object is returned from the datalayer as JSON to the browser, now the teacher using the system can enter the feedback into the submission object. 
 
 When the video and/or text feedback has been entered, it can be saved in the datalayer by using:
 
-2. PUT-request to: studentcapture.se/courses/{ID}/assignments/{ID}/submissions/{ID}
+2. PUT-request to: `/assignments/{ID}/submissions/{ID}`
 
 The old object in the datalayer is overwritten by the new graded submission object.
 
 ### What are the pros of using a RESTful architecture?
 * More focus on the actual resource, in this case the submission object.
-* Easier to understand the structure of the system: A GET-request does what you would expect: “Gets the submission of the assigment in the course”
+* Easier to understand the structure of the system: A GET-request does what you would expect: “Gets the submission of the assignment in the course”
 * Creates a layered architecture according to SRP: A REST-layer and persistence-layer (DAO/repository)
 
 ## Our Idea for mappings:
@@ -56,9 +64,11 @@ The numbers for each mapping can be seen in the image below, marked as reference
     8. get = does user exist? username param. or list of all users?
     8. post = create new user
       9. /{user_id}
-      9. get = get user object. excluding password.
+      9. get = get user object. excluding password. Checks password?
       9. put = edit user information.
     10. /equipment_test
+
+![Module Architecture](https://github.com/student-capture/student-capture/blob/Development/img/NyArk.png)
 
 ## Example of how SubmissionResource may look:
 
