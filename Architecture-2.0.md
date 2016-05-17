@@ -30,35 +30,35 @@ The old object in the datalayer is overwritten by the new graded submission obje
 ## Our Idea for mappings:
 The numbers for each mapping can be seen in the image below, marked as reference numbers.
 
-  1. /courses
-  1. post = create course
-  1. get = get menu hierarchy
-    2. /{course_id}
-    2. get = get course info
-    2. put = edit course
-      3. /participants
-      3. get = get list of participants
-      3. post = add participant
-      3. put = change participant role
-  4. /assignments
-  4. post = create assignment(course id as parameter.ex: ?course_id=123)
-    5. /{assignment_id}
-    5. get = get assignment info (video)
-    5. put = edit assignment
-      6. /submissions
-      6. get = all submissions (not video, student list)
-      6. post = create submission (student answer)
-        7. /{user_id} (small smell but necessary)
-        7. get = get student object including grade, feedback, answer...
-        7. post = insert into student object (grade, feedback)
-        7. put = change grade and feedback
-  8. /users
-  8. get = does user exist? username param. or list of all users?
-  8. post = create new user
-    9. /{user_id}
-    9. get = get user object. excluding password.
-    9. put = edit user information.
-  10. /equipment_test
+    1. /courses
+    1. post = create course
+    1. get = get menu hierarchy
+      2. /{course_id}
+      2. get = get course info
+      2. put = edit course
+        3. /participants
+        3. get = get list of participants
+        3. post = add participant
+        3. put = change participant role
+    4. /assignments
+    4. post = create assignment(course id as parameter.ex: ?course_id=123)
+      5. /{assignment_id}
+      5. get = get assignment info (video)
+      5. put = edit assignment
+        6. /submissions
+        6. get = all submissions (not video, student list)
+        6. post = create submission (student answer)
+          7. /{user_id} (small smell but necessary)
+          7. get = get student object including grade, feedback, answer...
+          7. post = insert into student object (grade, feedback)
+          7. put = change grade and feedback
+    8. /users
+    8. get = does user exist? username param. or list of all users?
+    8. post = create new user
+      9. /{user_id}
+      9. get = get user object. excluding password.
+      9. put = edit user information.
+    10. /equipment_test
 
 ## Example of how SubmissionResource may look:
 
