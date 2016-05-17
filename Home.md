@@ -33,6 +33,7 @@ All revelant information about technical choices and how the system is built.
 
 ## Design
 * [[Architecture]]
+* [[Architecture 2.0]]
 * [[Business rules and regulations]]
 * [[Conceptual model]]
 * [[User stories]]
