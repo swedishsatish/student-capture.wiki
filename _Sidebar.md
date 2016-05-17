@@ -6,6 +6,7 @@
 **Co-workers**  
 [[Helpful pages|Co-workers]]  
 [[Architecture]]
+[[Architecture 2.0]]
 
 **Clients**  
 [[General information|Client]]
