@@ -1,0 +1,93 @@
+# REST - What is it and why is it awesome!
+
+**Focus on using the HTTP requests as intended:**
+* GET -> Gets something
+* PUT -> Creates a new object or overwrite an old object
+* POST -> Appends a new object
+* DELETE -> Removes an object
+
+Instead of using two separate request mappings for getGrade and setGrade functionality, the request mapping will just be /grades. A GET-request to /grades will return all grades and a POST-request to /grades will append a new grade.
+
+## Example scenario using REST
+Given a scenario where a teacher wants to grade a submission, the URL would be:
+
+1. GET-request to: studentcapture.se/courses/{ID}/assignments/{ID}/submissions/{ID}
+
+The submission object is returned from the datalayer as JSON to the browser, now the teacher using the system can enter the feedback into the submission object. 
+
+When the video and/or text feedback has been entered, it can be saved in the datalayer by using:
+
+2. PUT-request to: studentcapture.se/courses/{ID}/assignments/{ID}/submissions/{ID}
+
+The old object in the datalayer is overwritten by the new graded submission object.
+
+## What are the pros of using a RESTful architecture?
+* More focus on the actual resource, in this case the submission object.
+* Easier to understand the structure of the system: A GET-request does what you would expect: “Gets the submission of the assigment in the course”
+* Creates a layered architecture according to SRP: A REST-layer and persistence-layer (DAO/repository)
+
+## Our Idea for mappings:
+The numbers for each mapping can be seen in the image below, marked as reference numbers.
+
+'''
+1./courses
+1. post = create course
+1. get = get menu hierarchy
+  2./{course_id}
+   2. get = get course info
+   2. put = edit course
+    3./participants
+     3. get = get list of participants
+     3. post = add participant
+     3. put = change participant role
+4./assignments
+4. post = create assignment(course id as parameter.ex: ?course_id=123)
+  5./{assignment_id}
+   5. get = get assignment info (video)
+   5. put = edit assignment
+    6./submissions
+     6. get = all submissions (not video, student list)
+     6. post = create submission (student answer)
+      7./{user_id} (small smell but necessary)
+        7. get = get student object including grade, feedback,      
+     answer...
+        7. post = insert into student object (grade, feedback)
+  7. put = change grade and feedback
+8./users
+8. get = does user exist? username param. or list of all users?
+8. post = create new user
+  9./{user_id}
+   9. get = get user object. excluding password.
+   9. put = edit user information.
+10./equipment_test
+'''
+
+## Example of how SubmissionResource may look:
+
+'''
+@RestController
+@RequestMapping
+(“/assignments/{assignment_id}/submissions”)
+public class SubmissionResource extends blabla{
+    @RequestMapping(“/”,Method=”GET”)
+    public blabla getSubmissionList(ALL params){
+        ...
+    }
+    @RequestMapping(“/”,Method=”POST”)
+    public blabla addSubmission(ALL params){
+        ...
+    }
+    @RequestMapping(“/{student_id}”,Method=”GET”)
+    public blabla getStudentObject(ALL params){
+        ...
+    }
+    @RequestMapping(“/{student_id}”,Method=”POST”)
+    public blabla addSubmissionResponse(ALL params){
+        ...
+    }
+    @RequestMapping(“/{student_id}”,Method=”PUT”)
+    public blabla editSubmissionResponse(ALL params){
+        ...
+    }
+}
+'''
