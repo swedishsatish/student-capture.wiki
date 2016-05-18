@@ -1,4 +1,3 @@
-## [[Spring Technical Documentation]]
 ## [[Video]]
 Handles video in and out 
 
