@@ -8,7 +8,7 @@ Explains Github, Maven, DeployHQ and Travis CI
 
 ## [[Webservers and WAR files]]
 
-Explains Tomcat, possibly depricated
+Explains Tomcat
 
 ## [[Getting started with Apache Tomcat 8.0.x]]
 
