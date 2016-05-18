@@ -2,11 +2,15 @@
 
 To get up and running there are a few things that you will want to know,
 
-[[1|#how-do-i-know-what-to-do]]. How do I know what to do?
+[[1|Getting-started#how-do-i-know-what-to-do]]. How do I know what to do?
+
 2. How do I know where to store my high-level documentation (for posterity)?
+
 3. How can I work independently on a feature and test it without
    breaking the build?
+
 4. How can I integrate my changes with the rest of the system?
+
 5. How do I clean up after myself after commiting my changes to the
    master branch?
 
