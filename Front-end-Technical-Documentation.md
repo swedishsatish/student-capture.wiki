@@ -1,9 +1,3 @@
-Om du inte hittar din user story så lägg in den på formatet:
-
-    # Namn
-    ## User Guide
-    ## Developer Guide
-
 # Login
 ## User Guide
 First go to https://int-nat.cs.umu.se:20001/ and accept unsecure cerificate. Then you can try out the real site here:
@@ -118,10 +112,6 @@ When leaving a blank answer a simple button was implemented and when clicked a p
 ## Developer Guide
 This is made entirely with react components.
 It is simply a button that when clicked sends an http post-request with ajax to an url. The data sent contains data that the user withdrew their answer. At the moment there is no data to get but the code to send the ajax http-requests is there and ready to use.
-
-# View All Student Submissions
-## User Guide
-## Developer Guide
 
 # Submit an Answer
 ## User Guide
