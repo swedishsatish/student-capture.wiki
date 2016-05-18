@@ -7,7 +7,7 @@
 [[Helpful pages|Co-workers]]  
 [[Architecture]]  
 [[Architecture 2.0]]  
-[[REST API's and resources]]
+[[REST-controllers, DataAccessObjects, Resources]]
 
 **Clients**  
 [[General information|Client]]
