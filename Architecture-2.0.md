@@ -71,7 +71,7 @@ The numbers for each mapping can be seen in the image below, marked as reference
        10. put = edit user settings.
        10. post = initialize default settings (when creating a user).
        10. delete = restore default settings (as the user object still exists).
-    10. /equipment_test
+    11. /equipment_test
 
 ![Module Architecture](https://github.com/student-capture/student-capture/blob/Development/img/NyArk.png)
 
