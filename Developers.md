@@ -21,11 +21,8 @@
 ## LTI
 * [[LTI and LMS]]
 
-## Authentication/Authorization
-* [[The login system]]
-* [[How to use CSRF in your JSON requests]]
-* [[User authentication]]
-* [[User permissions, groups and roles]]
+## [[Authentication/Authorization]]
+All information regarding Authentication/Authorization
 
 ## Front-end
 * [[Front end Technical Documentation]]
