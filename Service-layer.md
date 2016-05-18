@@ -7,3 +7,5 @@ Handles video in and out
 [[Video out|Video#videooutcontroller]] The video out controller manages the callable functions for streaming a video from the server --> user web browser. 
 
 ## [[Video Request]]
+
+The class RequestManager handles all outside requests before any user can upload or download a video.
