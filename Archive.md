@@ -4,3 +4,5 @@ Pages that no longer is used, but maybe someone next year wants to read them any
 [[Media recording and playback]]
 
 [[User stories]] - Its easier to just look at issues in Github.com, this will always be more updated
+
+[[Depricated: Co workers]] - Ugly, [[Developers]] also existed and looked better from start
