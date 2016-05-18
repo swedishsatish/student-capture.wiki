@@ -3,7 +3,7 @@
 [[What is Student-Capture?|Introduction]]  
 [[I want to help out!|Getting-started]]
 
-**Developers**  
+**[[Developers]]**  
 [[Helpful pages|Co-workers]]  
 [[Architecture]]  
 [[Architecture 2.0]]  
