@@ -22,6 +22,5 @@ All revelant information about technical choices and how the system is built.
 
 [[Co-workers|Depricated: Co-workers]] Depricated,  use [[Developers]]
 
-[[Getting started|Getting-started]]
 
 
