@@ -15,7 +15,7 @@ They send queries, creates a new object and fills the object with the informatio
 The models are simple information objects which is what the DAO creates and REST-controllers presents.
 
 ##API's
-To learn more about a specific API follow:
+To learn more about a specific API follow:  
 [[Submission]]  
 [[Assignment]]  
 [[Course]]  
