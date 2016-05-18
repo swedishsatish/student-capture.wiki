@@ -1,3 +1,5 @@
+During the course each squad has chosen user stories to work on.
+
 ##[[Login Frontend]]
 Login page.
 
