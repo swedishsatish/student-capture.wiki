@@ -19,7 +19,7 @@ Information about what you as a user/administration can do with the system.
 [[End users]]
 
 
-#### Co-workers
+#### Developers
 All revelant information about technical choices and how the system is built.
 
 [[Co-workers]]  
