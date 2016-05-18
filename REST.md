@@ -35,40 +35,40 @@ The old object in the datalayer is overwritten by the new graded submission obje
 ## Our Idea for URI's:
 The numbers for each mapping can be seen in the image below, marked as reference numbers.
 
-1. /courses
+/courses
     post = create course
     get = get menu hierarchy
-    2. /{course_id}
+    /{course_id}
         get = get course info
         put = edit course
-        3. /participants
+        /participants
             get = get list of participants
             post = add participant
             put = change participant role
-4. /assignments
+/assignments
     post = create assignment(course id as parameter.ex: ?course_id=123)
-    5. /{assignment_id}
+    /{assignment_id}
         get = get assignment info (video)
         put = edit assignment
-        6. /submissions
+        /submissions
             get = all submissions (not video, student list)
             post = create submission (student answer)
-            7. /{user_id} (small smell but necessary)
+            /{user_id} (small smell but necessary)
                 get = get student object including grade, feedback, answer...
                 post = insert into student object (grade, feedback)
                 put = change grade and feedback
-8. /users
+/users
     get = does user exist? username param. or list of all users?
     post = create new user
-        9. /{user_id}
+        /{user_id}
             get = get user object. excluding password. Checks password?
             put = edit user information.
-    10. /settings
+    /settings
         get = get active user settings.
         put = edit user settings.
         post = initialize default settings (when creating a user).
         delete = restore default settings (as the user object still exists).
-11. /equipment_test
+/equipment_test
 
 ## Example of how SubmissionResource may look:
 
