@@ -3,12 +3,12 @@ Pages that no longer is used, but maybe someone next year wants to read them any
 ##Initial spikes in the start of the project
 [[Media recording and playback]]
 
-[[User stories]] - Its easier to just look at issues in Github.com, this will always be more updated
+[[User stories]] - Its easier to just look at issues in Github.com, this will always be more updated.
 
-[[Depricated: Co workers]] - Ugly, [[Developers]] also existed and looked better from start
+[[Depricated: Co workers]] - Ugly, [[Developers]] also existed and looked better from start.
 
-[[Deprecated: Service layer]] - _Video_ and _Video Request_ is deprecated. Refer to the resources regarding functionality about video.
+[[Deprecated: Service layer]] - [[Deprecated: Video]] and [[Deprecated: Video Request]] are deprecated. Please refer to the resources regarding functionality about video.
 
-[[Getting started with Apache Tomcat 8.0.x]] - Spring is used instead
+[[Getting started with Apache Tomcat 8.0.x]] - Spring is used instead.
 
-[[Getting started with Tomcat in IntelliJ Ultimate 2016.1]] - Spring is used instead
+[[Getting started with Tomcat in IntelliJ Ultimate 2016.1]] - Spring is used instead.
