@@ -2,7 +2,7 @@
 [[Conceptual model]]  
 [[Business rules and regulations]]  
 [[User stories]]  
-[[Front end Technical Documentation]]  
+[[Frontend user stories]]  
 [[User authentication]] 
 ## Developers
 [[User stories]]   
