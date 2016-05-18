@@ -10,7 +10,8 @@ For more information about REST visit [Representational state transfer](https://
 ##DataAccessObjects
 DataAccessObjects or DAO's are classes responsible for talking to the database.
 They send queries, creates a new object and fills the object with the information returned from the database.
-For more information about REST visit [Data Access Object](https://en.wikipedia.org/wiki/Data_access_object)
+For more information about DAO visit [Data Access Object](https://en.wikipedia.org/wiki/Data_access_object)
+For documentation about the projects DAO implementation see [Data layer]
 
 ##Models
 The models are simple information objects which is what the DAO creates and REST-controllers presents.
