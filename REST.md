@@ -1,7 +1,3 @@
-**NOTE:** This does not fully replace the old architecture,
-but only alters and appends some information.
-They will be merged at a later date.
-
 ## REST
 ### What is it and why is it awesome?
 
@@ -72,8 +68,6 @@ The numbers for each mapping can be seen in the image below, marked as reference
        10. post = initialize default settings (when creating a user).
        10. delete = restore default settings (as the user object still exists).
     11. /equipment_test
-
-![Module Architecture](https://github.com/student-capture/student-capture/blob/Development/img/NyArk.png)
 
 ## Example of how SubmissionResource may look:
 
