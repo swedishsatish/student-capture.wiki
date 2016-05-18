@@ -1,5 +1,10 @@
 [[Home]]  
 ## Client
+[[Conceptual model]]  
+[[Business rules and regulations]]  
+[[User stories]]  
+[[Front end Technical Documentation]]  
+[[User authentication]] 
 ## Developers
 [[Design]]  
 [[Project setup]]  
