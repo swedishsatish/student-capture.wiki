@@ -35,6 +35,7 @@ The old object in the datalayer is overwritten by the new graded submission obje
 ## Our Idea for URI's:
 The numbers for each mapping can be seen in the image below, marked as reference numbers.
 
+```
 /courses  
     post = create course  
     get = get menu hierarchy  
@@ -60,16 +61,16 @@ The numbers for each mapping can be seen in the image below, marked as reference
 /users
     get = does user exist? username param. or list of all users?
     post = create new user
-        /{user_id}
-            get = get user object. excluding password. Checks password?
-            put = edit user information.
-    /settings
-        get = get active user settings.
-        put = edit user settings.
-        post = initialize default settings (when creating a user).
-        delete = restore default settings (as the user object still exists).
+    /{user_id}
+        get = get user object. excluding password. Checks password?
+        put = edit user information.
+        /settings
+            get = get active user settings.
+            put = edit user settings.
+            post = initialize default settings (when creating a user).
+            delete = restore default settings (as the user object still exists).
 /equipment_test
-
+```
 ## Example of how SubmissionResource may look:
 
     @RestController
