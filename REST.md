@@ -1,4 +1,3 @@
-## REST
 ### What is it and why is it awesome?
 
 REST (Representational State Transfer) is an architectural pattern for web services. The key aspects are loose coupling between the systems and simplicity.
