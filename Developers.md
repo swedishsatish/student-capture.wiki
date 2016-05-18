@@ -14,12 +14,8 @@
 * [[Conceptual model]]
 * [[User stories]]
 
-## Project setup
-* [[!Setting up the project in your IDE]]
-* [[Maven, repository and deployment]]
-* [[Webservers and WAR files]]
-* [[Getting started with Apache Tomcat 8.0.x]]
-* [[Getting started with Tomcat in IntelliJ Ultimate 2016.1]]
+## [[Project setup]]
+
 
 ## [[LTI and LMS]]
 
