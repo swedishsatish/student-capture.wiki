@@ -10,7 +10,7 @@ This page contains links to descriptions of the system and its development. Thes
 [[User stories]]
 
 
-[[Front end Technical Documentation]]
+[[Frontend user stories]]
 
 
 [[User authentication]]
