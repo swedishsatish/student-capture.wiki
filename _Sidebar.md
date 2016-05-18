@@ -1,4 +1,3 @@
-[[Home]]  
 ## Client
 [[Conceptual model]]  
 [[Business rules and regulations]]  
