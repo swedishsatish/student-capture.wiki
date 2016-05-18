@@ -1,5 +1,3 @@
-# Welcome!
-
 This page contains links to descriptions of the system and its development. These descriptions are relevant to the system's client (and other similar stakeholders).
 
 
