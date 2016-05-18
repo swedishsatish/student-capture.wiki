@@ -1,4 +1,6 @@
 [[Home]]  
+## Client
+## Developers
 [[Design]]  
 [[Project setup]]  
 [[LTI and LMS]]  
@@ -7,3 +9,4 @@
 [[Service layer]]  
 [[Data layer]]  
 [[Archive]]  
+## End users
