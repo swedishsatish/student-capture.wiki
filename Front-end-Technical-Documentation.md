@@ -1,4 +1,7 @@
 #[[Login - Frontend]]
+
+#[[Menu - Frontend]]
+
 # Hardware Test
 ## User Guide
 To check the equipment the user moves the mouse to its name and an option to test equipment shows up. When a user clicks that option a popup modal appears with three buttons, Start, stop and close. When a user clicks start the video and mic are requested to record. When approved the recording will start. When the user clicks stop the video is posted to the server which then returns the video for the user to watch. The speed of the upload is measured and shown in a textfield. If the upload to the servers fails due to an “server not found error” it is printed. When the user is done click close.
