@@ -1,6 +1,6 @@
-##[[Login - Frontend]]
+##[[Login Frontend]]
 
-##[[Menu - Frontend]]
+##[[Menu Frontend]]
 
 ##[[Hardware Test]]
 
