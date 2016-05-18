@@ -1,5 +1,4 @@
-# Submission
-This resource is used for storing and retrieving the students' submissions. When a student sends their submission or when a teacher grades the submission it uses this resource.
+The submission resource is used for storing and retrieving the students' submissions. When a student sends their submission or when a teacher grades the submission it uses this resource.
 
 The submission is represented in the service layer as a java object. In the datalayer the submission is constructed by meta information contained in the database tables whilst the actual data (the video and text files) are stored in the file system.
 
