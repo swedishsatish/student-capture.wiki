@@ -63,7 +63,6 @@ All revelant information about technical choices and how the system is built.
 
 ## Service layer
 * [[Spring Technical Documentation]]
-* [[Feedback In/Out]]
 * [[Video]]
 * [[Video Request]]
 
