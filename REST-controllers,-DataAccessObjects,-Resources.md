@@ -5,8 +5,7 @@ A overview of the projects API can be found here [[Architecture]]
 
 ##REST-controllers
 The rest-controllers maps a certain page to a method and returns a JSON.
-For more information about REST visit [Representational state transfer](https://en.wikipedia.org/wiki/Representational_state_transfer)  
-For more information about the projects REST implenetation see [[REST]]
+For more information about REST and the project usage of rest see [[REST]]
 
 ##DataAccessObjects
 DataAccessObjects or DAO's are classes responsible for talking to the database.
