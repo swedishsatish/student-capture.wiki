@@ -7,6 +7,7 @@
 [[Helpful pages|Co-workers]]  
 [[Architecture]]  
 [[Architecture 2.0]]
+[[REST API's and resources]]
 
 **Clients**  
 [[General information|Client]]
