@@ -1,8 +1,8 @@
 ## Client
+[[Frontend user stories]]  
 [[Conceptual model]]  
 [[Business rules and regulations]]  
 [[User stories]]  
-[[Frontend user stories]]  
 [[User authentication]] 
 ## Developers
 [[User stories]]   
