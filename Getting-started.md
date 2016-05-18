@@ -2,7 +2,7 @@
 
 To get up and running there are a few things that you will want to know,
 
-1. How do I know what to do? [1](#how-do-i-know-what-to-do)
+[[1|#how-do-i-know-what-to-do]]. How do I know what to do?
 2. How do I know where to store my high-level documentation (for posterity)?
 3. How can I work independently on a feature and test it without
    breaking the build?
