@@ -14,4 +14,4 @@ Information about what you as a user/administration can do with the system.
 
 All relevant information about technical choices and how the system is built.
 
-[[Co-workers]] (deprecated, use [[Developers]])
+[[Co-workers]Depricated: co-workers] (deprecated, use [[Developers]])
