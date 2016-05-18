@@ -9,3 +9,5 @@ A simple database which will be used to store information about the videos to be
 
 
 ## [[File system (MooseFS)]]
+
+MooseFS is a network distributed file system. It spreads data over several servers which are visible to a user as one resource.
