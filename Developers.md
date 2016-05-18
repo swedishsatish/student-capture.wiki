@@ -32,6 +32,7 @@ A description over the interaction design, how components are used and what fram
 
 ## [[Service layer]]
 
+Explains how video in and out is handled
 
 ## [[Data layer]]
 
