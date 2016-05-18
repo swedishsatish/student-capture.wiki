@@ -3,6 +3,6 @@
 ## [[Video Request]]
 Handles video in and out 
 
-[[VideoInController]] is used to receive a video and information about the video from the client, check whether the user uploading the video is a valid user in the system and send the video and the information to DatalayerCommunicator.
+[[VideoInController|Video#videoincontroller]] is used to receive a video and information about the video from the client, check whether the user uploading the video is a valid user in the system and send the video and the information to DatalayerCommunicator.
 
 [[Video out|Video#videooutcontroller]] The video out controller manages the callable functions for streaming a video from the server --> user web browser. 
