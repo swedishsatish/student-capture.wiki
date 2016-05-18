@@ -1,4 +1,3 @@
-# Login
 ## User Guide
 First go to https://int-nat.cs.umu.se:20001/ and accept unsecure cerificate. Then you can try out the real site here:
 
