@@ -1,5 +1,3 @@
-# Getting started
-
 [[Student-capture|Introduction]] is a project developed by students at Umeå University studying Programvaruteknik. The product being developed is a video oriented examination system which is an idea by our client Satish Patel.
 
 If you're reading this you are either a developer, client or user and below we have links which is relevant for you depending on your role.
