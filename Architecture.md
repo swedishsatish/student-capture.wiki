@@ -24,6 +24,9 @@ The application server executable will provide a number of resources, however th
 The resource-layer provides a REST API used for the communication between the user and the resource layer.
 
 ## 2.3 Resources
+
+DEPRICATED
+
 Preliminary resources with brief descriptions:
 
 * Video in
@@ -52,7 +55,7 @@ Preliminary resources with brief descriptions:
 The data layer consists of a database and a file server. 
 
 ## 3.1 Database
-Contains information regarding which user has submitted an answer to a certain exam, along with a file path to where the video file can be found. The videos are stored on a file server separate to the database. This also contains information about all the questions published by teachers.
+Contains information about all the users, courses, exams and submission that exists within the system. Bigger files such as a video or text files are stored in the file server separate to the database.
 
 ## 3.2 File server
 The file server stores larger pieces of information such as video files. This could be answers to an examination or the teachers video feedback to the student. The file server will run a distributed file system. This service keeps track of where files are stored and distributes the workload accordingly. 
