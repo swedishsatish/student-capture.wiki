@@ -36,5 +36,6 @@ Explains how video in and out is handled
 
 ## [[Data layer]]
 
+Describles how the Database is set up, and how MooseFS works
 
 ===============
