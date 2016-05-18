@@ -1,6 +1,10 @@
-#REST-controllers, DataAccessObjects, Models and You!
+#Resources and You!
 
-The project and its resources utilizes a REST API to present resources for the end-user. The resources can be everything from a assignment to certain users. These API's are called by the Front end with HTTP requests to either present the resource or add/update the resource. 
+The project and its resources utilizes a REST API to present resources for the end-user. The resources can be everything from a assignment to certain users. These API's are called by the Front end with HTTP requests to either present the resource or add/update the resource.
+##What is a resource
+A resource is represented by a REST-controller, a DataAccessObject and a model.
+
+##Overview
 A overview of the projects API can be found here [[Architecture]]  
 
 ##REST-controllers
@@ -16,7 +20,7 @@ For documentation about the projects DAO implementation see [[Data layer]]
 ##Models
 The models are simple information objects which is what the DAO creates and REST-controllers presents.
 
-##API's
+##Resource API's
 To learn more about a specific API follow:  
 [[Submission]]  
 [[Assignment]]  
