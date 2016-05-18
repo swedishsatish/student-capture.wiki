@@ -21,8 +21,7 @@
 * [[Getting started with Apache Tomcat 8.0.x]]
 * [[Getting started with Tomcat in IntelliJ Ultimate 2016.1]]
 
-## LTI
-* [[LTI and LMS]]
+## [[LTI and LMS]]
 
 ## [[Authentication/Authorization]]
 All information regarding Authentication/Authorization
