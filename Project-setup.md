@@ -12,7 +12,7 @@ Explains Tomcat, possibly depricated
 
 ## [[Getting started with Apache Tomcat 8.0.x]]
 
-The tomcat-example repository contains a guide that gives a step-by-step introduction to using Tomcat and changing its behaviour to suit your needs through the use of custom servlets. This information is IDE-agnostic. Note that the hotkeys are IntelliJ hotkeys.
+The tomcat-example repository contains a guide that gives a step-by-step introduction to using Tomcat and changing its behaviour to suit your needs through the use of custom servlets. This information is IDE-agnostic.
 
 ## [[Getting started with Tomcat in IntelliJ Ultimate 2016.1]]
 
