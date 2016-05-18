@@ -6,7 +6,7 @@ If you're reading this you are either a developer, client or user and below we h
 
 This is mainly for the client Satish Patel. The links will contain information about main features of the system, Business rules and and links to our user stories.
 
-##[[End users / System administration]]
+##[[Developers]]
 
 Information about what you as a user/administration can do with the system.
 
