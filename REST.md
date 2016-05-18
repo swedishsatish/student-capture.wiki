@@ -47,10 +47,13 @@ The numbers for each mapping can be seen in the image below, marked as reference
             post = add participant  
             put = change participant role  
 /assignments
-    post = create assignment(course id as parameter.ex: ?course_id=123)
+    post = create assignment for a specific course given its course id
     /{assignment_id}
-        get = get assignment info (video)
-        put = edit assignment
+        get = get assignment info
+        put = edit assignment info
+        /video
+            post = create assignment video
+            get = get assignment video
         /submissions
             get = all submissions (not video, student list)
             post = create submission (student answer)
