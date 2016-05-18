@@ -12,7 +12,7 @@ A RESTful architecture focuses on using the standard HTTP-requests as they are i
 * POST -> Appends a new object
 * DELETE -> Removes an object
 
-Instead of using two separate request mappings for getGrade and setGrade functionality, the request mapping would just be /grades. A GET-request to /grades would return all grades and a POST-request to /grades would append a new grade.
+Mappings for URIs is kept to a minimum by using the different HTTP-requests to separate functionality. For example: instead of using two different URI's for ~/getGrade and ~/setGrade functionality, the URI would just be ~/grades. A GET-request to /grades would return all grades and a POST-request to /grades would append a new grade.
 
 ### Example scenario using REST
 Given a scenario where a teacher wants to grade a submission, the URL would be:
@@ -32,7 +32,7 @@ The old object in the datalayer is overwritten by the new graded submission obje
 * Easier to understand the structure of the system: A GET-request does what you would expect: “Gets the submission of the assignment in the course”
 * Creates a layered architecture according to SRP: A REST-layer and persistence-layer (DAO/repository)
 
-## Our Idea for mappings:
+## Our Idea for URI's:
 The numbers for each mapping can be seen in the image below, marked as reference numbers.
 
     1. /courses
@@ -73,8 +73,7 @@ The numbers for each mapping can be seen in the image below, marked as reference
 ## Example of how SubmissionResource may look:
 
     @RestController
-    @RequestMapping
-    (“/assignments/{assignment_id}/submissions”)
+    @RequestMapping(“/assignments/{assignment_id}/submissions”)
     public class SubmissionResource extends blabla{
         @RequestMapping(“/”,Method=”GET”)
         public blabla getSubmissionList(ALL params){
