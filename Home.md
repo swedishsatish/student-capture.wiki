@@ -22,7 +22,7 @@ Information about what you as a user/administration can do with the system.
 #### [[Developers]]
 All revelant information about technical choices and how the system is built.
 
-[[Co-workers]]  
+[[Co-workers|Depricated: Co-workers]]  
 [[Getting started|Getting-started]]
 
 
