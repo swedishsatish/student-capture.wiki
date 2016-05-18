@@ -9,7 +9,7 @@ Mobile devices will only (if at all) be supported through the web interface and 
 
 # 2 Resource Layer
 
-The service layer is composed of a webserver along with a number of application servers. The webserver provide a unified front to the user and hides the underlying design of the system.
+The resource layer is composed of a webserver along with a number of application servers. The webserver provide a unified front to the user and hides the underlying design of the system.
 
 ![](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/NyArk.png)
 
