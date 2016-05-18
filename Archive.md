@@ -6,3 +6,5 @@ Pages that no longer is used, but maybe someone next year wants to read them any
 [[User stories]] - Its easier to just look at issues in Github.com, this will always be more updated
 
 [[Depricated: Co workers]] - Ugly, [[Developers]] also existed and looked better from start
+
+[[Service layer]] - _Video_ and _Video Request_ is deprecated. Refer to the resources regarding functionality about video.
