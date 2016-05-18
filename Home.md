@@ -13,10 +13,9 @@ This is mainly for the client Satish Patel. The links will contain information a
 
 [[Client]]
 
-#### End users / System administration
+#### [[End users / System administration|End users]]
 Information about what you as a user/administration can do with the system. 
 
-[[End users]]
 
 
 #### [[Developers]]
