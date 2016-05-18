@@ -16,6 +16,7 @@
 
 ## [[Project setup]]
 
+Explains how to set up the project in an IDE and helpful information about how to get the project running
 
 ## [[LTI and LMS]]
 
