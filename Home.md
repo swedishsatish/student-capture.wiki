@@ -8,15 +8,13 @@ If you're reading this you are either a developer, client or user and below we h
 
 [[What is Student-Capture?|Introduction]]  
 
-#### Client
+#### [[Client]]
 This is mainly for the client Satish Patel. The links will contain information about main features of the system, Business rules and and links to our user stories. 
 
-[[Client]]
 
-#### End users / System administration
+#### [[End users / System administration|End users]]
 Information about what you as a user/administration can do with the system. 
 
-[[End users]]
 
 
 #### [[Developers]]
@@ -24,6 +22,5 @@ All revelant information about technical choices and how the system is built.
 
 [[Co-workers|Depricated: Co-workers]] Depricated,  use [[Developers]]
 
-[[Getting started|Getting-started]]
 
 
