@@ -29,10 +29,8 @@ All information regarding Authentication/Authorization
 ## [[Front-end]]
 
 
-## Service layer
-* [[Spring Technical Documentation]]
-* [[Video]]
-* [[Video Request]]
+## [[Service layer]]
+
 
 ## Data layer
 * [[Datalayer]]
