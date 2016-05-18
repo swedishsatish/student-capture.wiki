@@ -1,10 +1,10 @@
 Here you can find all informaiton regarding Authentication and Authorization
 
 
-[[The login system]]
+##[[The login system]]
 
-[[How to use CSRF in your JSON requests]]
+##[[How to use CSRF in your JSON requests]]
 
-[[User authentication]]
+##[[User authentication]]
 
-[[User permissions, groups and roles]]
+##[[User permissions, groups and roles]]
