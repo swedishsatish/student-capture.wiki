@@ -1,18 +1,18 @@
 This page contains links to descriptions of the system and its development. These descriptions are relevant to the system's client (and other similar stakeholders).
 
 
-[[Conceptual model]]
+##[[Conceptual model]]
 
 
-[[Business rules and regulations]]
+##[[Business rules and regulations]]
 
 
-[[User stories]]
+##[[User stories]]
 
 
-[[Frontend user stories]]
+##[[Frontend user stories]]
 
 
-[[User authentication]]
+##[[User authentication]]
 
 
