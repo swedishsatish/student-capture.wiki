@@ -32,9 +32,7 @@ All information regarding Authentication/Authorization
 ## [[Service layer]]
 
 
-## Data layer
-* [[Datalayer]]
-* [[Database]]
-* [[File system (MooseFS)]]
+## [[Data layer]]
+
 
 ===============
