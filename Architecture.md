@@ -73,7 +73,7 @@ The framework for construction the browser’s graphical user interface is preli
 
 ## 4.2 Service layer
 For simplicities sake Java has been chosen as the primary programming language for the service layer. The application will be contained in a single Web ARchive (WAR), consisting of several Servlets. The goal is to produce a single executable file that can be deployed to an application server such as tomcat.
-The java application will be deployed on a application server, preliminarily Tomcat. The webserver used for distributing requests among the application servers will be Apache.
+The webserver used for distributing requests among the application servers will be Apache.
 
 ## 4.3 Data layer
 The file server system is preliminarily MooseFS, and the preliminarily database management system (DBMS) is PostgreSQL.
