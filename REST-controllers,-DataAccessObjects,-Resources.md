@@ -16,8 +16,8 @@ The models are simple information objects which is what the DAO creates and REST
 
 ##API's
 To learn more about a specific API follow:
-[[Submission]]
-[[Assignment]]
-[[Course]]
-[[User]]
-[[Participant]]
+[[Submission]]  
+[[Assignment]]  
+[[Course]]  
+[[User]]  
+[[Participant]]  
