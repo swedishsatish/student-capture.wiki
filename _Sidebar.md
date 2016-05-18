@@ -1,4 +1,4 @@
-## * [[Home]]
+### * [[Home]]
 * [[Design]]
 * [[Project setup]]
 * [[LTI and LMS]]
