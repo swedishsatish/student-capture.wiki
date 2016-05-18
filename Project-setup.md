@@ -4,7 +4,7 @@ How to set up the project in Intellij or Eclipse
 
 ## [[Maven, repository and deployment]]
 
-Explaints Github, Maven, DeployHQ and Travis CI
+Explains Github, Maven, DeployHQ and Travis CI
 
 ## [[Webservers and WAR files]]
 
