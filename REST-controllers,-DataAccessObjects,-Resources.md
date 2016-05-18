@@ -5,11 +5,12 @@ A overview of the projects API can be found here [[Architecture 2.0]]
 
 ##REST-controllers
 The rest-controllers maps a certain page to a method and returns a JSON.
+For more information about REST visit [Representational state transfer](https://en.wikipedia.org/wiki/Representational_state_transfer)
 
 ##DataAccessObjects
 DataAccessObjects or DAO's are classes responsible for talking to the database.
 They send queries, creates a new object and fills the object with the information returned from the database.
-
+For more information about REST visit [Data Access Object](https://en.wikipedia.org/wiki/Data_access_object)
 
 ##Models
 The models are simple information objects which is what the DAO creates and REST-controllers presents.
