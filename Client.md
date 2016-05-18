@@ -7,8 +7,6 @@ Concept models
 ##[[Business rules and regulations]]
 
 This section will take storage and management regarding personal information by regulation and law 
-##[[User stories]]
-
 
 ##[[Frontend user stories]]
 
