@@ -23,6 +23,8 @@
 
 ## [[LTI and LMS]]
 
+Learning Tools Interoperability and Learning Management System
+ 
 ## [[Authentication/Authorization]]
 All information regarding Authentication/Authorization
 
