@@ -66,6 +66,11 @@ The numbers for each mapping can be seen in the image below, marked as reference
       9. /{user_id}
       9. get = get user object. excluding password. Checks password?
       9. put = edit user information.
+    10. /settings
+       10. get = get active user settings.
+       10. put = edit user settings.
+       10. post = initialize default settings (when creating a user).
+       10. delete = restore default settings (as the user object still exists).
     10. /equipment_test
 
 ![Module Architecture](https://github.com/student-capture/student-capture/blob/Development/img/NyArk.png)
