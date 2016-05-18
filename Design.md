@@ -10,6 +10,3 @@ This section will take storage and management regarding personal information by 
 
 Explains concepts used in the project
 
-## [[User stories]]
-
-All user stories
