@@ -28,6 +28,7 @@ All information regarding Authentication/Authorization
 
 ## [[Front-end]]
 
+A description over the interaction design, how components are used and what frameworks that's used
 
 ## [[Service layer]]
 
