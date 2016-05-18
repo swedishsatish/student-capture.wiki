@@ -1,11 +1,13 @@
 ## REST
 ### What is it and why is it awesome?
 
+REST (Representational State Transfer) is an architectural pattern for web services. The key aspects are loose coupling between the systems and simplicity.
+
 Some links (just google for more):<br />
 [What is REST](http://www.restapitutorial.com/lessons/whatisrest.html)<br />
 [REST on Wikipedia](https://sv.wikipedia.org/wiki/Representational_State_Transfer)
 
-**Focus on using the HTTP requests as intended:**
+A RESTful architecture focuses on using the standard HTTP-requests as they are intended:
 * GET -> Gets something
 * PUT -> Creates a new object or overwrite an old object
 * POST -> Appends a new object
