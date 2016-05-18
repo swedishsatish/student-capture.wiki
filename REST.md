@@ -35,10 +35,10 @@ The old object in the datalayer is overwritten by the new graded submission obje
 ## Our Idea for URI's:
 The numbers for each mapping can be seen in the image below, marked as reference numbers.
 
-/courses
-- post = create course
-- get = get menu hierarchy
-    /{course_id}
+1. /courses
+  1.1 post = create course
+  1.2 get = get menu hierarchy
+    2. /{course_id}
         get = get course info
         put = edit course
         /participants
