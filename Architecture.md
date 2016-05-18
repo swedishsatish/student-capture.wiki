@@ -15,7 +15,7 @@ Mobile devices will only (if at all) be supported through the web interface and 
 
 The service layer is composed of a webserver along with a number of application servers. The webservers provide a unified front to the user and hides the underlying design of the system.
 
-![](https://raw.githubusercontent.com/student-capture/student-capture/Development/img/logisk vy.png)
+![](https://raw.githubusercontent.com/student-capture/student-capture/img/NyArk.png)
 
 ## 2.1 Webserver
 The webserver will handle requests for the static content of the web page. Requests that require a application based service will be distributed to the application servers. The webserver will also provide load balancing among the application servers.
