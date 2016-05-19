@@ -6,8 +6,5 @@ This page contains links to descriptions of the system and its development. Thes
 Concept models
 ##[[Business rules and regulations]]
 
-This section will take storage and management regarding personal information by regulation and law 
-
-##[[User authentication]]
-Instructions and integration-policies regarding are found on private documents shared among members of the related chapter.
+This section will take storage and management regarding personal information by regulation and law.
 
