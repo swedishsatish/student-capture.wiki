@@ -7,7 +7,7 @@ The different components in the web layer is described below.
 ## 1.2 Mobile devices
 Mobile devices will only (if at all) be supported through the web interface and not through dedicated apps.
 
-# 2 [[Resource Layer]]
+# 2 Resource Layer
 
 The resource layer is composed of a webserver along with a number of application servers. The webserver provide a unified front to the user and hides the underlying design of the system.
 
@@ -24,31 +24,7 @@ The application server executable will provide a number of resources, however th
 The resource-layer provides a REST API used for the communication between the user and the resource layer.
 
 ## 2.3 Resources
-
-DEPRICATED
-
-Preliminary resources with brief descriptions:
-
-* Video in
-    - Receive a video and buffer it
-    - Upload the video to the FS
-    - Write information to the DB where to find the video
-* Video out
-   - Get an assignment from the DB
-   - Fetch video (question, answer or feedback) from the FS
-* LTI-communication (login, authorization)
-* DB-communication
-    - Create an assignment (teacher)
-    - Fetch information
-* FS-communication
-     - Keeps track of all file servers and files on them.
-* Log In
-    - Login with an external login tool (that can adapt to different environments).
-* Web-content
-    - Static web-content.
-* User Info & Course Info
-    - Gather information about user and course.
-    - Write it to the database and file server.
+Information regarding each individual resource can be found on [[Resource Layer]]. 
 
 # 3 Data layer
 
