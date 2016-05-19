@@ -12,3 +12,7 @@ Pages that no longer is used, but maybe someone next year wants to read them any
 [[Getting started with Apache Tomcat 8.0.x]] - Spring is used instead.
 
 [[Getting started with Tomcat in IntelliJ Ultimate 2016.1]] - Spring is used instead.
+
+[[Database Spike]]
+
+[[File System Spike]]
