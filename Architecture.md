@@ -70,7 +70,7 @@ During the design process of the architecture multiple spikes has been made by t
 ## 4.1 User interface
 The framework for construction the browser’s graphical user interface is preliminarily React and Materialize (for HTML, CSS and JavaScript).
 
-## 4.2 Service layer
+## 4.2 Resource layer
 For simplicities sake Java has been chosen as the primary programming language for the service layer. The application will be contained in a single Web ARchive (WAR), consisting of several Servlets. The goal is to produce a single executable file that can be deployed to an application server such as tomcat.
 The webserver used for distributing requests among the application servers will be Apache.
 
