@@ -1,35 +1,50 @@
 ## User Guide
-First go to https://int-nat.cs.umu.se:20001/ and accept unsecure cerificate. Then you can try out the real site here:
 
-Site:https://www8.cs.umu.se/~c13lbm/
+The first thing you see is the login page with username and password input. But before its possible to login you have to create an account, this can be done by pressing the register button in the top right corner. If an account already exist then you can login with your information. 
 
-The first thing you see is the login page with username and password input.
-Right now there is only one hard coded account to use:
+-------------------insert image-------------------
 
-    username: user
-    password: password
+If you pressed the register button the register form will be shown, fill all the field with correct information and there are some constrictions on some fields:
 
-When the username and password is typed in, then press login to login.
-Press Register button to show registration from.
+* The email field must be in the standard email format and unique, no other account can contain the same email.
+* The username must be at least six characters long and unique.
+* The password fields must contain the same information and the password must contain at least:
+    * One higher case character.
+    * One lower case character.
+    * One numeric character.
+    * Minimum of six characters. 
 
-The registration page is only checking if the input is correctly typed in, if it is not then it will show errors with whats wrong. When nothing is marked red anymore then you can press the register button and see if everything is correct.
+When all the fields is correctly filled in, then the request will be sent to the server for validation of the fields and if an error occurs then an error message will be shown.
 
-Note: the registration does not work yet, you can not make a new account.  
+-------------------insert image-------------------
+
+
+If you have forgotten the password of your account, then you can press the "Forgot password?" link and fill in your email and username correctly, then a mail will come with a link to a restoration page to change the password.    
+**NOTE**:the forgot password don´t work yet.
+
+-------------------insert image-------------------
 
 ## Developer Guide
-login.html:    
-In the html file there is defined which css, JavaScript files that are used and basic html as header with title and body with a container form where the login form and register form will be rendered. The rest is in the JavaScript file.
+**login.html:**    
+In the head of the html file there is defined what css and JavaScript files that are used.
+The body is consisting of three main divs, one for the forms and two for the modal.
+In the first div there is all the forms for the login site, those how are not supposed to be shown is hidden with css and then the JavaScript is controlling what form is to be shown.
+The things to notice is the classes for css and patterns in the input fields. The patterns is for validating that the information in the fields is on the correct format before the submit can be done.
 
-loginScrpit.js:    
-There is two react classes, one for the login form and the other for the registration form.
-Each of these classes have functions defined that is only used by that class, example:
+**loginScript.js:**     
+This file in in four sections:
+*   Showing/hiding forms        
+    * Get all the elements to control with JavaScript, the buttons and the forms. 
+    * Functions for handling button clicks   
+    * Use the function "hideShow(toHide, toShow)" to hide the first element and show the second.
 
-validateAllFields: function():    
-    this function is only used by the register form to check that all the fields are 
-    valid before submitting the form. such as checking that both the passwords is 
-    the same and on the correct format.
+*   Animation       
+    Two functions, one to fade out the element and hide it and one function for fade in and showing the element.
 
-In both classes there are a render function, here it is defined what is to be shown in the form in the html page. The syntax for this is the same as in html. The thing to notice is the pattern on the password field, it defines what must be in that field to make it valid, in this case one big, one small, a numeric character and at least six characters in the field. 
+*   Modal    
+    Functions to handle when to show and hide the modal, it is shown when pressing the header and hiding the modal 
+    when pressing the "x" or outside the modal.
 
-Last of all there is the function that decides what is shown in the form.
-
+*   Error handling     
+    This section is parsing the error message from the url and showing the error message in the form of an alert if 
+    there is something to be shown.
