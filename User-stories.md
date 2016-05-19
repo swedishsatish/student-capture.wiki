@@ -1,4 +1,4 @@
-DEPRICATED
+DEPRECATED
 
 #User-stories:
 
@@ -28,7 +28,7 @@ DEPRICATED
 9.	As a student I want to be able to leave a blank answer to a question
 10.	As a student I want to view the accepted starting time for each upcoming exam
 
-	10.1	As a teacher I want to be able to modfiy the date and accepted time-frame that the student is allowed to begin their exam
+	10.1	As a teacher I want to be able to modify the date and accepted time-frame that the student is allowed to begin their exam
 11.	As a teacher I want to view all students submissions
 12.	As a user I want to be able to store user-configuration settings such as language settings
 13.	As a student I want to try my hardware (microphone/camera) before examination
