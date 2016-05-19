@@ -1,4 +1,5 @@
-![](http://i.imgur.com/Z7ZiD9j.png)  
+![](http://i.imgur.com/Z7ZiD9j.png)
+  
 Student-capture is a project developed by students at Umeå University studying Programvaruteknik. The product being developed is a video oriented examination system which is an idea by our client Satish Patel.
 For a more detailed introduction see [[Introduction]]
 
