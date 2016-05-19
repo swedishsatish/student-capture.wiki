@@ -1,4 +1,4 @@
-## [[Architecture]] [[Architecture 2.0]]
+## [[Architecture]] [[REST]]
 
 Architechture desribes how all the components in the project interacts, while 2.0 describes RESR
 
