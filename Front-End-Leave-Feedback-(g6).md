@@ -1,5 +1,7 @@
 ## Introduction
 This part of the program is responsible for letting teachers leave feedback to specific students.  
+The data that is being sent throughout this component is handled by different layers. The information is retrieved by the front-end, and is later sent to a resource layer where it can be retrieved by the rest of the program. 
+  
 
 
 ## User Guide
