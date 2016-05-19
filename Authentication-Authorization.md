@@ -1,4 +1,4 @@
-Here you can find all informaiton regarding Authentication and Authorization
+Here you can find all information regarding Authentication and Authorization
 
 
 ##[[The login system]]
