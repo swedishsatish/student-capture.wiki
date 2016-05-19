@@ -3,12 +3,6 @@ During the course each squad has chosen user stories to work on.
 ##[[zDeprecated: Login Frontend]]
 Login page.
 
-##[[zDeprecated: Menu Frontend]]
-Menu structure.
-
-##[[zDeprecated: Hardware Test]]
-Testing webcam/upload speed.
-
 ##[[zDeprecated: Create Assignment]]
 Creating assignments for a course.
 
