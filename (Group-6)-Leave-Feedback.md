@@ -3,7 +3,6 @@ When a teacher is leaving feedback for a student they can select grade, if the s
 
 ## Developer Guide
 To see the files that handles feedback given to a student from a teacher see:
-
 `SubmitButton.js`  
   `BubmitButton.js`
 <br/>
@@ -17,10 +16,10 @@ To see the files that handles feedback given to a student from a teacher see:
 <br/>
   `RenderHandle.js`
 
-All these components are essential for teachers to leave feedback. All components are rendered in prioritizing order.
+All these components are essential for teachers to leave feedback. RenderHandle is used to render all components regarding a teachers feedback. The components are rendered in prioritizing order, see `RenderHandle.js`
 
- See RenderHandle on the bottom of `submissionGUI.js`. 
-First it renders Recorder, then commentBox, and so it continues. 
+RenderHandle is called when a teacher clicks on a specific student, when this is done the teacher is able to leave feedback to the selected student.    
+
 
 The components that are used are: a text field, used by the teacher to leave a comment regarding the students assignment. A check box used by the teacher to determine if a student has passed the specific assignment or not. A drop down menu that contains the different grades that can be given to student, such as U(failure), O(missing criteria), K(comment), G(Pass).
 
