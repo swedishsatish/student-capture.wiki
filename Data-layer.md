@@ -1,12 +1,11 @@
 ## [[Database]]
 
-A simple database which will be used to store information about the videos to be stored and other components of the software.
-
+This page describes the structure of the database which is used to store information about the system, including users and courses.
 
 ## [[File system (MooseFS)]]
 
-MooseFS is a network distributed file system. It spreads data over several servers which are visible to a user as one resource.
+This page describes the filesystem used to store files such as videos.
 
 ## [[Datalayer]]
 
-This page describes the structure of the data storage, which exists of a MooseFS file system for storage of video files and POSTgreSQL database for storage of other relevant information.
+This page describes 
