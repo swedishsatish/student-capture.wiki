@@ -33,17 +33,13 @@ The components that are used are: a text field, represented by the file `Comment
 The teacher also has the possibility to record a feedback video to the student. All of the information that is mentioned above are later sent to a resource layer that handles the data that has been sent to it. 
 This is done when a teacher clicks the submit button. After a teacher clicks the submit button a confirmation window appears that lets the teacher confirm the feedback that is about to be sent away. When the confirmation window has been answered the teacher is sent back to the list containing all students. 
 
-
-`teacherFeedback.html`
-
-This is the html file, it defins the css files and the javascript files that are used. Inside its body is a container which is rendered by React. 
-
 `submissionGUI.css`
 
 The css files that is used. 
 
-Things left to implement: 
-Sent data to the spring component FeedbackController. 
-Change the pop up window that appears when a teacher clicks the submit button.
+Things left to implement: Get correct data from resource layer, since most data is hard-coded at the moment.
+This has to be done so that a previous grading is shown if a teacher wants to edit a students submission feedback. 
+ 
+
 
 
