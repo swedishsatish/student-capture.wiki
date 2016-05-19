@@ -5,6 +5,7 @@ For a more detailed introduction see [[Introduction]]
 
 If you're reading this you are either a developer, client or user and below we have links which is relevant for you depending on your role.
 
+# Documentation
 ## [[Client]]
 
 This is mainly for the client Satish Patel. The links will contain information about main features of the system and Business rules.
