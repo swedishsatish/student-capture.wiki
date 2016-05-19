@@ -2,8 +2,15 @@
 When a teacher is leaving feedback for a student they can select grade, if the student has passed, if the submission is to be shared with other students, and comments about the submission. After pressing the submit button a confirmation button will appear where the teacher needs to confirm the given feedback.
 
 ## Developer Guide
-To see the file that handles the feedback given to a student from a teacher see `submissionGUI.js`
-`submissionGUI.js` creates the different components that are used when a teacher wants to leave certain feedback to a student. All components are rendered in prioritizing order.
+To see the files that handles feedback given to a student from a teacher see:
+`SubmitButton.js` 
+`BubmitButton.js`
+`CommentBox.js`
+`PassCheckBox.js`
+`PermissionCheckBox.js`
+`DropDown.js`
+`RenderHandle.js`
+All these components are essential for teachers to leave feedback. All components are rendered in prioritizing order.
 
  See RenderHandle on the bottom of `submissionGUI.js`. 
 First it renders Recorder, then commentBox, and so it continues. 
