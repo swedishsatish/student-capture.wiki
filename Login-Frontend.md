@@ -1,3 +1,7 @@
+This page contains a user guide for the login page and more information about what the files structure is and how it works.
+
+
+
 ## User Guide
 
 The first thing you see is the login page with username and password input. But before its possible to login you have to create an account, this can be done by pressing the register button in the top right corner. If an account already exist then you can login with your information. 
