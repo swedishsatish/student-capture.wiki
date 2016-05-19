@@ -10,7 +10,9 @@ As a teacher, simply enter the title, description, recap, time requirements etc.
 ...TODO: JSON-data, CourseContent...
 
 ### Back-end
-...TODO: AssignmentResource, AssignmentModel, AssignmentDAO...
+The assignment resource is divided into three main components, namely: _AssignmentResource_, _AssignmentModel_ and _AssignmentDAO_.
+
+:+1: 
 ...TODO: AssignmentResource: four requestmappings: POST and GET of configurations, POST and GET of video...
 
 ### Database and file system
