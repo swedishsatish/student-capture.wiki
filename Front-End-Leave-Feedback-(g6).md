@@ -1,3 +1,7 @@
+## Introduction
+This part of the program is responsible for letting teachers leave feedback to specific students.  
+
+
 ## User Guide
 When a teacher is leaving feedback for a student they can select grade, if the student has passed, if the submission is to be shared with other students, and comments about the submission. After pressing the submit button a confirmation button will appear where the teacher needs to confirm the given feedback.
 
