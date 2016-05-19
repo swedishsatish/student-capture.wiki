@@ -111,6 +111,11 @@ Menu 2
 Testing window
 ![hardwareTest](https://raw.githubusercontent.com/student-capture/student-capture/master/PVT-GUI-images/student/Web%201280%20%E2%80%93%2018.png)
 
+FAQ
+In the dropdown menu when pressing on a user’s name, there is a option FAQ. This dropdown menu is found in the file profile.js. In profile.js, the function clickFaqHandler is responsible for rendering the FAQ as it pops up on the screen. 
+
+The information displayed in the popup FAQ is found in the file FAQInfo.js. Tags such as <div> uses css defined in hwTest.css to spice up the UI. Information displayed is defined in <h> and <p> tags.
+
 ### Videos of shared interaction
 [Testing hardware](https://github.com/student-capture/student-capture/blob/master/PVT-GUI_videos/s_testingHardware.mov?raw=true)
 
