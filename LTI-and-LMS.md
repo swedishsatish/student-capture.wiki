@@ -11,7 +11,7 @@ The basic use case behind the development of the LTI specification is to allow t
 ## Setup LTI in LMS
 How to setup the tool as an external tool in an LMS
 ### Sakai
-Course -> External tools -> Tools Avaliable in System -> "Add LTI 1.1. Tool"                                        
+Course -> External tools -> Tools Available in System -> "Add LTI 1.1. Tool"                                        
 Course -> Edit Tools -> check: External Tools + (Plugin Tools) -> tool1
 
 ## LTI setup 
