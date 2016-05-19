@@ -43,6 +43,29 @@ Some common problems that we might stumble upon were researched. One of them was
 ![Database tables](http://i.imgur.com/LpKSjau.png)
 
 ## API
+The API uses the REST interface mention in the [[REST]] section. These are currently available methods.
+
+*/course - POST*
+
+Adds a course to the database. If the course contains a userId it adds that user as a teacher. 
+
+*/course - GET*
+
+Returns a hierarchy of courses, assignments and submissions available to the user.
+
+*/course/{courseId} - GET*
+
+Returns a course with given courseId.
+
+*/course/{courseId} - PUT*
+
+Edits a course with given courseId.
+
+*/course/{courseId} - DELETE*
+
+Removes a course with given courseId from the database.
+ 
+
 These are the currently available API functions using the database and/or filesystem.
 These functions can be found in [DatalayerCommunicator](https://github.com/student-capture/student-capture/blob/Development/src/main/java/studentcapture/datalayer/DatalayerCommunicator.java)
 
