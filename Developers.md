@@ -2,6 +2,8 @@
 
 ## [[General info]]
 
+Some general information about the project.
+
 ## [[System Design]]
 
 Describes the design of the project, REST, concept models, the laws that regulates the design and our user stories.
