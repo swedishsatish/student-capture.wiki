@@ -21,9 +21,6 @@ All information regarding Authentication/Authorization
 
 A description over the interaction design, how components are used and what frameworks that's used
 
-## [[Service layer]]
-
-Explains how video in and out is handled
 
 ## [[Data layer]]
 
