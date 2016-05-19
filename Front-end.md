@@ -1,6 +1,4 @@
-All informaiton regarding Front End
-
-## [[Front end Technical Documentation]]
+All information regarding Front End
 
 ## [[Interaction design]]
 
