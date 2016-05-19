@@ -10,10 +10,10 @@ As a teacher, simply enter the title, description, recap, time requirements etc.
 ...TODO: JSON-data, CourseContent...
 
 ### Back-end
-The assignment resource is divided into three main components, namely: _AssignmentResource_, _AssignmentModel_ and _AssignmentDAO_.
-
-:+1: 
-...TODO: AssignmentResource: four requestmappings: POST and GET of configurations, POST and GET of video...
+The assignment resource is divided into three main components, namely:
+* _AssignmentRescource_ which is REST controller consisting out of four mappings, which can be seen along with a brief description of each in the [[REST]] chapter,
+* _AssignmentModel_ which is the model that corresponds to an assignment,
+* and lastly _AssignmentDAO_ which is responsible for communication with the database and the file system.
 
 ### Database and file system
 The assignment video, the description of the assignment and the recap of the assignment is stored in the file system. The remaining configurations are stored in the database, where a unique assignment id is generated to the corresponding assignment.
