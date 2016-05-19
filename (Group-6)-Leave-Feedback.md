@@ -5,7 +5,6 @@ When a teacher is leaving feedback for a student they can select grade, if the s
 To see the files that handles feedback given to a student from a teacher see:
 
 `SubmitButton.js` 
-
 `BubmitButton.js`
 
 `CommentBox.js`
