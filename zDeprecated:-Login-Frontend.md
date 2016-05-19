@@ -1,8 +1,7 @@
 ## User Guide
 
 The first thing you see is the login page with username and password input. But before its possible to login you have to create an account, this can be done by pressing the register button in the top right corner. If an account already exist then you can login with your information. 
-
--------------------insert image-------------------
+![](https://github.com/student-capture/student-capture/blob/Development/img/loginNewPage.png)
 
 If you pressed the register button the register form will be shown, fill all the field with correct information and there are some constrictions on some fields:
 
@@ -16,13 +15,12 @@ If you pressed the register button the register form will be shown, fill all the
 
 When all the fields is correctly filled in, then the request will be sent to the server for validation of the fields and if an error occurs then an error message will be shown.
 
--------------------insert image-------------------
-
+![](https://github.com/student-capture/student-capture/blob/Development/img/registerPage.png)
 
 If you have forgotten the password of your account, then you can press the "Forgot password?" link and fill in your email and username correctly, then a mail will come with a link to a restoration page to change the password.    
 **NOTE**:the forgot password don´t work yet.
 
--------------------insert image-------------------
+![](https://github.com/student-capture/student-capture/blob/Development/img/lostPword.png)
 
 ## Developer Guide
 **login.html:**    
