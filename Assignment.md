@@ -1,5 +1,10 @@
 The assignment resource is used for storing and retrieving assignments. When a teacher creates an assignment, or when a user fetches information about an assignment, this resource is used.
 
+# User guide
+As a teacher, simply enter the title, description, time requirements etc. and press ??? to record the assignment video. Finally press ??? to submit the assignment. The assignment will then be saved and will be available in the left hand side navigation menu.
+...TODO: Rätt?...
+
+# Developer guide
 ## Front-end
 ...TODO: two steps: configurations and recording of a video...
 
