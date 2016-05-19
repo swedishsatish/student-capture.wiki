@@ -1,4 +1,4 @@
-Original User stories ordered after priority.
+The original User stories ordered after their priority.
 
 The current revision of the User stories can be found as [Issues](https://github.com/student-capture/student-capture/issues).
 
