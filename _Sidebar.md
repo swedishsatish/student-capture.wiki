@@ -1,7 +1,6 @@
 ## [[Client]]
 [[Conceptual model]]  
 [[Business rules and regulations]]  
-[[User authentication]] 
 ## [[Developers]]
 [[User stories|https://github.com/student-capture/student-capture/issues]]  
 [[General Info]]  
