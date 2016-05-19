@@ -9,7 +9,7 @@
 [[LTI and LMS]]  
 [[Authentication/Authorization]]  
 [[Front-end]]  
-[[Resource Layer]]  
+[[Resources Layer]]  
 [[Data layer]]  
 [[Archive]]  
 ## End users
