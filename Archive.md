@@ -1,4 +1,4 @@
-Pages that no longer is used, but maybe someone next year wants to read them anyways
+Pages that no longer is used, but can contain useful information for next years students.
 
 [[zDeprecated:-Frontend-user-stories]]  
 
