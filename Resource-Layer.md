@@ -26,3 +26,4 @@ To learn more about a specific API follow:
 * [[User]]  
 * [[Participant]]  
 * [[Video]]
+* [[Hardware Test]]
