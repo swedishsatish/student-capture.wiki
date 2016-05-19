@@ -38,7 +38,7 @@ Contains information about a student's submission to an assignment. This does no
 Some common problems that we might stumble upon were researched. One of them was the concurrency problem, which means that the database can’t handle many clients making changes at the same time. This issue can be solved using transactions. Transactions is a set of queries that are executed atomically, meaning that if one query fails to execute, then all of the queries in the transaction are stopped and no changes to the database are made. This might need implementation in the future.
 
 ### Database tables
-[SQL tables location](https://github.com/student-capture/student-capture/blob/database_filesystem/api/database/dataTables.txt)
+[SQL tables location](https://github.com/student-capture/student-capture/blob/Development/database/main/create-db.sql)
 
 ![Database tables](http://i.imgur.com/LpKSjau.png)
 
