@@ -19,7 +19,7 @@ Click Cancel to go back to the grading page.
 To go back to the previous page click the back button.  
 
 ![](http://i.imgur.com/Th8Gj9d.png?1)
-
+Confirmation window. 
 ![](http://i.imgur.com/9vuMZib.png?1)
 
 ## Developer Guide
