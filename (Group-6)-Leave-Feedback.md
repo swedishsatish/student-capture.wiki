@@ -6,11 +6,15 @@ To see the files that handles feedback given to a student from a teacher see:
 
 `SubmitButton.js`  
   `BubmitButton.js`
+<br/>
   `CommentBox.js`
 <br/>
   `PassCheckBox.js`
+<br/>
   `PermissionCheckBox.js`
+<br/>
   `DropDown.js`
+<br/>
   `RenderHandle.js`
 
 All these components are essential for teachers to leave feedback. All components are rendered in prioritizing order.
