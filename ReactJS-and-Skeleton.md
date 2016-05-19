@@ -1,9 +1,9 @@
 # Introduction
-We have chosen to work with two frameworks, ReactJS and Skeleton. ReactJS is a JavaScript framework that makes it possible to update a webpage without reloading the whole thing. This makes it possible to create highly dynamic content. Skeleton is a CSS framework that is used to create the look and feel of a website. It's also responsive, which it means that it adapts to the screen size, which in turn means that it will look good on desktops, laptops and mobile. 
+We have chosen to work with two frameworks, ReactJS and Skeleton. ReactJS is a JavaScript framework that makes it possible to update a web page without reloading the whole thing. This makes it possible to create highly dynamic content. Skeleton is a CSS framework that is used to create the look and feel of a website. It's also responsive, which it means that it adapts to the screen size, which in turn means that it will look good on desktops, laptops and mobile. 
 To show how to use these two frameworks we have two examples. 
 
 1. The first example is a simple webpage that toggles between two different strings when you press it. 
-2. Second example is a simple code to show the differences between how you can set up the webpage
+2. Second example is a simple code to show the differences between how you can set up the web page
 
 If you want to try any of the three first examples, just copy the code to a .html file and then open that file with a browser.  
 
