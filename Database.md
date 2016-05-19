@@ -1,52 +1,121 @@
-![](https://files.slack.com/files-pri/T0B045W8P-F13NXRS5N/pvtdb.png)Group 8 had as a responsibility to create a simple database which will be used to store information about the videos to be stored and other components of the software.
+## Database
 
-### SQL-dialect
-We have researched which database type is best to be used to create the database in this situation. The results of our research was that the best-fitting type for this is **POSTgreSQL** for two reasons: 
-* Due to the fact that most students in Umeå University have learned to program using this language. 
-* MySQL is owned by Oracle and has some requirements in order to be used. On the other hand, POSTgreSQL is open-source, which means that it is most likely to stay similar in the future.
+The decision was made to go with POSTgreSQL for two reasons: 
+Firstly because of the fact that most students in Umeå University have learned to program using this language. 
+MySQL is owned by Oracle and has some requirements in order to be used. And secondly, POSTgreSQL is open-source, which means that it is most likely to stay similar in the future. 
+The computer “PVTYXA” in the room MC343 was used to install POSTgreSQL, create the database and made it available to any computer that is inside the university network.
 
-### Concurrency
-We have also researched some common problems that we might stumble upon. One of them was the concurrency problem, which means that the database can’t handle many clients making changes at the same time. This issue can be solved using transactions. _Transactions_ is a set of queries that are executed atomically, meaning that if one query fails to execute, then all of the queries in the transaction are stopped and no changes to the database are made.
-
-### Spike testing
-We have used the computer “PVTYXA” in the room MC343 to install POSTgreSQL, create the database and made it available to any computer that is inside the university network.
-
-We have used a tutorial that we found online ( https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-9-4-on-debian-8 ) to guide us into install POSTgreSQL and create a database in Ubuntu and another tutorial to make the database remotely accessible ( http://www.cyberciti.biz/tips/postgres-allow-remote-access-tcp-connection.html ). We have successfully created a new user in POSTgreSQL (postgres_user) and a database with a simple table (postgres_db).
-
-### Client application
-To test if our database works well we have developed a program in Java that:
-* Adds students in the database.
-* Removes students from the database.
-* Lists all the students in the database.
-* Adds a video-file path to the database.
-* Searches for a specific student or video using their ID number.
-
-The program was tested with a remote access to the database on the computer yxa. The code for this program can be found here http://www8.cs.umu.se/~ens15asa/pvt/ .
-To use this program you will need to install the correct drivers. They can be found here https://jdbc.postgresql.org/download.html .
-The library downloaded from here will need to be added as an external library to whatever project you are working on. Make sure to download the right file, as it depends on the version of the JDK you are using.
-
-The address to the database is: int-nat.cs.umu.se:25432/postgres_db
-Where the user is postgres_user
-The password for the user can be read on the post-it note which is on the backside of yxa's screen
+The following tutorials were used to install POSTgreSQL, create a database in Ubuntu and to make the database remotely accessible:
+* https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-9-4-on-debian-8
+* http://www.cyberciti.biz/tips/postgres-allow-remote-access-tcp-connection.html
 
 ### Connect
-To connect to the database, write the following on the command line:
-
+To connect to the database, type the following on the command line:
 psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
 
-### Methods
-These are the methods we discussed to be worked on this sprint(2).
+### Tables
 
-* video getAssignmentVideo(courseID, assignmentID)
-* Boolean setGrade(assignmentID, studentID, grade, teacherID)
-* video getStudentVideo(courseID, assignmentID, studentID)
-* login(userID, password)
-* Boolean createAssignment(courseID, title, startDate, endDate, minTime, maxTime, published, video)
-* Boolean addSubmission(courseID, assignmentID, studentID, video)
-* List getAssignmentInfo(courseID, assignmentID)
-* video/text getFeedback(courseID, assignmentID, studentID)
-* Boolean setFeedback(assignmentID, studentID, feedbackVideo, feedbackText)
+**USERS**
+
+Contains all relevant information on person.
+    public Map<String, Object> getGrade(FeedbackModel model)
+Fetches grading information about a submission, including grade, grader and date of grading.
+
+    public String createAssignment(AssignmentModel assignmentModel)
+This function is responsible for storing an assignment in the database.
+
+    public boolean setGrade(String assID, String teacherID, String studentID, String grade)
+Saves a new grade for a submission, along with the ID of the grading teacher.
+
+    public boolean setFeedback(String assID, String studentID, MultipartFile feedbackVideo, MultipartFile feedbackText)
+Saves feedback for a student’s submission, either as video, text or both.
+
+    public ResponseEntity<InputStreamResource> getAssignmentVideo(String courseCode, String courseId, String assignmentId)
+Fetches a question in the form of a video.
+
+    public ArrayList<String> getAssignmentInfo(int assID)
+Returns information about an assignment, including course ID, assignment title, opening datetime, closing datetime, minimum video time, maximum video time, and description.
+
+    public boolean login(String username, String pswd)
+Checks if a given user, with username and password, exists in the database.
+
+    public boolean registerUser(String userName, String fName, String lName, String pNr, String pwd)
+Registers user, with name, username and password, in the database.  
+
+    public List<SubmissionWrapper> getAllSubmissions(String assignmentID)
+Returns a list of all submissions made in response to a given assignment.
+
+    public List<SubmissionWrapper> getAllUngradedSubmissions(String assignmentID)
+Returns list of all ungraded submissions made in response to a given  assignment.
+
+    public List<SubmissionWrapper> getAllSubmissionsWithStudents(String assignmentID)
+
+Returns list of all students that are part of the course and their eventual submission (also including students that have not yet made a  submission). 
+
+    public String addSubmission(String courseCode, String courseID, String assignmentID, String userID, MultipartFile video)
+Adds a new submission video to an assignment.
+**COURSE**
+
+Contains all relevant information about a course instance.
+
+**PARTICIPANT**
+
+Contains connections between a user to a course, signifying their role/function in the course. Includes an enumeration that defines the possible roles/functions available.
+
+**ASSIGNMENT**
+
+Contains information about an assignment instance and links it to the corresponding course. This does not include the actual assignment, which is stored in the file system. It signifies that an assignment is available. 
+
+**SUBMISSION**
+
+Contains information about a student's submission to an assignment. This does not include the actual submission, which is stored in the file system. A teacher can give feedback to a submission, signified by the insertion of a grade in its respective column. The feedback is also found in the file system.
+
+
+### Concurrency
+Some common problems that we might stumble upon were researched. One of them was the concurrency problem, which means that the database can’t handle many clients making changes at the same time. This issue can be solved using transactions. Transactions is a set of queries that are executed atomically, meaning that if one query fails to execute, then all of the queries in the transaction are stopped and no changes to the database are made. This might need implementation in the future.
 
 ### Database tables
+[SQL tables location](https://github.com/student-capture/student-capture/blob/database_filesystem/api/database/dataTables.txt)
 
-![Database tables](https://cloud.githubusercontent.com/assets/7621728/14983556/6e66dc12-113e-11e6-97de-a3e9a2ff15d6.png)
+![Database tables](http://i.imgur.com/LpKSjau.png)
+
+## API
+These are the currently available API functions using the database and/or filesystem.
+These functions can be found in [DatalayerCommunicator](https://github.com/student-capture/student-capture/blob/Development/src/main/java/studentcapture/datalayer/DatalayerCommunicator.java)
+
+    public Map<String, Object> getGrade(FeedbackModel model)
+Fetches grading information about a submission, including grade, grader and date of grading.
+
+    public String createAssignment(AssignmentModel assignmentModel)
+This function is responsible for storing an assignment in the database.
+
+    public boolean setGrade(String assID, String teacherID, String studentID, String grade)
+Saves a new grade for a submission, along with the ID of the grading teacher.
+
+    public boolean setFeedback(String assID, String studentID, MultipartFile feedbackVideo, MultipartFile feedbackText)
+Saves feedback for a student’s submission, either as video, text or both.
+
+    public ResponseEntity<InputStreamResource> getAssignmentVideo(String courseCode, String courseId, String assignmentId)
+Fetches a question in the form of a video.
+
+    public ArrayList<String> getAssignmentInfo(int assID)
+Returns information about an assignment, including course ID, assignment title, opening datetime, closing datetime, minimum video time, maximum video time, and description.
+
+    public boolean login(String username, String pswd)
+Checks if a given user, with username and password, exists in the database.
+
+    public boolean registerUser(String userName, String fName, String lName, String pNr, String pwd)
+Registers user, with name, username and password, in the database.  
+
+    public List<SubmissionWrapper> getAllSubmissions(String assignmentID)
+Returns a list of all submissions made in response to a given assignment.
+
+    public List<SubmissionWrapper> getAllUngradedSubmissions(String assignmentID)
+Returns list of all ungraded submissions made in response to a given  assignment.
+
+    public List<SubmissionWrapper> getAllSubmissionsWithStudents(String assignmentID)
+
+Returns list of all students that are part of the course and their eventual submission (also including students that have not yet made a  submission). 
+
+    public String addSubmission(String courseCode, String courseID, String assignmentID, String userID, MultipartFile video)
+Adds a new submission video to an assignment.
