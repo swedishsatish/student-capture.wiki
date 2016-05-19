@@ -6,6 +6,6 @@ This page describes the structure of the database which is used to store informa
 
 This page describes the filesystem used to store files such as videos.
 
-## [[Datalayer]]
+## [[Accessing database with Spring]]
 
 This page describes 
