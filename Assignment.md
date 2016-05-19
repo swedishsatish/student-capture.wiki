@@ -6,8 +6,6 @@ As a teacher, simply enter the title, description, recap, time requirements etc.
 
 ## Developer guide
 ### Front-end
-...TODO: two steps: configurations and recording of a video...
-
 Communication between frond-end and back-end is achieved with a RESTful HTTP protocol that carries JSON data in a special format, as can be seen below with an example:
 ```
 { "title":"TheTitle",
