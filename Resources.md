@@ -8,7 +8,7 @@ A resource is either data or a service available to the user via the REST interf
 An overview of the system design can be found here [[Architecture]]  
 
 ##REST-controllers
-The rest-controllers maps a certain page to a method and returns a JSON.
+The rest-controllers maps a certain URI to a resource.
 For more information about REST and the project usage of rest see [[REST]]
 
 ##DataAccessObjects
