@@ -37,8 +37,7 @@ All these components are essential for teachers to leave feedback. RenderHandle 
 
 RenderHandle is called when a teacher clicks on a specific student, when this is done the teacher is able to leave feedback to the selected student. 
 
-Example when RenderHandle is called, see image: BILD HÄR
-
+Example when RenderHandle is called, see image: ![Teacher clicking on a specific student. ](http://i.imgur.com/NZsYJpg.png?1)
 The components that are used are: a text field, represented by the file `CommentBox.js` and is used by the teacher to leave a comment regarding the students assignment. A check box used by the teacher to determine if a student has passed the specific assignment or not is represented by the file `PassCheckBox`. A drop down menu that contains the different grades that can be given to student, such as U(failure), O(missing criteria), K(comment), G(Pass) is represented by the file `DropDown.js`. The teacher can also select if the graded submission will be shared to other students, this is handled with a checkbox, the file representing this functionality is `PermissionCheckBox.js`
 
 The teacher also has the possibility to record a feedback video to the student. All of the information that is mentioned above are later sent to a resource layer that handles the data that has been sent to it. 
