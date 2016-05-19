@@ -18,6 +18,10 @@ Click Save, to save the grading and go back to the list containing all the stude
 Click Cancel to go back to the grading page.   
 To go back to the previous page click the back button.  
 
+![](http://i.imgur.com/Th8Gj9d.png?1)
+
+![](http://i.imgur.com/9vuMZib.png?1)
+
 ## Developer Guide
 To see the files that handles feedback given to a student from a teacher see:
 `SubmitButton.js`  
