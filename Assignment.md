@@ -2,7 +2,7 @@ The assignment resource is used for storing and retrieving assignments. When a t
 
 # Creating an assignment
 ## User guide
-As a teacher, simply enter the title, description, recap, time requirements etc. and press _RECORD_ followed by _STOP_ to record the assignment video. Finally press _SUBMIT_ to submit the assignment. The assignment will then be saved and will be available in the left hand side navigation menu.
+As a teacher, simply enter the title, description, recap, time requirements etc. and press _NEXT_ to move on to recording the assignment video. To record the assignment video, simply press _RECORD_ followed by _STOP_. Finally press _SUBMIT_ to submit the assignment. The assignment will then be saved and will be available in the left hand side navigation menu.
 
 ## Developer guide
 ### Front-end
