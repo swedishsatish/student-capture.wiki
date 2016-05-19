@@ -1,5 +1,3 @@
-## Database
-
 The decision was made to go with POSTgreSQL for two reasons: 
 Firstly because of the fact that most students in Umeå University have learned to program using this language. 
 MySQL is owned by Oracle and has some requirements in order to be used. And secondly, POSTgreSQL is open-source, which means that it is most likely to stay similar in the future. 
