@@ -1,6 +1,6 @@
 This page describes the structure of the data storage, which exists of a [[MooseFS|File system (MooseFS)]] filesystem for storage of video files and POSTgreSQL database for storage of other relevant information.
 
-The database is built from the following tables: Users, Participant, Course, Submission and Assignment.
+The [[database|Database]] is built from the following tables: Users, Participant, Course, Submission and Assignment.
 
 The filesystem is structured as follows: Course -> Term -> Assignment -> StudentSubmission
 
