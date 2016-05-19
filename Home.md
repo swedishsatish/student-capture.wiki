@@ -4,7 +4,7 @@ If you're reading this you are either a developer, client or user and below we h
 
 ## [[Client]]
 
-This is mainly for the client Satish Patel. The links will contain information about main features of the system, Business rules and and links to our user stories.
+This is mainly for the client Satish Patel. The links will contain information about main features of the system and Business rules.
 
 ##[[End-users]]
 
