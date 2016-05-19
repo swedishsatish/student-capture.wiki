@@ -1,5 +1,4 @@
 ## Client
-[[Frontend user stories]]  
 [[Conceptual model]]  
 [[Business rules and regulations]]  
 [[User stories]]  
