@@ -7,6 +7,7 @@ To see the files that handles feedback given to a student from a teacher see:
 `SubmitButton.js`  
   `BubmitButton.js`
   `CommentBox.js`
+<br/>
   `PassCheckBox.js`
   `PermissionCheckBox.js`
   `DropDown.js`
