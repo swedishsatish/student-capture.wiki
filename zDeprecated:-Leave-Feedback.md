@@ -1,5 +1,5 @@
 ## User Guide
-When a teacher is leaving feedback for a student they can select grade, if student have passed and comments about the submission. After pressing submit button a confirmation button will appear where the teacher need to confirm feedback.
+When a teacher is leaving feedback for a student they can select grade, if the student has passed, if the submission is to be shared with other students, and comments about the submission. After pressing the submit button a confirmation button will appear where the teacher needs to confirm the given feedback.
 
 ## Developer Guide
 To see the file that handles the feedback given to a student from a teacher see `submissionGUI.js`
@@ -25,3 +25,5 @@ The css files that is used.
 Things left to implement: 
 Sent data to the spring component FeedbackController. 
 Change the pop up window that appears when a teacher clicks the submit button.
+
+
