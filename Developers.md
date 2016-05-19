@@ -26,7 +26,7 @@ A description over the interaction design, how components are used and what fram
 
 Describes how the system works on the resource layer.
 
-## [[Data layer]]
+## [[Datalayer]]
 
 Describes the data layer of the system. How the Database is set up, and how MooseFS works
 
