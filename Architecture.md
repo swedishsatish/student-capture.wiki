@@ -7,7 +7,7 @@ The different components in the web layer is described below.
 ## 1.2 Mobile devices
 Mobile devices will only (if at all) be supported through the web interface and not through dedicated apps.
 
-# 2 Resource Layer
+# [[2 Resource Layer]]
 
 The resource layer is composed of a webserver along with a number of application servers. The webserver provide a unified front to the user and hides the underlying design of the system.
 
