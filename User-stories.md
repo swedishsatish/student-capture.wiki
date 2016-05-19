@@ -1,6 +1,6 @@
 The original User stories ordered after their priority.
 
-The current revision of the User stories can be found as [issues](https://github.com/student-capture/student-capture/issues).
+The current revision of all User stories can be found as [issues](https://github.com/student-capture/student-capture/issues).
 
 #Original User stories:
 
