@@ -10,11 +10,7 @@ As a teacher, simply enter the title, description, recap, time requirements etc.
 ...TODO: JSON-data, CourseContent...
 
 ### Back-end
-The assignment resource is divided into three main components, namely:
-* _AssignmentRescource_ which is a REST controller, which can be seen along with a brief description of each mapping in the [[REST]] chapter,
-* _AssignmentModel_ which is the model that corresponds to an assignment,
-* and lastly _AssignmentDAO_ which is responsible for communication with the database and the file system.
-
+The assignment resource is divided into three main components, namely _AssignmentRescource_, _AssignmentModel_ and _AssignmentDAO_. The 
 ...TODO: överflödigt? nämn väl i [[Resource Layer]]...
 
 ### Database and file system
