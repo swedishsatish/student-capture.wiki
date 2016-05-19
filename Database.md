@@ -12,6 +12,10 @@ To connect to the database, type the following on the command line:
 psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
 
 ### Tables
+[SQL tables location](https://github.com/student-capture/student-capture/blob/Development/database/main/create-db.sql)
+
+![Database tables](http://i.imgur.com/Qc0XzbR.png)
+
 
 **USERS**
 
@@ -33,14 +37,7 @@ Contains information about an assignment instance and links it to the correspond
 
 Contains information about a student's submission to an assignment. This does not include the actual submission, which is stored in the file system. A teacher can give feedback to a submission, signified by the insertion of a grade in its respective column. The feedback is also found in the file system.
 
-
-### Concurrency
-Some common problems that we might stumble upon were researched. One of them was the concurrency problem, which means that the database can’t handle many clients making changes at the same time. This issue can be solved using transactions. Transactions is a set of queries that are executed atomically, meaning that if one query fails to execute, then all of the queries in the transaction are stopped and no changes to the database are made. This might need implementation in the future.
-
-### Database tables
-[SQL tables location](https://github.com/student-capture/student-capture/blob/Development/database/main/create-db.sql)
-
-![Database tables](http://i.imgur.com/LpKSjau.png)
+**CONFIG**
 
 ## API
 The API uses the REST interface mention in the [[REST]] section. These are currently available methods.
