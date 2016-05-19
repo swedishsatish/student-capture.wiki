@@ -2,7 +2,7 @@ Original User stories ordered after priority.
 
 The current revision of the User stories can be found as [Issues](https://github.com/student-capture/student-capture/issues).
 
-#User-stories:
+#Original User stories:
 
 1.	As a user I want to be able to log in and out of the system
 2.	As a student I want to be able to navigate to the course on the particular Learning Management System
