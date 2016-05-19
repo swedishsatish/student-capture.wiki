@@ -7,7 +7,7 @@ Pages that no longer is used, but maybe someone next year wants to read them any
 
 [[Depricated: Co workers]] - Ugly, [[Developers]] also existed and looked better from start.
 
-[[Deprecated: Service layer]] - [[Deprecated: Video]] and [[Deprecated: Video Request]] are deprecated. Please refer to the resources regarding functionality about video.
+[[zDeprecated: Service layer]] - [[zDeprecated: Video]] and [[zDeprecated: Video Request]] are deprecated. Please refer to the resources regarding functionality about video.
 
 [[Getting started with Apache Tomcat 8.0.x]] - Spring is used instead.
 
