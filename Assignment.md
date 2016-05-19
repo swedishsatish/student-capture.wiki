@@ -1,17 +1,18 @@
 The assignment resource is used for storing and retrieving assignments. When a teacher creates an assignment, or when a user fetches information about an assignment, this resource is used.
 
-# User guide
-As a teacher, simply enter the title, description, time requirements etc. and press ??? to record the assignment video. Finally press ??? to submit the assignment. The assignment will then be saved and will be available in the left hand side navigation menu.
-...TODO: Rätt?...
+# Creating an assignment
+## User guide
+As a teacher, simply enter the title, description, recap, time requirements etc. and press _RECORD_ followed by _STOP_ to record the assignment video. Finally press _SUBMIT_ to submit the assignment. The assignment will then be saved and will be available in the left hand side navigation menu.
 
-# Developer guide
-## Front-end
+## Developer guide
+### Front-end
 ...TODO: two steps: configurations and recording of a video...
 ...TODO: JSON-data, CourseContent...
 
-## Back-end
+### Back-end
 ...TODO: AssignmentResource, AssignmentModel, AssignmentDAO...
 ...TODO: AssignmentResource: four requestmappings: POST and GET of configurations, POST and GET of video...
 
-## Database and file system
-...TODO: stores video and description in file system, stores remaining configurations in database
+### Database and file system
+The assignment video, the description of the assignment and the recap of the assignment is stored in the file system. The remaining configurations is 
+...TODO: stores remaining configurations in database...
