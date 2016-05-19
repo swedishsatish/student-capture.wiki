@@ -3,13 +3,21 @@ When a teacher is leaving feedback for a student they can select grade, if the s
 
 ## Developer Guide
 To see the files that handles feedback given to a student from a teacher see:
+
 `SubmitButton.js` 
+
 `BubmitButton.js`
+
 `CommentBox.js`
+
 `PassCheckBox.js`
+
 `PermissionCheckBox.js`
+
 `DropDown.js`
+
 `RenderHandle.js`
+
 All these components are essential for teachers to leave feedback. All components are rendered in prioritizing order.
 
  See RenderHandle on the bottom of `submissionGUI.js`. 
