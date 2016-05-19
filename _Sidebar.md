@@ -1,10 +1,10 @@
 ## [[Home]]
-## Client
+## [[Client]]
 [[Conceptual model]]  
 [[Business rules and regulations]]  
 [[User stories]]  
 [[User authentication]] 
-## Developers
+## [[Developers]]
 [[System Design]]  
 [[Project setup]]  
 [[LTI and LMS]]  
@@ -13,5 +13,5 @@
 [[Resource Layer]]  
 [[Data layer]]  
 [[Archive]]  
-## End users
+## [[End users]]
 [[User manual]]
