@@ -1,22 +1,18 @@
 ## Filesystem
-    5DV151 (Course code)
-    |--VT16 (Course ID char)
-    |  |--assignment01 (assignment id integer)
-    |  |  |--assignment.avi
-    |  |--assignment02 (assignment id)
-    |  |  |--assignment.avi
-    |  |--student22 (students id number)
-    |  |  |--submitted01 (answers for student to assignment 01)
-    |  |  |  |--ans.avi
-    |  |  |  |--feedback.avi
-    |  |  |  |--feedback.txt
-    |  |  |--submitted02
-    |  |  |  |--ans.avi
-    |  |--student23 (students id number)
-    |  |  |--submitted02 
-    |  |  |  |--ans.avi
-    |  |  |  |--feedback.avi
-    |  |  |  |--feedback.txt
+
+    VT16 (Course ID char)
+      |--assignment01 (assignment id integer)
+      |  |--assignment.webm
+      |  |--assignment.txt
+      |  |--student01
+      |  |  |--submission.webm
+      |  |  |--feedback.webm
+      |  |  |--feedback.txt
+      |  |--student02
+      |  |  |--submission.webm
+      |--assignment02 (assignment id)
+      |  |--assignment.webm
+      |  |--assignment.txt
 
 The database should know very little or nothing about the filesystem,
 thus we have created a tree structure that is based on information that the database
