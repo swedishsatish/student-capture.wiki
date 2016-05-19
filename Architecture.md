@@ -3,7 +3,7 @@ The system is composed of three main parts; the graphical user interface via a w
 # 1 GUI
 The different components in the web layer is described below. 
 
-## 1.1
+## 1.1 Wep page
 The web page is built by two main HTML files. The first is the login page and the second is the application when the user is logged in. The page is structured with a left navigation menu and a top bar. The parts that will re-render when selecting to view different content is the center container on the page. This will render using ReactJS.
 
 ## 1.2 Mobile devices
