@@ -14,5 +14,4 @@ As a teacher, simply enter the title, description, recap, time requirements etc.
 ...TODO: AssignmentResource: four requestmappings: POST and GET of configurations, POST and GET of video...
 
 ### Database and file system
-The assignment video, the description of the assignment and the recap of the assignment is stored in the file system. The remaining configurations is 
-...TODO: stores remaining configurations in database...
+The assignment video, the description of the assignment and the recap of the assignment is stored in the file system. The remaining configurations are stored in the database, where a unique assignment id is generated to the corresponding assignment.
