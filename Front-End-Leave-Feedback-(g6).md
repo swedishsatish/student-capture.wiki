@@ -1,11 +1,22 @@
 ## Introduction
 This part of the program is responsible for letting teachers leave feedback to specific students.  
 The data that is being sent throughout this component is handled by different layers. The information is retrieved by the front-end, and is later sent to a resource layer where it can be retrieved by the rest of the program. 
-  
-
 
 ## User Guide
 When a teacher is leaving feedback for a student they can select grade, if the student has passed, if the submission is to be shared with other students, and comments about the submission. After pressing the submit button a confirmation button will appear where the teacher needs to confirm the given feedback.
+
+As a teacher: 
+To record a feedback video press the Record button to start the recording. If you want to stop the recording, press the stop button. 
+To leave a comment regarding a students submission fill in the comment box. 
+Choose the grade for the specific student by using the dropdown menu to the right of the comment box. 
+To select if a student has passed the submission or not, check/uncheck the checkbox (Passed!) to the right of the comment box. 
+To select if the current submission will be shared with other students, check/uncheck the (Share!)checkbox.
+
+To submit the changes, click the Submit button.
+After you press submit a confirmation window appears that lets you confirm the grade that you are about to give. 
+Click Save, to save the grading and go back to the list containing all the students.
+Click Cancel to go back to the grading page.   
+To go back to the previous page click the back button.  
 
 ## Developer Guide
 To see the files that handles feedback given to a student from a teacher see:
