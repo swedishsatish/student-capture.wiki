@@ -1,4 +1,6 @@
-DEPRECATED
+Original User stories ordered after priority.
+
+The current revision of the User stories can be found as [Issues](https://github.com/student-capture/student-capture/issues).
 
 #User-stories:
 
