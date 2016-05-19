@@ -6,6 +6,13 @@ As a teacher, simply enter the title, description, recap, time requirements etc.
 
 ## Developer guide
 ### Front-end
+The assignment is created in two steps:
+The teacher first specifies the title, description, recap, and general settings for the assignment. The data is validated to make sure that start- and end-dates, answer length etc. are valid.
+
+When this is done, the teacher can then record a video question. The video can be reviewed and remade before it is saved to the system. 
+
+The assignment will not be visible to students before the publish date.
+
 Communication between frond-end and back-end is achieved with a RESTful HTTP protocol that carries JSON data in a special format, as can be seen below with an example:
 ```
 { "title":"TheTitle",
