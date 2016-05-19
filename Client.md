@@ -8,9 +8,6 @@ Concept models
 
 This section will take storage and management regarding personal information by regulation and law 
 
-##[[Frontend user stories]]
-
-During the course each squad has chosen user stories to work on.
 ##[[User authentication]]
 Instructions and integration-policies regarding are found on private documents shared among members of the related chapter.
 
