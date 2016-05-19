@@ -1,6 +1,4 @@
-#Resources and You!
-
-The project and its resources utilizes a REST API to present resources for the end-user. The resources can be everything from an assignment object to a module that can store the users videos in the system. These API's are called by the Front end with HTTP requests to either present the resource or add/update the resource.
+The project utilizes a REST API to provide resources for the end-user. The resources can be everything from an assignment object to a module that can store the users videos in the system. These API's are called by the Front end with HTTP requests to either present the resource or add/update the resource.
 ##What is a resource
 A resource is either data or a service available to the user via the REST interface. A resource is represented by a REST-controller, a DataAccessObject and a model.
 
