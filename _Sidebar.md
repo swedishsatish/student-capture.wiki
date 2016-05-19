@@ -4,7 +4,7 @@
 [[User stories]]  
 [[User authentication]] 
 ## Developers
-[[Design]]  
+[[System Design]]  
 [[Project setup]]  
 [[LTI and LMS]]  
 [[Authentication/Authorization]]  
