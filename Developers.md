@@ -2,7 +2,7 @@
 
 ## [[General info]]
 
-## [[Design]]
+## [[System Design]]
 
 Describes the design of the project, REST, concept models, the laws that regulates the design and our user stories.
 
