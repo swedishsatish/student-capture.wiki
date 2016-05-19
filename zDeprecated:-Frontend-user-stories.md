@@ -3,9 +3,6 @@ During the course each squad has chosen user stories to work on.
 ##[[zDeprecated: Login Frontend]]
 Login page.
 
-##[[zDeprecated: Create Assignment]]
-Creating assignments for a course.
-
 ##[[zDeprecated: View Assignment]]
 Viewing assignments on a course.
 
