@@ -8,4 +8,4 @@ This page describes the filesystem used to store files such as videos.
 
 ## [[Accessing database with Spring]]
 
-This page describes 
+This page describes how to use some of the basic methods to access the database via spring and an explanation on how the functionality is.
