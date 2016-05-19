@@ -12,7 +12,7 @@ Testing webcam/upload speed.
 ##[[zDepricated: Create Assignment]]
 Creating assignments for a course.
 
-##[[View Assignment]]
+##[[zDepricated: View Assignment]]
 Viewing assignments on a course.
 
 ## [[zDepricated: Leave Feedback]]
