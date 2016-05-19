@@ -23,7 +23,7 @@ The application server will handle the logic behind the resource requested by th
 
 The application server executable will provide a number of resources, however the webserver will handle load balancing between the servers and enable the possibility of dedicated servers handling a certain type of request. Meaning that dedicated servers handling only video requests can be set up to improve video retrieving or storing performance.
 
-The resource-layer provides a REST API used for the communication between the user and the resource layer.
+The resource-layer provides a [[REST]] API used for the communication between the user and the resource layer.
 
 ## 2.3 Resources
 Information regarding each individual resource can be found on [[Resource Layer]]. 
