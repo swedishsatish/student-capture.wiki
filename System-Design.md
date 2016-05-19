@@ -1,6 +1,6 @@
 ## [[Architecture]]
 
-Architechture desribes how all the components in the project interacts, while 2.0 describes RESR
+Architecture describes how all the components in the project interacts and their REST API.
 
 ## [[Business rules and regulations]]
 
