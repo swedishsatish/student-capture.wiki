@@ -7,10 +7,26 @@ As a teacher, simply enter the title, description, recap, time requirements etc.
 ## Developer guide
 ### Front-end
 ...TODO: two steps: configurations and recording of a video...
-...TODO: JSON-data, CourseContent...
+
+Communication between frond-end and back-end is achieved with a RESTful HTTP protocol that carries JSON data in a special format, as can be seen below with an example:
+```
+{ "title":"TheTitle",
+  "Info":"Assignment Info",
+  "videIntervall":
+  { "minTimeSeconds":0,
+    "maxTimeSeconds":320},
+  "assignmentIntervall":
+  { "startDate":"2016-10-01 10:00:00",
+    "endDate":"2016-10-02 10:00:00",
+    "published":"2016-10-01 10:00:00"},
+  "scale":"NUMBER_SCALE",
+  "recap":"recap"
+};
+```
+Note that this JSON format only contains the configurations and video, and thus not the video as it is sent separate as a _MultipartFile_. The JSON format corresponds to the AssignmentModel class, so that SpringMVC can automatically transform the JSON object into a Java object to work with. The server then stores the information about the assignment in the database which also generates an assignment id that is then returned all the way back to the client.
 
 ### Back-end
-The assignment resource is divided into three main components, namely _AssignmentRescource_, _AssignmentModel_ and _AssignmentDAO_. Descriptions of these types of components can be found at the [[Resource Layer]] chapter.
+The assignment resource is divided into three main components, namely _AssignmentRescource_, _AssignmentModel_ and _AssignmentDAO_. Descriptions of these types of components can be found at the [[Resource Layer]] chapter. 
 
 ### Database and file system
 The assignment video, the description of the assignment and the recap of the assignment is stored in the file system. The remaining configurations are stored in the database, where a unique assignment id is generated to the corresponding assignment.
