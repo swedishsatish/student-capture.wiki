@@ -5,7 +5,7 @@ The project and its resources utilizes a REST API to present resources for the e
 A resource is either data or a service available to the user via the REST interface. A resource is represented by a REST-controller, a DataAccessObject and a model.
 
 ##Overview
-A overview of the projects API can be found here [[Architecture]]  
+An overview of the system design can be found here [[Architecture]]  
 
 ##REST-controllers
 The rest-controllers maps a certain page to a method and returns a JSON.
