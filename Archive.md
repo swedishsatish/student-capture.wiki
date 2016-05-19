@@ -12,6 +12,8 @@ Pages that no longer is used, but can contain useful information for next years 
 
 [[zDeprecated: Getting started with Tomcat in IntelliJ Ultimate 2016.1]] - Spring is used instead.
 
-[[zDeprecated: Database Spike]]  
+[[zDeprecated: Database Spike]]
+
+[[zDeprecated: Feature descriptions]] - Relevant implementation documentation is in [[Assignment]].  
 
 [[zDeprecated: File System Spike]]  
