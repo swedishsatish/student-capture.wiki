@@ -13,14 +13,14 @@ Here is a step by step guide to implement google open ID for a webserver.
 
 To add google sign-in button to your website u can add the following code.
 https://developers.google.com/identity/sign-in/web/
-This code shows some usefull data that you can get from the google account.
+This code shows some useful data that you can get from the google account.
 
 Here is the step by step:
 https://developers.google.com/identity/sign-in/web/devconsole-project
 
 Example:
 
-1. For example you can add the code in a **.html** file in your **public_html** folder (cs students at umeå university).
+1. For example you can add the code in a **.html** file in your **public_html** folder (cs students at Umeå University).
 2. Go to this link https://console.developers.google.com/projectselector/apis/library and login to your google account.
 3. Create a new project by clicking **create project**.
 4. Select the newly created project and go to **credentials** “tab” to the left.
@@ -32,6 +32,6 @@ Example:
 10. Copy the **client ID** and paste it into the **.html** file in your public html folder where the text **YOUR_CLIENT_ID.apps.googleusercontent.com** is.
 
 Now you should be able to go to your website (_www8.cs.umu.se/~csName/.htmlfile_)
-and press the loginbutton.
+and press the login button.
 
 If u want to add logout and other stuff you need to keep following the guide above.
