@@ -4,7 +4,7 @@ All information regarding Front End
 
 A description of all components in Front End
 
-## [[Frontend User Stories]]
+## [[User Stories|Frontend User Stories]]
 
 User story documentation (currently from both user and developer perspective).
 
