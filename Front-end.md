@@ -4,14 +4,14 @@ All information regarding Front End
 
 A description of all components in Front End
 
-## [[ReactJS and Skeleton]]
+## [[Frontend User Stories]]
 
-ReactJS is a JavaScript framework that makes it possible to update a web page without reloading the whole thing. Skeleton is a CSS framework that is used to create the look and feel of a website. This page contains information and examples on how to use these frameworks.
+User story documentation (currently from both user and developer perspective).
 
 ## [[General design practices and ideas]]
 
 So far only mouseover text.
 
-## [[Frontend User Stories]]
+## [[ReactJS and Skeleton]]
 
-User story documentation (currently from both user and developer perspective).
+ReactJS is a JavaScript framework that makes it possible to update a web page without reloading the whole thing. Skeleton is a CSS framework that is used to create the look and feel of a website. This page contains information and examples on how to use these frameworks.
