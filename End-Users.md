@@ -2,7 +2,7 @@
 
 The following is a video manual of the system's features.
  
-** Coming soon ** 
+https://www.youtube.com/watch?v=aRM5k7Xp7BY
 
 ## Try it yourself
 If you are in the university's network you can access the system yourself! Here is a quick guide on how to use it.
