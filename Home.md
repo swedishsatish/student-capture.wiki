@@ -10,11 +10,11 @@ If you're reading this you are either a developer, client or user and below we h
 
 This is mainly for the client Satish Patel. The links will contain information about main features of the system and Business rules.
 
-##[[Developer]]
+##[[Developer|Developers]]
 
 All relevant information about technical choices and how the system is built.
 
-##[[User]]
+##[[User|End-users]]
 
 Information about what you as a user can do with the system.
 
