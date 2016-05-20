@@ -1,6 +1,6 @@
 # Introduction
 
-On this page you can find links to descriptions of the system's parts, written mainly for developers. If you are new to this project it is highly recommended that you read the links on the [[page for newcomers]].
+On this page you can find links to descriptions of the system's parts, written mainly for developers. If you are new to this project it is highly recommended that you read the links on the [[page for newcomers|Introduction to the project]].
 
 # System Descriptions
 
