@@ -15,5 +15,4 @@
 [[Data layer]]  
 [[Archive]]  
 ## [[User|End users]]
-[[User manual]|https://www.youtube.com/watch?v=aRM5k7Xp7BY
-]
+[[User manual]]
