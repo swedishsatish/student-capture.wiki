@@ -10,7 +10,7 @@
 [[Project setup]]  
 [[LTI and LMS]]  
 [[Authentication/Authorization]]  
-[[Front-end]]  
+[[Front End|Front-end]]  
 [[Resource Layer]]  
 [[Data layer]]  
 [[Archive]]  
