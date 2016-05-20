@@ -4,7 +4,7 @@ On this page you can find links to descriptions of the system's parts, written m
 
 # System Descriptions
 
-If you have read the pages in the link above, have an understanding of the system architecture and have set up the project you can follow the links below to get a description of the system's different parts. How they are designed and are implemented.
+If you have read the pages in the link above, have an understanding of the system architecture and have set up the project you can follow the links below to get a description of the system's different parts. They describe how the system is designed and implemented.
 
 ## Architecture layers
 As you should know, if you understand the architecture, is that the system has three main layers. Descriptions of these and what they consists of can be found here.
