@@ -14,5 +14,5 @@
 [[Resource Layer]]  
 [[Data layer]]  
 [[Archive]]  
-## [[End users]]
+## [[User|End users]]
 [[User manual]]
