@@ -12,14 +12,6 @@ Describes the design of the project, REST, concept models, the laws that regulat
 
 Explains how to set up the project in an IDE and helpful information about how to get the project running
 
-## [[LTI and LMS]]
-
-Learning Tools Interoperability and Learning Management System
- 
-## [[Authentication/Authorization]]
-
-All information regarding Authentication/Authorization
-
 ## [[Front-end]]
 
 A description over the interaction design, how components are used and what frameworks that's used
@@ -31,6 +23,14 @@ Describes how the system works on the resource layer.
 ## [[Data layer]]
 
 Describes the structure of the data storage, which exists of a MooseFS filesystem for storage of video files and POSTgreSQL database for storage of other relevant information.
+
+## [[LTI and LMS]]
+
+Learning Tools Interoperability and Learning Management System
+ 
+## [[Authentication/Authorization]]
+
+All information regarding Authentication/Authorization
 
 ##[[User authentication]]
 Instructions and integration-policies regarding are found on private documents shared among members of the related chapter.
