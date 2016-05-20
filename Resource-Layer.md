@@ -26,5 +26,5 @@ To learn more about a specific API follow:
 * [[User]]  
 * [[Participant]]  
 * [[Video]]
-* [[Settings]]
+* [[Settings Resource]]
 * [[Hardware Test]]
