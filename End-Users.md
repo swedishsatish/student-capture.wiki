@@ -1,6 +1,8 @@
-[[User manual]]
+## User Manual
 
-This will be updated in the future.
+The following is a video manual of the system's features.
+ 
+** Coming soon ** 
 
 ## Try it yourself
 If you are in the university's network you can access the system yourself! Here is a quick guide on how to use it.
