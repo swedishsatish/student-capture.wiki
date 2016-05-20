@@ -5,7 +5,7 @@ This will be updated in the future.
 ## Try it yourself
 If you are in the university's network you can access the system yourself! Here is a quick guide on how to use it.
 
-The webpage can be accessed here: https://int-nat.cs.umu.se:20001
+The webpage can be accessed here: https://int-nat.cs.umu.se:20001 (as of 5DV151-VT16)
 
 When you enter, you might see something like this<br>
 <img src="https://github.com/student-capture/student-capture/blob/Development/img/unsecure_connection.png" width="500"><br>
