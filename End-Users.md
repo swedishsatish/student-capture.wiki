@@ -9,7 +9,7 @@ The webpage can be accessed here: https://int-nat.cs.umu.se:20001 (as of 5DV151-
 
 When you enter, you might see something like this<br>
 <img src="https://github.com/student-capture/student-capture/blob/Development/img/unsecure_connection.png" width="500"><br>
-Do not be alarmed! The web browser shows this warning because our system's certifications aren't correctly implemented yet. Simply bypass this warning to continue using the system.
+**Do not be alarmed!** The web browser shows this warning because our system's certifications aren't correctly implemented yet. Simply bypass this warning to continue using the system.
 
 The first thing you see is the login page with username and password input.
 If you have already been given an account you can log in with that. Otherwise you can create one.
