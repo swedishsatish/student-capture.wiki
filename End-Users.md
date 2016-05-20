@@ -7,8 +7,8 @@ If you are in the university's network you can access the system yourself! Here 
 
 The webpage can be accessed here: https://int-nat.cs.umu.se:20001
 
-When you enter, you might see something like this
-<img src="https://github.com/student-capture/student-capture/blob/Development/img/unsecure_connection.png" width="600">
+When you enter, you might see something like this<br>
+<img src="https://github.com/student-capture/student-capture/blob/Development/img/unsecure_connection.png" width="500"><br>
 Do not be alarmed! The web browser shows this warning because our system's certifications aren't correctly implemented yet. Simply bypass this warning to continue using the system.
 
 The first thing you see is the login page with username and password input.
