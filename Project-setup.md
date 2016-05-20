@@ -1,4 +1,4 @@
-## [[!Setting up the project in your IDE]]
+## [[Setting up the project in your IDE|!Setting up the project in your IDE]]
 
 How to set up the project in Intellij or Eclipse
 
