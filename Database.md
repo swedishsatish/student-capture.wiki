@@ -11,6 +11,9 @@ The following tutorials were used to install POSTgreSQL, create a database in Ub
 To connect to the database, type the following on the command line:
 psql -h int-nat.cs.umu.se -p 25432 -d postgres_db -U postgres_user -W
 
+There is also a separate database for trying stuff out, which is running on the same server. It can be reached with:
+psql -h int-nat.cs.umu.se -p 25432 -d temp_db -U postgres_user -W
+
 ### Tables
 [SQL tables location](https://github.com/student-capture/student-capture/blob/Development/database/main/create-db.sql)
 
