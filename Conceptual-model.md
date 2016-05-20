@@ -1,5 +1,7 @@
 # Concept explanations
 
+The are explanations of key words used in this project. What they mean, in our project.
+
 **User**  
 In this scenario it's either a teacher or a student. User will be everyone who is using the system.
 
