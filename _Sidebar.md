@@ -1,4 +1,4 @@
-## [[Home]]
+[[<img src="http://i.imgur.com/Z7ZiD9j.png" width="300">|Home]]
 ## [[Client]]
 [[Conceptual model]]  
 [[Business rules and regulations]]  
