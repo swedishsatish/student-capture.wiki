@@ -2,22 +2,16 @@
 
 This will be updated in the future.
 
-## Demo page
-There is also a small demo of the webpage. The following is a guide on how to use it.
+## Try it yourself
+If you are in the university's network you can access the system yourself! Here is a quick guide on how to use it.
 
-First go to https://int-nat.cs.umu.se:20001/ and accept unsecure cerificate. Then you can try out the real site here:
+The webpage can be accessed here: https://int-nat.cs.umu.se:20001
 
-Site:https://www8.cs.umu.se/~c13lbm/
+When you enter, you might see something like this
+<img src="https://github.com/student-capture/student-capture/blob/Development/img/unsecure_connection.png" width="750">
+Do not be alarmed! The web browser shows this warning because our system's certifications aren't correctly implemented yet. Simply bypass this warning to continue using the system.
 
 The first thing you see is the login page with username and password input.
-Right now there is only one hard coded account to use:
+If you have already been given an account you can log in with that. Otherwise you can create one.
 
-    username: user
-    password: password
-
-When the username and password is typed in, then press login to login.
-Press Register button to show registration from.
-
-The registration page is only checking if the input is correctly typed in, if it is not then it will show errors with whats wrong. When nothing is marked red anymore then you can press the register button and see if everything is correct.
-
-Note: the registration does not work yet, you can not make a new account.  
+Have fun trying the site!
