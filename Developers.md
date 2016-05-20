@@ -12,7 +12,7 @@ Describes the design of the project, REST, concept models, the laws that regulat
 
 Explains how to set up the project in an IDE and helpful information about how to get the project running
 
-## [[Front-end]]
+## [[Front End]]
 
 A description over the interaction design, how components are used and what frameworks that's used
 
