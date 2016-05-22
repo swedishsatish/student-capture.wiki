@@ -52,15 +52,8 @@ The current revision of all User stories can be found as [issues](https://github
 23.	As a student I want to get notified of upcoming exams through email
 24.	As a teacher I want to terminate a course
 25.	As a teacher I want to show an external video in an exam
-
-Added by Satish
 26. As admin, I want to be aable to log in as a student or teacher as if were that person, so that I can give support knowing what they actually see
-
 27. As a student I want to contact admin using a help formula. I state my name, my course, my computer info, web browser info, my internet speed?, and a comment window.
-
 28. As a teacher I want to contact admin using a help formula. I state my name, my course, my computer info, web browser info, my internet speed?, and a comment window
-
 29. As a teacher, I want to see in my left hand menu the number of video tasks that are waiting to be marked, so I do not have to click on the task
-
 30. As a teacher, I want to have the possibility to subscribe to the classroom task. Each day at 05.00, I receive a email with an overview of activity in student capture
-
