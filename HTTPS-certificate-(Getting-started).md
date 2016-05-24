@@ -38,14 +38,20 @@ To obtain a certificate for the domain, the agent constructs a PKCS#10 [Certific
 
 When the Let’s Encrypt CA receives the request, it verifies both signatures. If everything looks good, it issues a certificate for example.com with the public key from the CSR and returns it to the agent.
 
+![Certificate](https://letsencrypt.org/images/howitworks_certificate.png)
+
+Revocation works in a similar manner. The agent signs a revocation request with the key pair authorized for example.com, and the Let’s Encrypt CA verifies that the request is authorized. If so, it publishes revocation information into the normal revocation channels (i.e., CRLs, OCSP), so that relying parties such as browsers can know that they shouldn’t accept the revoked certificate.
+
+![Revocation](https://letsencrypt.org/images/howitworks_revocation.png)
+
+
+Let’s Encrypt is a free, automated, and open certificate authority brought to you by the non-profit Internet Security Research Group (ISRG).
+
+1 Letterman Drive, Suite D4700, San Francisco, CA 94129
 
 
 
-
-
-
-
-##### If you have any further questions the whole readme is 
+### If you have any further questions the whole readme is 
 
 https://certbot.eff.org/docs/intro.html
 
