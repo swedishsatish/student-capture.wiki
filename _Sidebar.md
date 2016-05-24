@@ -13,6 +13,7 @@
 [[Front End|Front-end]]  
 [[Resource Layer]]  
 [[Data layer]]  
-[[Archive]]  
+[[Archive]]
+[[Getting started and maintaining a certificate]]
 ## [[User|End users]]
 [[User manual]]
