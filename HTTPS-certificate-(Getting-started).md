@@ -20,7 +20,7 @@ To kick off the process, the agent asks the Let’s Encrypt CA what it needs to 
 
 Along with the challenges, the Let’s Encrypt CA also provides a nonce that the agent must sign with its private key pair to prove that it controls the key pair.
 
-
+![How it Works](https://letsencrypt.org/images/howitworks_challenge.png)
 
 
 
