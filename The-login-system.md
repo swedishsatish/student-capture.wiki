@@ -53,14 +53,9 @@ CSRF is currently disabled, this is because other components that use HTTP reque
 ## LTI support
 At the moment we have no support for CAS or similar platforms. 
 
-## Registering users and use of database
-While the GUI is finished for registering users, we have not integrated it yet.
-Currently users are stored in memory on the server.
-
 # Files related to the login system
 ## HTML
 * login.html - The login page
-* loggedin.html - A temporare page for showing that a user is logged in, the user can logout on this page.
 
 ## CSS
 * loginStyleBlue.css - Blue style for the login page (CURRENTLY BEING USED)
@@ -70,4 +65,14 @@ Currently users are stored in memory on the server.
 * loginScript.js - Javascript for the login page.
 
 ## Java
+### studentcapture.login
+* ErrorFlags.java - Enum for sending error flags between the database and spring
+* LoginAuthentication - Custom login authentication for Spring Security
 * LoginSecurityConfig.java - Spring Security configurations
+* RegistrationController.java - Handles registration of users
+* ResetPasswordController.java - Handles retrieval of passswords
+
+### studentcapture.user
+* User.java - Object for a user
+* UserDAO.java - DAO for User, handles all database queries related to User.
+* UserResource.java - Handles HTTP requests to /users
