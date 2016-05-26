@@ -48,7 +48,7 @@ Accessing the edit page for editing an assignment can be reached with _EDIT ASSI
 ## Developer guide
 ### Front-end
 No obvious big differences exists between creating and editing an assignment in the frond-end except for what is mentioned
-in the User Guide.
+in the user guide.
 
 ### Back-end
 The main difference here is that _PUT_ methods is used instead of _POST_ methods in _AssignmentRescource_, and the modifications to the handling of the database and the file system which can be seen below.
