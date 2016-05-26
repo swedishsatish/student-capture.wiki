@@ -41,14 +41,14 @@ Unit tests for the _REST api_, database handling and various small components ha
 
 * After entering valid data and recording an assignment video, the assignment should be created and an message displaying that the creation succeeded should be displayed.
 * After entering invalid data and trying to move on to record an assignment video, an error message should be displayed and you should be forced to correct these invalid input to move on.
-** Invalid data can be one or more of these situations:
-*** _End date_ before _start date_,
-*** _Start date_ before _publish date_,
-*** _Publish date_ before _current date_ (this can't even be chosen in the GUI),
-*** _Min time_ greater than _max time_,
-*** _Min time_ is equal to _max time_,
-*** _Min time_ is negative,
-*** _Max time_ is zero.
+* * Invalid data can be one or more of these situations:
+* * * _End date_ before _start date_,
+* * * _Start date_ before _publish date_,
+* * * _Publish date_ before _current date_ (this can't even be chosen in the GUI),
+* * * _Min time_ greater than _max time_,
+* * * _Min time_ is equal to _max time_,
+* * * _Min time_ is negative,
+* * * _Max time_ is zero.
 
 # Editing an assignment
 Editing an assignment works pretty much the same as creating an assignment, but with minor differences of course. The small differences are shown below.
