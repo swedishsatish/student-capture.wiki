@@ -69,4 +69,4 @@ The assignment video, the description of the assignment and the recap of the ass
 
 ### Tests
 The main difference here is that another integration test is added, namely:
-* In the start of editing an assignment, the previous configurations is properly loaded in to each corresponding fields.
+* In the start of editing an assignment, the previous data is properly loaded in to each corresponding field.
