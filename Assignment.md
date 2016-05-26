@@ -43,16 +43,14 @@ The assignment video, the description of the assignment and the recap of the ass
 Editing an assignment works pretty much the same as creating an assignment, but with minor differences of course. The small differences are shown below.
 
 ## User guide
-...
-[Accessing edit page, ?]
+Accessing the edit page for editing an assignment can be reached with _EDIT ASSIGNMENT_ in the menu for a specific assignment. All already existing data about the assignment is here filled in each respective field, and can be modified if the user so desires.
 
 ## Developer guide
 ### Front-end
-...
-[?]
+No obvious big differences exists between creating and editing an assignment in the frond-end.
 
 ### Back-end
-...
+The main difference here is that _PUT_ methods is used instead of _POST_ methods in _AssignmentRescource_, and the modifications to the handling of the database and the file system which can be seen below.
 
 ### Database and file system
 The assignment video, the description of the assignment and the recap of the assignment is simply overwritten in the file system. The remaining configurations are also simply updated in the database.
