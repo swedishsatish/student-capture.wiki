@@ -17,14 +17,14 @@ Communication between frond-end and back-end is achieved with a RESTful HTTP pro
 ```
 { "title":"TheTitle",
   "Info":"Assignment Info",
-  "videIntervall":
+  "videoIntervall":
   { "minTimeSeconds":0,
     "maxTimeSeconds":320},
   "assignmentIntervall":
   { "startDate":"2016-10-01 10:00:00",
     "endDate":"2016-10-02 10:00:00",
     "published":"2016-10-01 10:00:00"},
-  "scale":"NUMBER_SCALE",
+  "scale":"U_O_K_G",
   "recap":"recap"
 };
 ```
@@ -35,3 +35,27 @@ The assignment resource is divided into three main components, namely _Assignmen
 
 ### Database and file system
 The assignment video, the description of the assignment and the recap of the assignment is stored in the file system. The remaining configurations are stored in the database, where a unique assignment id is generated to the corresponding assignment.
+
+### Tests
+...
+
+# Editing an assignment
+Editing an assignment works pretty much the same as creating an assignment, but with minor differences of course. The small differences are shown below.
+
+## User guide
+...
+[Accessing edit page, ?]
+
+## Developer guide
+### Front-end
+...
+[?]
+
+### Back-end
+...
+
+### Database and file system
+The assignment video, the description of the assignment and the recap of the assignment is simply overwritten in the file system. The remaining configurations are also simply updated in the database.
+
+### Tests
+...
