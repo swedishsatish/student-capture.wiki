@@ -37,6 +37,15 @@ Users can be assigned different roles. For example, a student or teacher can hav
 ```
 This is an example of static user defining, inMemoryAuthentication defines an user with the method withUser followed by the method call password and then defines the role the user should have with the method call roles. The role strings should be a static one, to not confuse even more.
 
+### Teacher flag
+To prevent everyone from creating courses and assignments, all users have a "isTeacher" flag. This is set to false by default and can at the moment only be changed from within the database.
+To set a user as a teacher, login to the database and change the IsTeacher column to true based on the UserID or Username.
+
+## Password encryption
+The login and registration system uses BCrypt encryption. BCrypt creates a hash from the when the user registers and stores it in the database for that user, this means that we have no idea what the password for a user is. This is a good security measure because even if someone unwanted would be able to print the whole table for users in the database, the passwords will still be secure.
+
+When logging in to student-capture we use the methods provided by BCrypt to compare the hashed password in the database to the input one.
+
 ## Cross-Site Request Forgery (CSRF)
 ### What is it?
 CSRF is a type of attack where other websites or programs can use the currently authenticated user. For example a user can log in to the Student-capture website and later go to a malicious web site in the browser. If there is no CSRF protection on student-capture, the malicious web site could extract private information from Student-capture with javascript without the user knowing it.
