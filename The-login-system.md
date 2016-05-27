@@ -62,6 +62,9 @@ When CSRF is enabled you have to include the CSRF token in every HTTP request. A
 ## Full CSRF support
 CSRF is currently disabled, this is because other components that use HTTP requests in student-capture breaks because they need the CSRF token. We have not figured out how we should pass the token or give permission to sites on the website.
 
+## Admin login and controls
+There is currently no admin users or controls. Everything administrative work has to be done via the database or directly in the Spring code at the moment.
+
 # Files related to the login system
 ## HTML
 * login.html - The login page
