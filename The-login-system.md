@@ -58,8 +58,7 @@ CSRF is currently disabled, this is because other components that use HTTP reque
 * login.html - The login page
 
 ## CSS
-* loginStyleBlue.css - Blue style for the login page (CURRENTLY BEING USED)
-* loginStyleDark.css - Dark style for the login page
+* loginStyleNew.css - CSS file
 
 ## Javascript
 * loginScript.js - Javascript for the login page.
