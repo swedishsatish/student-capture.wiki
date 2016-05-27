@@ -56,7 +56,7 @@ Spring Security has a CSRF mode that will prevent this by forcing every HTTP req
 CSRF is enabled by adding `.csrf()` in the configure method in the SecurityConfig file to the HttpSecurity object. CSRF is disabled by adding `.csrf().disabled()`.
 When CSRF is enabled you have to include the CSRF token in every HTTP request. A detailed guide on how to do this can be found here: [How to use CSRF in your JSON requests](https://github.com/student-capture/student-capture/wiki/How-to-use-CSRF-in-your-JSON-requests)
 
-Currently CSRF is disabled in the system due to compatibility issues.
+**CSRF is currently disabled in the system due to compatibility issues.**
 
 # Features yet to be implemented
 ## Full CSRF support
