@@ -106,11 +106,13 @@ To test the database with a local virtual database
 ```  
 This snippet is placed in the studentapplication context to override the default datasource.
 
-####The H2Datasource 
+####The H2DB 
 To be able to utilize a virtual database we use H2 as a custom datasource for the tests.
 The Datasource comes from a configuration class declared in the test folder. It initializes the database and runs a created script in the database/test/create-tables.sql to form equal tables as in the postgres database.
 
-The H2 and Postgres databases each have specials commands that only works on that specific database so make sure you write your queries in general SQL.
+The H2 and Postgres databases each have specials commands that only works on that specific database so make sure you write your queries in general SQL. 
+
+The source file for H2 is located at /studet-capture/src/test/config/H2DB.java
  
 ####Inserting test data
 With the jdbcTemplate mock with the h2 datasource set you can simply make queries and insert data as you would to any database. Preferably you want to create a _setUp()_ for inserting values and a _tearDown()_ for cleaning up.
