@@ -1,4 +1,4 @@
-ny wiki: http://www8.cs.umu.se/~c12mon/Developers/doku.php
+This wiki is no longer supported. You can find the new one at: http://www8.cs.umu.se/~c12mon/Developers/doku.php
 
 
 
